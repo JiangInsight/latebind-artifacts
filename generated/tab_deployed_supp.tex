@@ -1,30 +1,30 @@
 \small
 \setlength{\tabcolsep}{4pt}
 \begin{longtable}{@{}lllrrrrr@{}}
-\caption{Separate deployed-layer probe. For Mem0, Evaluated counts updates (zero), and Deletes is zero. For LangMem, Evaluated is the reported update/delete-target denominator and Wrong is the number of mis-targeted operations; a dash does not mean zero. The custom consolidator enables deletion; the default configuration disables deletion.}\label{tab:sdeploy}\\
+\caption{Observed operations and target errors in deployed memory layers. N/A denotes no evaluated UPDATE/DELETE events.}\label{tab:sdeploy}\\
 \toprule
-Configuration & Unit & Reader & Adds & Evaluated & Deletes & Wrong & Rate \\
+Configuration & Unit & Reader & Adds & Updates & Deletes & Wrong & Rate \\
 \midrule\endfirsthead
 \toprule
-Configuration & Unit & Reader & Adds & Evaluated & Deletes & Wrong & Rate \\
+Configuration & Unit & Reader & Adds & Updates & Deletes & Wrong & Rate \\
 \midrule\endhead
 \bottomrule\endfoot
-Mem0 & lme & DS & 488 & 0 & 0 & -- & -- \\
-Mem0 & lme & Q-pl & 661 & 0 & 0 & -- & -- \\
-Mem0 & p264 & DS & 254 & 0 & 0 & -- & -- \\
-Mem0 & p264 & Q-pl & 317 & 0 & 0 & -- & -- \\
-Mem0 & synth & DS & 187 & 0 & 0 & -- & -- \\
-Mem0 & synth & Q-pl & 199 & 0 & 0 & -- & -- \\
-LangMem custom & lme & DS & -- & 147 & -- & 4 & 0.0272 \\
-LangMem custom & lme & Q-pl & -- & 222 & -- & 93 & 0.4189 \\
-LangMem custom & p264 & DS & -- & 111 & -- & 1 & 0.0090 \\
-LangMem custom & p264 & Q-pl & -- & 230 & -- & 102 & 0.4435 \\
-LangMem custom & synth & DS & -- & 83 & -- & 8 & 0.0964 \\
-LangMem custom & synth & Q-pl & -- & 121 & -- & 42 & 0.3471 \\
-LangMem default & lme & DS & -- & 152 & -- & 8 & 0.0526 \\
-LangMem default & lme & Q-pl & -- & 235 & -- & 90 & 0.3830 \\
-LangMem default & p264 & DS & -- & 105 & -- & 3 & 0.0286 \\
-LangMem default & p264 & Q-pl & -- & 278 & -- & 136 & 0.4892 \\
-LangMem default & synth & DS & -- & 72 & -- & 1 & 0.0139 \\
-LangMem default & synth & Q-pl & -- & 141 & -- & 41 & 0.2908 \\
+Mem0 & lme & DS & 488 & 0 & 0 & 0 & N/A \\
+Mem0 & lme & Q-pl & 661 & 0 & 0 & 0 & N/A \\
+Mem0 & p264 & DS & 254 & 0 & 0 & 0 & N/A \\
+Mem0 & p264 & Q-pl & 317 & 0 & 0 & 0 & N/A \\
+Mem0 & synth & DS & 187 & 0 & 0 & 0 & N/A \\
+Mem0 & synth & Q-pl & 199 & 0 & 0 & 0 & N/A \\
+LangMem custom & lme & DS & 592 & 147 & 0 & 4 & 0.0272 \\
+LangMem custom & lme & Q-pl & 342 & 222 & 0 & 93 & 0.4189 \\
+LangMem custom & p264 & DS & 214 & 111 & 0 & 1 & 0.0090 \\
+LangMem custom & p264 & Q-pl & 180 & 230 & 0 & 102 & 0.4435 \\
+LangMem custom & synth & DS & 113 & 83 & 0 & 8 & 0.0964 \\
+LangMem custom & synth & Q-pl & 128 & 121 & 0 & 42 & 0.3471 \\
+LangMem default & lme & DS & 424 & 152 & 0 & 8 & 0.0526 \\
+LangMem default & lme & Q-pl & 317 & 235 & 0 & 90 & 0.3830 \\
+LangMem default & p264 & DS & 220 & 105 & 0 & 3 & 0.0286 \\
+LangMem default & p264 & Q-pl & 287 & 278 & 0 & 136 & 0.4892 \\
+LangMem default & synth & DS & 125 & 72 & 0 & 1 & 0.0139 \\
+LangMem default & synth & Q-pl & 171 & 141 & 0 & 41 & 0.2908 \\
 \end{longtable}\normalsize

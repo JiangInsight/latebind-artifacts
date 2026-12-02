@@ -67,10 +67,15 @@ write('tab_calibration_supp.tex',longtable(['Sampling','Size',r'$f_m$: median [Q
 dr=[]
 for x in D['deployed']:
     file=x['file']; unit=next(z for z in ['lme','p264','synth'] if '_'+z+'_' in file); reader='DS' if 'deepseekchat' in file else 'Q-pl'
-    if 'mem0' in file:dr.append(['Mem0',unit,reader,str(x['operations']['ADD']),'0','0','--','--'])
-    else:dr.append(['LangMem default' if '_fd_' in file else 'LangMem custom',unit,reader,'--',str(x['operations_evaluated']),'--',str(x['mis_targeted']),f(x['rate'])])
-write('tab_deployed_supp.tex',longtable(['Configuration','Unit','Reader','Adds','Evaluated','Deletes','Wrong','Rate'],dr,
-    'Separate deployed-layer probe. For Mem0, Evaluated counts updates (zero), and Deletes is zero. For LangMem, Evaluated is the reported update/delete-target denominator and Wrong is the number of mis-targeted operations; a dash does not mean zero. The custom consolidator enables deletion; the default configuration disables deletion.','tab:sdeploy','lllrrrrr'))
+    configuration='Mem0' if 'mem0' in file else ('LangMem default' if '_fd_' in file else 'LangMem custom')
+    ops=x['operations']
+    dr.append([configuration,unit,reader,str(ops['ADD']),str(ops['UPDATE']),str(ops['DELETE']),str(x['mis_targeted']),'N/A' if x['rate'] is None else f(x['rate'])])
+deploy_headers=['Configuration','Unit','Reader','Adds','Updates','Deletes','Wrong','Rate']
+deploy_note='N/A denotes no evaluated UPDATE/DELETE events.'
+deploy_main=table(deploy_headers,dr,'Observed operations and target errors in deployed memory layers.','tab:deploymain','lllrrrrr').replace(r'\begin{table}[H]',r'\begin{table}[pos=htbp]')
+write('tab_deployed_main.tex',deploy_main)
+write('tab_deployed_supp.tex',longtable(deploy_headers,dr,'Observed operations and target errors in deployed memory layers. '+deploy_note,'tab:sdeploy','lllrrrrr'))
+
 
 import matplotlib
 matplotlib.use('Agg')

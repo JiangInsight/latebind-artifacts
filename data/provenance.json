@@ -1,6 +1,6 @@
 {
   "dataset": "LATEBIND result summaries and audit artifacts",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "scope": "Results and audit regeneration; not a complete raw-data or model-execution archive",
   "counts": {
     "main_rows": 297,
@@ -10,14 +10,44 @@
     "weighted_rows": 15,
     "expanded_cells": 66,
     "expanded_non_generated_cells": 55,
-    "expanded_missing_raw_files": 23
+    "expanded_missing_raw_files": 23,
+    "deployed_runs": 18
   },
   "source_sha256": {
-    "evidence_results.json": "f2f9aa912ffe9a89c1274c87b788f9b8ff2d1c2878de5eb4e6fd982b3d152333",
+    "evidence_results.json": "8025c25d6b3c30e8fadd72537b5367cff4c8dbc6779042b7c4909558508ff44e",
     "main_33_cells_all_arms.csv": "750874bd9b2444ff0a2b137ba811eb493cad102ed9720428aa0e0bbae4e85901",
     "calibration_repeats.csv": "5c199a34e7c18c68745cdd0facbe2ca87099f9ac8a454bc83a9cc48d3fd4aa9c",
     "learned_matrix_18_cells.csv": "a005c159d4454ef118fd6ffab523e11332222f519ed1b4549c50c701412da72d",
     "weighted_threshold_sensitivity.csv": "88f50df7fdf89e6d6e086683c4969aa32a3aed37bdbba89cd5bc5c01c8293acd"
   },
-  "manuscript_expanded_table_matches": true
+  "manuscript_expanded_table_matches": true,
+  "deployed_operation_counts": {
+    "verification": "All 18 original run traces checked; UPDATE + DELETE and wrong totals match per-stream and summary totals. Existing reported values are unchanged.",
+    "count_methods": {
+      "Mem0": "Returned write events",
+      "LangMem": "Changes between successive stored states; INSERT mapped to ADD"
+    },
+    "all_observed_delete_counts": 0,
+    "raw_traces_included": false,
+    "source_sha256": {
+      "e5_mem0_lme_deepseekchat.json": "4e54c46db7e4446e00ec38c1020eb6ac8b6bf60cdcd299f06ce645628c954992",
+      "e5_mem0_lme_qwenplus.json": "932d983c74de234f91a50ddd904324a0d02472a94a1b91a5bfa9dc7a39322357",
+      "e5_mem0_p264_deepseekchat.json": "9830bb43906de77ee677fe11ec825427ca1721282a3735eb5958398022f11a64",
+      "e5_mem0_p264_qwenplus.json": "6dffb2366a664630989a691a1b9b4b87dd7e60a7cb5b3148e27b9268aec34826",
+      "e5_mem0_synth_deepseekchat.json": "8ecf74af8b19b0797cd1a2e87c3d22e6d29df311109bae1782bace27da3186ec",
+      "e5_mem0_synth_qwenplus.json": "eaa9afe3d5134a2dd0ccc77b75896d56fab35c56c18d98e45b77ddf20e98001c",
+      "e5_langmem_lme_deepseekchat.json": "6b631d52a40071f4fbeebbfb16cf3666558b6bcdc77ef1d4a1e1a911d2660d30",
+      "e5_langmem_lme_qwenplus.json": "e9fdd9c2db7f410a4e0ae54f6c68a85df8862917e3fc4685c3ace2cf0214d06d",
+      "e5_langmem_p264_deepseekchat.json": "0629ad0fddd4fbda2bb9e3b20b2947d3cffc9c8cabcf109a1a65d687a304749a",
+      "e5_langmem_p264_qwenplus.json": "e3c5bfa38358fc13f97e8e593c38ce40a56eb171b8ae91c0d63b6bc510a33980",
+      "e5_langmem_synth_deepseekchat.json": "1c2ff6f30699e06cb1d4861a1a77db83f94c3abf85f724414a4c22c94cd4625c",
+      "e5_langmem_synth_qwenplus.json": "3f7f8f8c41e231bb0722b6c75acd589c902c3de6f50d9734e95c5ed9f6b3563b",
+      "e5_langmem_fd_lme_deepseekchat.json": "5e4534a7926ef6cd3e727221f8df0f095481506aba51478928480eabdb1813f9",
+      "e5_langmem_fd_lme_qwenplus.json": "4fc2920601d993b8b83ec8c32538af198d1760bc449f21ae3100bfb6581b7b01",
+      "e5_langmem_fd_p264_deepseekchat.json": "24bf044244d2c74be105a2a16dc1cbc0764db8201b958c9eb864426465fdc0b6",
+      "e5_langmem_fd_p264_qwenplus.json": "78d96576dd22d31e598d9b7da87750bf0fdd5554782b131d8cd507cf7b5e4c60",
+      "e5_langmem_fd_synth_deepseekchat.json": "9982df2fe3bc66e5acde852675c03376400145caf640b703e62e4f36ceb76f4f",
+      "e5_langmem_fd_synth_qwenplus.json": "52646da10f483969435be4d3bad5d58420a5e493d7e625030549930cc0f2be9b"
+    }
+  }
 }

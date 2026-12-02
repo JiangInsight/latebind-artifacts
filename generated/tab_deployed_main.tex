@@ -1,0 +1,30 @@
+\begin{table}[pos=htbp]
+\centering\small
+\caption{Observed operations and target errors in deployed memory layers.}
+\label{tab:deploymain}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lllrrrrr@{}}
+\toprule
+Configuration & Unit & Reader & Adds & Updates & Deletes & Wrong & Rate \\
+\midrule
+Mem0 & lme & DS & 488 & 0 & 0 & 0 & N/A \\
+Mem0 & lme & Q-pl & 661 & 0 & 0 & 0 & N/A \\
+Mem0 & p264 & DS & 254 & 0 & 0 & 0 & N/A \\
+Mem0 & p264 & Q-pl & 317 & 0 & 0 & 0 & N/A \\
+Mem0 & synth & DS & 187 & 0 & 0 & 0 & N/A \\
+Mem0 & synth & Q-pl & 199 & 0 & 0 & 0 & N/A \\
+LangMem custom & lme & DS & 592 & 147 & 0 & 4 & 0.0272 \\
+LangMem custom & lme & Q-pl & 342 & 222 & 0 & 93 & 0.4189 \\
+LangMem custom & p264 & DS & 214 & 111 & 0 & 1 & 0.0090 \\
+LangMem custom & p264 & Q-pl & 180 & 230 & 0 & 102 & 0.4435 \\
+LangMem custom & synth & DS & 113 & 83 & 0 & 8 & 0.0964 \\
+LangMem custom & synth & Q-pl & 128 & 121 & 0 & 42 & 0.3471 \\
+LangMem default & lme & DS & 424 & 152 & 0 & 8 & 0.0526 \\
+LangMem default & lme & Q-pl & 317 & 235 & 0 & 90 & 0.3830 \\
+LangMem default & p264 & DS & 220 & 105 & 0 & 3 & 0.0286 \\
+LangMem default & p264 & Q-pl & 287 & 278 & 0 & 136 & 0.4892 \\
+LangMem default & synth & DS & 125 & 72 & 0 & 1 & 0.0139 \\
+LangMem default & synth & Q-pl & 171 & 141 & 0 & 41 & 0.2908 \\
+\bottomrule
+\end{tabular}
+\end{table}

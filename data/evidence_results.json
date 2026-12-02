@@ -9039,7 +9039,10 @@
         "UPDATE": 0,
         "DELETE": 0,
         "NONE": 0
-      }
+      },
+      "operations_evaluated": 0,
+      "mis_targeted": 0,
+      "rate": null
     },
     {
       "file": "e5_mem0_lme_qwenplus.json",
@@ -9048,7 +9051,10 @@
         "UPDATE": 0,
         "DELETE": 0,
         "NONE": 0
-      }
+      },
+      "operations_evaluated": 0,
+      "mis_targeted": 0,
+      "rate": null
     },
     {
       "file": "e5_mem0_p264_deepseekchat.json",
@@ -9057,7 +9063,10 @@
         "UPDATE": 0,
         "DELETE": 0,
         "NONE": 0
-      }
+      },
+      "operations_evaluated": 0,
+      "mis_targeted": 0,
+      "rate": null
     },
     {
       "file": "e5_mem0_p264_qwenplus.json",
@@ -9066,7 +9075,10 @@
         "UPDATE": 0,
         "DELETE": 0,
         "NONE": 0
-      }
+      },
+      "operations_evaluated": 0,
+      "mis_targeted": 0,
+      "rate": null
     },
     {
       "file": "e5_mem0_synth_deepseekchat.json",
@@ -9075,7 +9087,10 @@
         "UPDATE": 0,
         "DELETE": 0,
         "NONE": 0
-      }
+      },
+      "operations_evaluated": 0,
+      "mis_targeted": 0,
+      "rate": null
     },
     {
       "file": "e5_mem0_synth_qwenplus.json",
@@ -9084,79 +9099,142 @@
         "UPDATE": 0,
         "DELETE": 0,
         "NONE": 0
-      }
+      },
+      "operations_evaluated": 0,
+      "mis_targeted": 0,
+      "rate": null
     },
     {
       "file": "e5_langmem_lme_deepseekchat.json",
       "operations_evaluated": 147,
       "mis_targeted": 4,
-      "rate": 0.0272
+      "rate": 0.0272,
+      "operations": {
+        "ADD": 592,
+        "UPDATE": 147,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_lme_qwenplus.json",
       "operations_evaluated": 222,
       "mis_targeted": 93,
-      "rate": 0.4189
+      "rate": 0.4189,
+      "operations": {
+        "ADD": 342,
+        "UPDATE": 222,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_p264_deepseekchat.json",
       "operations_evaluated": 111,
       "mis_targeted": 1,
-      "rate": 0.009
+      "rate": 0.009,
+      "operations": {
+        "ADD": 214,
+        "UPDATE": 111,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_p264_qwenplus.json",
       "operations_evaluated": 230,
       "mis_targeted": 102,
-      "rate": 0.4435
+      "rate": 0.4435,
+      "operations": {
+        "ADD": 180,
+        "UPDATE": 230,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_synth_deepseekchat.json",
       "operations_evaluated": 83,
       "mis_targeted": 8,
-      "rate": 0.0964
+      "rate": 0.0964,
+      "operations": {
+        "ADD": 113,
+        "UPDATE": 83,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_synth_qwenplus.json",
       "operations_evaluated": 121,
       "mis_targeted": 42,
-      "rate": 0.3471
+      "rate": 0.3471,
+      "operations": {
+        "ADD": 128,
+        "UPDATE": 121,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_fd_lme_deepseekchat.json",
       "operations_evaluated": 152,
       "mis_targeted": 8,
-      "rate": 0.0526
+      "rate": 0.0526,
+      "operations": {
+        "ADD": 424,
+        "UPDATE": 152,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_fd_lme_qwenplus.json",
       "operations_evaluated": 235,
       "mis_targeted": 90,
-      "rate": 0.383
+      "rate": 0.383,
+      "operations": {
+        "ADD": 317,
+        "UPDATE": 235,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_fd_p264_deepseekchat.json",
       "operations_evaluated": 105,
       "mis_targeted": 3,
-      "rate": 0.0286
+      "rate": 0.0286,
+      "operations": {
+        "ADD": 220,
+        "UPDATE": 105,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_fd_p264_qwenplus.json",
       "operations_evaluated": 278,
       "mis_targeted": 136,
-      "rate": 0.4892
+      "rate": 0.4892,
+      "operations": {
+        "ADD": 287,
+        "UPDATE": 278,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_fd_synth_deepseekchat.json",
       "operations_evaluated": 72,
       "mis_targeted": 1,
-      "rate": 0.0139
+      "rate": 0.0139,
+      "operations": {
+        "ADD": 125,
+        "UPDATE": 72,
+        "DELETE": 0
+      }
     },
     {
       "file": "e5_langmem_fd_synth_qwenplus.json",
       "operations_evaluated": 141,
       "mis_targeted": 41,
-      "rate": 0.2908
+      "rate": 0.2908,
+      "operations": {
+        "ADD": 171,
+        "UPDATE": 141,
+        "DELETE": 0
+      }
     }
   ],
   "restricted_view": [

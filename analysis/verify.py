@@ -55,6 +55,27 @@ assert sum(D['subject']['class_counts'].values()) == 830
 assert len(D['rank']['results']) == 9
 assert len(D['restricted_view']) == 6
 
+deployed = read('deployed_operation_counts.csv')
+assert len(deployed) == len(D['deployed']) == 18
+assert len({r['source_file'] for r in deployed}) == 18
+for row, item in zip(deployed, D['deployed']):
+    assert row['source_file'] == item['file']
+    for column, key in [('adds', 'ADD'), ('updates', 'UPDATE'), ('deletes', 'DELETE')]:
+        assert int(row[column]) == item['operations'][key]
+    denominator = item['operations']['UPDATE'] + item['operations']['DELETE']
+    assert denominator == item['operations_evaluated'] == int(row['operations_evaluated'])
+    assert int(row['wrong']) == item['mis_targeted']
+    assert item['operations']['DELETE'] == 0
+    if denominator:
+        assert item['rate'] == round(item['mis_targeted']/denominator, 4) == float(row['rate'])
+        assert row['count_method'] == 'adjacent_store_state_changes'
+    else:
+        assert item['rate'] is None and row['rate'] == '' and item['mis_targeted'] == 0
+        assert row['count_method'] == 'returned_write_events'
+provenance = json.loads((ROOT/'data/provenance.json').read_text(encoding='utf-8'))
+assert provenance['deployed_operation_counts']['source_sha256'] == {r['source_file']:r['source_sha256'] for r in deployed}
+assert provenance['source_sha256']['evidence_results.json'] == hashlib.sha256((ROOT/'data/evidence_results.json').read_bytes()).hexdigest()
+
 out = ROOT / 'generated'
 out.mkdir(exist_ok=True)
 with (out / 'main_comparisons.csv').open('w', encoding='utf-8', newline='') as f:
@@ -64,6 +85,8 @@ with (out / 'main_comparisons.csv').open('w', encoding='utf-8', newline='') as f
 report = {
     'validation': 'passed',
     'main_rows': 297, 'main_cells': 33, 'main_readers': 10,
+    'deployed_runs': 18, 'deployed_zero_denominator_runs': 6,
+    'deployed_all_delete_counts_zero': True,
     'expanded_cells': 66, 'expanded_non_generated_cells': 55,
     'expanded_non_generated_positive_ci_cells': positive,
     'expanded_non_generated_mean_from_rounded_cells': sum(float(r['mean_accuracy_difference']) for r in non_generated)/55,

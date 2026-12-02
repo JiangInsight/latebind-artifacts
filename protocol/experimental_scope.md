@@ -23,3 +23,8 @@ The fixed-subject synthetic control has 830 pairs: 59 P1, 523 P2a/P2b, 121 N1, a
 Learned transfer fits logistic regression with C=1 and max_iter=2000, using cosine similarity or concatenated absolute-difference and elementwise-product features. Diagonal entries are training fits. Target calibration freezes source weights and refits the intercept, excluding sampled pairs from target evaluation. It uses ten draws, seed 20260821, sizes 16/64/256, and uniform or balanced sampling. Quartiles are not confidence intervals.
 
 The rank analysis reports nine reader contrasts using 20000 joint stream resamples, seed 20261126, conditional on displayed cutoffs. Restricted-view and deployed-layer probes use their own paired runs. Structural zero, missing, and inapplicable values must not be conflated.
+
+
+## Deployed-operation accounting
+
+LangMem events are changes between successive stored states: a new ID is INSERT (Adds), a changed text under an existing ID is UPDATE, and a removed ID is DELETE. Mem0 events are returned write-event records. These counts do not measure internal API calls. The target slot is inherited from the statement that created the ID; an UPDATE or DELETE is wrong when that slot differs from the current statement slot. Rate is Wrong divided by UPDATE plus DELETE. All 18 deployed-run traces were checked against summary and per-stream totals. All observed DELETE counts are zero. Mem0 has Wrong = 0 and an inapplicable rate because its denominator is zero.

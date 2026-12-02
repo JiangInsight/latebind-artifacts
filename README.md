@@ -14,7 +14,7 @@ python analysis/verify.py
 python analysis/build_tables.py
 ```
 
-`verify.py` uses the Python standard library. It checks CSV/JSON agreement, inventories, model-arm coverage, expanded-table interval flags, and aggregate statistics, then writes `generated/validation.json` and `generated/main_comparisons.csv`. `build_tables.py` requires Matplotlib and writes eight LaTeX audit tables and `generated/fig_theta.pdf`. The scripts use repository-relative paths and make no network or model calls. A LaTeX installation is not needed to regenerate these files; compiling their fragments separately requires the appropriate table and longtable packages.
+`verify.py` uses the Python standard library. It checks CSV/JSON agreement, inventories, model-arm coverage, expanded-table interval flags, deployed-operation count consistency, and aggregate statistics, then writes `generated/validation.json` and `generated/main_comparisons.csv`. `build_tables.py` requires Matplotlib and writes nine LaTeX audit tables and `generated/fig_theta.pdf`. The scripts use repository-relative paths and make no network or model calls. A LaTeX installation is not needed to regenerate these files; compiling their fragments separately requires the appropriate table and longtable packages.
 
 These commands reproduce tables and the figure **from stored summaries**. They do not rerun model experiments, generate the source benchmarks, or rebootstrap unavailable expanded-study outcomes. Last-digit differences can arise when aggregating already-rounded cell summaries. In particular, the 55-cell mean computed from the two-decimal expanded table is not a recovery of unrounded per-query accuracy.
 
@@ -32,17 +32,21 @@ These commands reproduce tables and the figure **from stored summaries**. They d
 | `data/expanded_two_arm_66_cells.csv` | Long-form expanded superseding-query table: reader label/full name, unit, lb-pivot-minus-RAG mean accuracy difference, 95% CI direction, precision and provenance. Blank `ci_lower`/`ci_upper` are intentional. |
 | `data/expanded_missing_raw_cells.csv` | Recovery inventory of 23 expected expanded-run files not found; model names use archived naming. It does not invalidate or replace the author-supplied table. |
 | `data/pair_diagnostics_table1.csv` | The 20 reported construction/backend diagnostic rows, with A/B/C2/D/E AUROC and task-A best-F1 structural rates. Rounded transcription of the manuscript table, not raw scoring outputs; KU task D is undefined because no N2 pairs exist. |
+| `data/deployed_operation_counts.csv` | All 18 deployed-run operation counts, evaluated denominators, wrong-target counts, rates, counting methods, and original source hashes. |
+| `data/deployed_schema.json` | Column definitions and mapping to the consolidated JSON. |
 | `data/provenance.json` | Counts, scope, hashes of supplied source files, and confirmation that the expanded CSV agrees with the manuscript superseding-query table. |
 | `protocol/prompts.md` | Prompt wording extracted from the supplied experiment appendix, with display-only line wrapping. |
 | `protocol/experimental_scope.md` | Construction, decoding, pairing, calibration, and uncertainty scope needed to interpret these summaries. |
 
-JSON sections `main`, `learned`, `calibration`, and `weighted` match the four corresponding CSVs. `expanded_two_arm` stores the rounded 66-cell table and author interval flags. `thresholds` stores 15 threshold-grid rows; `threshold_pivot` stores the paired query-pivot baselines. `restricted_view` stores six rows ordered as unit, reader, full, k=4, k=2, k=1, and RAG. `rank` contains nine paired contrasts and stored interval endpoints, resampling scope, seed, and resample count. `subject` contains the 830-pair controlled-subset summary. `deployed` contains 18 separately executed operation-count summaries.
+JSON sections `main`, `learned`, `calibration`, and `weighted` match the four corresponding CSVs. `expanded_two_arm` stores the rounded 66-cell table and author interval flags. `thresholds` stores 15 threshold-grid rows; `threshold_pivot` stores the paired query-pivot baselines. `restricted_view` stores six rows ordered as unit, reader, full, k=4, k=2, k=1, and RAG. `rank` contains nine paired contrasts and stored interval endpoints, resampling scope, seed, and resample count. `subject` contains the 830-pair controlled-subset summary. `deployed` contains 18 separately executed operation-count summaries, matching `deployed_operation_counts.csv`. Each entry retains ADD/UPDATE/DELETE counts, `operations_evaluated` (= UPDATE + DELETE), `mis_targeted`, and `rate`; a zero denominator gives JSON `null` and a blank CSV rate, rendered N/A. Mem0 also retains the archived NONE count.
 
 ## Interpretation
 
 The main run is an **unbalanced 33-cell inventory with ten readers**, not a 3-by-11 design. The expanded two-arm run has six units and eleven readers (66 cells); its non-generated summary uses five units and eleven readers (55 cells). Their pooled estimates must not be mixed. In the main archive, arm `latebind` corresponds to the paper's pairwise read-time comparator; `lb-pivot` is the proposed query-conditioned arm.
 
 Expanded CI labels `above_zero`, `below_zero`, and `includes_zero` preserve the table's bold, underlined, and plain entries. “Includes zero” is not evidence of equivalence. Main-run sign tests are descriptive because readers share streams. Rank intervals are from a different probe with joint stream resampling and fixed displayed cutoffs.
+
+LangMem operation counts come from changes between adjacent stored states; INSERT is displayed as Adds. Mem0 counts come from returned write-event records. Neither is a count of internal API calls. All 18 original deployed-run traces were available for checking these counts; the 23 missing raw files above belong to the expanded two-arm study. All observed DELETE counts are zero, including the custom LangMem runs that enable deletion. Wrong counts observed mis-targeted UPDATE/DELETE events. Mem0 has Wrong = 0 and Rate = N/A because it has no UPDATE/DELETE events; N/A is not a measured zero error rate. The deposit includes these aggregates and original source hashes, not the raw conversational traces.
 
 ## Resource access and licensing
 

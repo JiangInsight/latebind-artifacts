@@ -1,0 +1,20 @@
+{
+  "file": "deployed_operation_counts.csv",
+  "rows": 18,
+  "columns": {
+    "configuration": "Mem0, LangMem custom, or LangMem default",
+    "unit": "lme, p264, or synth",
+    "reader": "DS = deepseek-chat; Q-pl = qwen-plus",
+    "adds": "Observed ADD events (Mem0) or INSERT state changes (LangMem)",
+    "updates": "Observed UPDATE events or state changes",
+    "deletes": "Observed DELETE events or state changes; all 18 runs are zero",
+    "wrong": "Number of observed UPDATE/DELETE events whose target creation slot differs from the currently ingested statement slot; zero for Mem0",
+    "operations_evaluated": "updates + deletes",
+    "rate": "wrong / operations_evaluated, rounded to four decimals; empty when denominator is zero, rendered N/A",
+    "count_method": "returned_write_events for Mem0; adjacent_store_state_changes for LangMem",
+    "source_file": "Original archived result basename",
+    "source_sha256": "SHA-256 of the original archived result file"
+  },
+  "scope": "Counts recovered from all 18 original deployed-run traces and checked against available run summaries and per-stream totals. This deposit contains aggregate counts and source hashes, not the raw conversational traces. Counts are not internal API call counts.",
+  "json_mapping": "Each evidence_results.json deployed entry has operations.ADD/UPDATE/DELETE, operations_evaluated, mis_targeted, and rate. Mem0 also retains its original operations.NONE field. A zero-denominator rate is JSON null."
+}
