@@ -1,0 +1,23 @@
+{
+  "dataset": "LATEBIND result summaries and audit artifacts",
+  "version": "1.0.0",
+  "scope": "Results and audit regeneration; not a complete raw-data or model-execution archive",
+  "counts": {
+    "main_rows": 297,
+    "main_cells": 33,
+    "learned_rows": 18,
+    "calibration_rows": 108,
+    "weighted_rows": 15,
+    "expanded_cells": 66,
+    "expanded_non_generated_cells": 55,
+    "expanded_missing_raw_files": 23
+  },
+  "source_sha256": {
+    "evidence_results.json": "f2f9aa912ffe9a89c1274c87b788f9b8ff2d1c2878de5eb4e6fd982b3d152333",
+    "main_33_cells_all_arms.csv": "750874bd9b2444ff0a2b137ba811eb493cad102ed9720428aa0e0bbae4e85901",
+    "calibration_repeats.csv": "5c199a34e7c18c68745cdd0facbe2ca87099f9ac8a454bc83a9cc48d3fd4aa9c",
+    "learned_matrix_18_cells.csv": "a005c159d4454ef118fd6ffab523e11332222f519ed1b4549c50c701412da72d",
+    "weighted_threshold_sensitivity.csv": "88f50df7fdf89e6d6e086683c4969aa32a3aed37bdbba89cd5bc5c01c8293acd"
+  },
+  "current_manuscript_table3_matches": true
+}

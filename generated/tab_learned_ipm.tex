@@ -1,0 +1,30 @@
+\begin{table}[H]
+\centering\small
+\caption{Complete learned-rule audit. Diagonal entries are training fits; off-diagonal entries evaluate cross-construction transfer. Hum denotes the human-turn LongMemEval pair set, not the downstream lme unit. Pair features are $[|a-b|,a\odot b]$.}
+\label{tab:learned}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrr@{}}
+\toprule
+Features & Source/target & AUROC & $f_m$ & $f_s$ \\
+\midrule
+Cosine & Extr$\to$Extr & 0.8895 & 0.0721 & 0.3986 \\
+Cosine & Extr$\to$Hum & 0.9738 & 0.0005 & 0.8108 \\
+Cosine & Extr$\to$Gen & 0.5362 & 0.3227 & 0.8896 \\
+Cosine & Hum$\to$Extr & 0.8895 & 0.0055 & 0.7124 \\
+Cosine & Hum$\to$Hum & 0.9738 & 0.0000 & 0.9865 \\
+Cosine & Hum$\to$Gen & 0.5362 & 0.0182 & 0.9433 \\
+Cosine & Gen$\to$Extr & 0.8895 & 0.4335 & 0.0451 \\
+Cosine & Gen$\to$Hum & 0.9738 & 0.0581 & 0.0676 \\
+Cosine & Gen$\to$Gen & 0.5362 & 0.7000 & 0.0418 \\
+Pair & Extr$\to$Extr & 0.9705 & 0.0271 & 0.2591 \\
+Pair & Extr$\to$Hum & 0.9545 & 0.0010 & 0.7703 \\
+Pair & Extr$\to$Gen & 0.6283 & 0.1530 & 0.8731 \\
+Pair & Hum$\to$Extr & 0.8900 & 0.0067 & 0.7087 \\
+Pair & Hum$\to$Hum & 0.9886 & 0.0000 & 0.9865 \\
+Pair & Hum$\to$Gen & 0.5349 & 0.0182 & 0.9418 \\
+Pair & Gen$\to$Extr & 0.8442 & 0.3498 & 0.1620 \\
+Pair & Gen$\to$Hum & 0.7429 & 0.2366 & 0.4189 \\
+Pair & Gen$\to$Gen & 0.9910 & 0.0894 & 0.0030 \\
+\bottomrule
+\end{tabular}
+\end{table}

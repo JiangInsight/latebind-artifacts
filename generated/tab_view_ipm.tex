@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering\small
+\caption{Restricted candidate-view probe: superseding-query accuracy. DS is DeepSeek-chat and Q-pl is Qwen-plus. This is a separate paired run. Full and four-candidate views require 7 and 4 uncached query-record judgments, or 1.75 and 1.00 calls amortized over four permutations.}
+\label{tab:view}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrrrrr@{}}
+\toprule
+Unit & Reader & Full & $k=4$ & $k=2$ & $k=1$ & RAG \\
+\midrule
+p264 & DS & 0.1698 & 0.1698 & 0.1321 & 0.0566 & 0.0189 \\
+p264 & Q-pl & 0.6509 & 0.6604 & 0.4906 & 0.1132 & 0.0401 \\
+p36 & DS & 0.0647 & 0.0647 & 0.0612 & 0.0108 & 0.0252 \\
+p36 & Q-pl & 0.3561 & 0.3633 & 0.2878 & 0.0540 & 0.0216 \\
+synth & DS & 0.5893 & 0.5893 & 0.4107 & 0.1071 & 0.3929 \\
+synth & Q-pl & 0.8571 & 0.8036 & 0.5714 & 0.1071 & 0.6964 \\
+\bottomrule
+\end{tabular}
+\end{table}

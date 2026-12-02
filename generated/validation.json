@@ -1,0 +1,24 @@
+{
+  "validation": "passed",
+  "main_rows": 297,
+  "main_cells": 33,
+  "main_readers": 10,
+  "expanded_cells": 66,
+  "expanded_non_generated_cells": 55,
+  "expanded_non_generated_positive_ci_cells": 43,
+  "expanded_non_generated_mean_from_rounded_cells": 0.23345454545454544,
+  "expanded_all_mean_from_rounded_cells": 0.2034848484848485,
+  "precision_note": "Aggregate differences computed from stored rounded summaries may differ in their last digits from unrounded author analyses.",
+  "expanded_ci_note": "Interval direction is checked against author table flags. Endpoints and bootstrap recomputation are not available in this deposit.",
+  "source_files": {
+    "data/calibration_repeats.csv": "5c199a34e7c18c68745cdd0facbe2ca87099f9ac8a454bc83a9cc48d3fd4aa9c",
+    "data/evidence_results.json": "f2f9aa912ffe9a89c1274c87b788f9b8ff2d1c2878de5eb4e6fd982b3d152333",
+    "data/expanded_missing_raw_cells.csv": "f7367fb3bb3f6282c4d7af62d1fe48ee9fcaadaea39ee977f6706bd5615507a4",
+    "data/expanded_two_arm_66_cells.csv": "93f5b6f758d572c6d7b540983ddc22e02c0306cad3793e3116431b1933c2431b",
+    "data/learned_matrix_18_cells.csv": "a005c159d4454ef118fd6ffab523e11332222f519ed1b4549c50c701412da72d",
+    "data/main_33_cells_all_arms.csv": "750874bd9b2444ff0a2b137ba811eb493cad102ed9720428aa0e0bbae4e85901",
+    "data/pair_diagnostics_table1.csv": "5c26f3778a7361d9b1ddf786ffdb2caf5252be386c3cc3dfad0efb24db95282e",
+    "data/provenance.json": "48c48f7062d9d7a2d917c9c8265678bc734dc9485b9795d354b5fdab49c306be",
+    "data/weighted_threshold_sensitivity.csv": "88f50df7fdf89e6d6e086683c4969aa32a3aed37bdbba89cd5bc5c01c8293acd"
+  }
+}

@@ -1,0 +1,24 @@
+\begin{table}[H]
+\centering\small
+\caption{Weighted structural-loss sensitivity for DeepSeek-chat on the existing threshold grid. All tied minimizers are shown. At weights 5 and 10, a minimizing setting attains grid-best accuracy in each unit; this does not imply low error on both structural metrics.}
+\label{tab:weighted}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrlrrr@{}}
+\toprule
+Unit & $\lambda$ & Minimizing $\theta$ & $f_m$ & $f_s$ & Accuracy \\
+\midrule
+lme & 1 & 0.53 & 0.1528 & 0.0590 & 0.4514 \\
+lme & 2 & 0.53 & 0.1528 & 0.0590 & 0.4514 \\
+lme & 5 & 0.65 & 0.0278 & 0.4271 & 0.4792 \\
+lme & 10 & 0.65 & 0.0278 & 0.4271 & 0.4792 \\
+p264 & 1 & 0.65 & 0.3141 & 0.0094 & 0.2767 \\
+p264 & 2 & 0.80 & 0.0078 & 0.3726 & 0.4969 \\
+p264 & 5 & 0.80 & 0.0078 & 0.3726 & 0.4969 \\
+p264 & 10 & 0.80 & 0.0078 & 0.3726 & 0.4969 \\
+synth & 1 & 0.53 & 0.6639 & 0.0804 & 0.1905 \\
+synth & 2 & 0.90, 0.95 & 0.0000 & 1.0000 & 0.4048 \\
+synth & 5 & 0.90, 0.95 & 0.0000 & 1.0000 & 0.4048 \\
+synth & 10 & 0.90, 0.95 & 0.0000 & 1.0000 & 0.4048 \\
+\bottomrule
+\end{tabular}
+\end{table}

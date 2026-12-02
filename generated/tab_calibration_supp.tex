@@ -1,0 +1,18 @@
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}lrlll@{}}
+\caption{Repeated cosine-only Extr-to-Hum calibration. Ten draws per feasible setting, seed 20260821. Degenerate draws lack one class. Balanced size 256 is infeasible because Hum has only 74 positive pairs. Quartiles are not confidence intervals; the sum of marginal medians is not the median summed loss.}\label{tab:scalib}\\
+\toprule
+Sampling & Size & $f_m$: median [Q1,Q3] & $f_s$: median [Q1,Q3] & Degenerate \\
+\midrule\endfirsthead
+\toprule
+Sampling & Size & $f_m$: median [Q1,Q3] & $f_s$: median [Q1,Q3] & Degenerate \\
+\midrule\endhead
+\bottomrule\endfoot
+Uniform & 16 & 0.0000 [0.0000, 0.0000] & 1.0000 [1.0000, 1.0000] & 10/10 \\
+Uniform & 64 & 0.0000 [0.0000, 0.0000] & 0.9794 [0.9246, 1.0000] & 4/10 \\
+Uniform & 256 & 0.0000 [0.0000, 0.0000] & 0.9860 [0.9753, 1.0000] & 1/10 \\
+Balanced & 16 & 0.0530 [0.0336, 0.0677] & 0.0985 [0.0606, 0.1894] & 0/10 \\
+Balanced & 64 & 0.0562 [0.0483, 0.0612] & 0.0714 [0.0536, 0.0952] & 0/10 \\
+Balanced & 256 & -- & -- & Infeasible \\
+\end{longtable}\normalsize
