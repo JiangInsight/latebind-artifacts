@@ -29,10 +29,10 @@ These commands reproduce tables and the figure **from stored summaries**. They d
 | `data/learned_matrix_18_cells.csv` | 18 rows: feature family, source, target, AUROC, sample counts, and `fm`/`fs`. Diagonal entries are training fits, not held-out validation. |
 | `data/calibration_repeats.csv` | 108 configuration summaries, including sample mode/size, feasibility, number of draws, seed, class-degenerate draws, and marginal medians/Q1/Q3 for `fm` and `fs`. These are quartiles over repeated draws, not confidence intervals. |
 | `data/weighted_threshold_sensitivity.csv` | 15 minimizing threshold settings, including ties; unit, false-merge weight `lambda`, threshold, structural rates, accuracy, and accuracy gap to the grid best. |
-| `data/expanded_two_arm_66_cells.csv` | Long-form Table 3: reader label/full name, unit, lb-pivot-minus-RAG mean accuracy difference, 95% CI direction, precision and provenance. Blank `ci_lower`/`ci_upper` are intentional. |
+| `data/expanded_two_arm_66_cells.csv` | Long-form expanded superseding-query table: reader label/full name, unit, lb-pivot-minus-RAG mean accuracy difference, 95% CI direction, precision and provenance. Blank `ci_lower`/`ci_upper` are intentional. |
 | `data/expanded_missing_raw_cells.csv` | Recovery inventory of 23 expected expanded-run files not found; model names use archived naming. It does not invalidate or replace the author-supplied table. |
-| `data/pair_diagnostics_table1.csv` | The 20 reported Table 1 construction/backend rows, with A/B/C2/D/E AUROC and task-A best-F1 structural rates. Rounded transcription of the manuscript table, not raw scoring outputs; KU task D is undefined because no N2 pairs exist. |
-| `data/provenance.json` | Counts, scope, hashes of supplied source files, and confirmation that the expanded CSV agrees with the current manuscript table. |
+| `data/pair_diagnostics_table1.csv` | The 20 reported construction/backend diagnostic rows, with A/B/C2/D/E AUROC and task-A best-F1 structural rates. Rounded transcription of the manuscript table, not raw scoring outputs; KU task D is undefined because no N2 pairs exist. |
+| `data/provenance.json` | Counts, scope, hashes of supplied source files, and confirmation that the expanded CSV agrees with the manuscript superseding-query table. |
 | `protocol/prompts.md` | Prompt wording extracted from the supplied experiment appendix, with display-only line wrapping. |
 | `protocol/experimental_scope.md` | Construction, decoding, pairing, calibration, and uncertainty scope needed to interpret these summaries. |
 
