@@ -12,9 +12,9 @@ The downstream lme unit has 72 usable LongMemEval knowledge-update items, three 
 
 ## Expanded two-arm study
 
-Six units (P463, P407, P138, P264, P36, synth) cross eleven readers. Cells report lb-pivot minus dense retrieval accuracy on superseding queries. Reported means are rounded to two decimals. CI status comes from the supplied table's typography: bold = above zero, underlined = below zero, plain = includes zero. The 95% interval endpoints and per-query outcomes are not available in the table export and are deliberately blank. The non-generated summary uses 55 equally weighted cells. This is distinct from the 33-cell main run.
+Six units (P463, P407, P138, P264, P36, synth) cross eleven readers. Cells report lb-pivot minus dense retrieval accuracy on superseding queries. Reported means are rounded to two decimals. CI status comes from the supplied table's typography: bold = above zero, underlined = below zero, plain = includes zero. The original table export deliberately retains blank interval endpoints. A separate evidence CSV now supplies recovered numerical intervals and absolute accuracies for 43 cells; endpoints remain unavailable for the other 23. The non-generated summary uses 55 equally weighted cells. This is distinct from the 33-cell main run.
 
-The recovery inventory identifies 23 expected expanded-run raw files that were not recovered. The missing-cell inventory is provided separately. Older available expanded-run raw files must not be pooled as if they were the complete reported 66-cell run.
+The recovery inventory identifies 23 expected expanded-run raw files that were not recovered. The missing-cell inventory is provided separately. The 43 available cells were checked against paired stream summaries and numerical bootstrap results. Their incomplete subset must not be pooled as if it were the complete reported 66-cell run. The added calibration and interval analyses are documented in `derived_analyses.md`.
 
 ## Additional analyses
 

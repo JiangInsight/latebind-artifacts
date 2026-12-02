@@ -1,0 +1,1484 @@
+{
+  "metadata": {
+    "seed": 20260821,
+    "sklearn": "1.8.0",
+    "numpy": "2.4.6",
+    "threshold": "score + intercept > 0 (probability > 0.5)",
+    "target_prior_note": "Known finite-population prevalence from labeled target pool; a retrospective diagnostic assumption, not an unlabeled deployment prior. Item-disjoint run uses calibration-side prevalence only.",
+    "objective_note": "Unweighted balanced fit minimizes equal-class logistic loss; importance weights target population logistic loss. Prior correction assumes class-conditional score stability and calibrated log odds. Frozen slope may be misspecified, so the two need not agree.",
+    "independence_note": "Exact-text overlap is not semantic identity. LongMemEval provenance IDs establish shared source items. Source-clean removes all lme-stream extracted pairs; fixed target item split excludes every cross-item-partition pair and has zero shared raw text.",
+    "source_hashes": {
+      "data/external/extracted_pairs.jsonl": "57ad323b1b2fd0b0a933bcba4a8f4065b97d924f3a270548c4897743b42c08a1",
+      "data/external/lme_pairs.jsonl": "95af04240159c66586a0fd0c6d2f368618ea9f4b543a2519e874c189c7fb7abd",
+      "data/parachain_pairs.jsonl": "c32fe5801fc11553e3d7be71f66eb5e5b035a61513985b39b8b013a2f7048561",
+      "results/embed_cache_pairs.npz": "3508630dd196530c42e375cfc31379b2cb486458f6f021c7ef874492732c8405",
+      "experiments/run_learned_transfer.py": "accbcf11f642c11753b487da0f0060862503516136c4b17c863a0e7cfafe8f36",
+      "experiments/run_learned_cut.py": "98ec07a1103857a26fb21e33dace93a045a066de48bdb9baad38845c6021242a",
+      "results/learned_transfer.json": "7d07cfd144befc0c4da88ed4cb2f0bff617089b6cbd07276e19110adab2adff5"
+    },
+    "item_split": {
+      "total_components": 70,
+      "calibration_components": 35,
+      "evaluation_components": 35,
+      "excluded_cross_partition_pairs": 5183,
+      "exact_text_overlap": 0,
+      "calibration_item_count": 36,
+      "evaluation_item_count": 36,
+      "split_identifiers_sha256": "590e4ecdee8968023e99c0b774357b0d2892a7e26227b6bee9fdcb759da4b17b"
+    },
+    "public_export_note": "Source-item identifiers and sampled row indices are omitted. Counts, metrics, source hashes, and a split-identifier checksum are retained."
+  },
+  "overlap": [
+    {
+      "source": "extracted",
+      "target": "lme",
+      "exact_shared_texts": 0,
+      "casefold_whitespace_shared_texts": 0,
+      "target_pairs_touching_shared_text": 0,
+      "shared_longmemeval_item_ids": 72,
+      "target_pairs_touching_shared_item": 10292
+    },
+    {
+      "source": "extracted",
+      "target": "parachain",
+      "exact_shared_texts": 3,
+      "casefold_whitespace_shared_texts": 3,
+      "target_pairs_touching_shared_text": 8,
+      "shared_longmemeval_item_ids": 0,
+      "target_pairs_touching_shared_item": 0
+    },
+    {
+      "source": "lme",
+      "target": "extracted",
+      "exact_shared_texts": 0,
+      "casefold_whitespace_shared_texts": 0,
+      "target_pairs_touching_shared_text": 0,
+      "shared_longmemeval_item_ids": 72,
+      "target_pairs_touching_shared_item": 1498
+    },
+    {
+      "source": "lme",
+      "target": "parachain",
+      "exact_shared_texts": 0,
+      "casefold_whitespace_shared_texts": 0,
+      "target_pairs_touching_shared_text": 0,
+      "shared_longmemeval_item_ids": 0,
+      "target_pairs_touching_shared_item": 0
+    },
+    {
+      "source": "parachain",
+      "target": "extracted",
+      "exact_shared_texts": 3,
+      "casefold_whitespace_shared_texts": 3,
+      "target_pairs_touching_shared_text": 39,
+      "shared_longmemeval_item_ids": 0,
+      "target_pairs_touching_shared_item": 0
+    },
+    {
+      "source": "parachain",
+      "target": "lme",
+      "exact_shared_texts": 0,
+      "casefold_whitespace_shared_texts": 0,
+      "target_pairs_touching_shared_text": 0,
+      "shared_longmemeval_item_ids": 0,
+      "target_pairs_touching_shared_item": 0
+    }
+  ],
+  "reproduction": [
+    {
+      "mode": "random",
+      "size": 16,
+      "metrics": {
+        "fm": {
+          "recomputed": {
+            "median": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          },
+          "archived": {
+            "median": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          },
+          "identical": true
+        },
+        "fs": {
+          "recomputed": {
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "archived": {
+            "median": 1.0,
+            "q1": 1.0,
+            "q3": 1.0
+          },
+          "identical": true
+        }
+      }
+    },
+    {
+      "mode": "random",
+      "size": 64,
+      "metrics": {
+        "fm": {
+          "recomputed": {
+            "median": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          },
+          "archived": {
+            "median": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          },
+          "identical": true
+        },
+        "fs": {
+          "recomputed": {
+            "median": 0.9794,
+            "q1": 0.9246,
+            "q3": 1.0
+          },
+          "archived": {
+            "median": 0.9794,
+            "q1": 0.9246,
+            "q3": 1.0
+          },
+          "identical": true
+        }
+      }
+    },
+    {
+      "mode": "random",
+      "size": 256,
+      "metrics": {
+        "fm": {
+          "recomputed": {
+            "median": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          },
+          "archived": {
+            "median": 0.0,
+            "q1": 0.0,
+            "q3": 0.0
+          },
+          "identical": true
+        },
+        "fs": {
+          "recomputed": {
+            "median": 0.986,
+            "q1": 0.9753,
+            "q3": 1.0
+          },
+          "archived": {
+            "median": 0.986,
+            "q1": 0.9753,
+            "q3": 1.0
+          },
+          "identical": true
+        }
+      }
+    },
+    {
+      "mode": "balanced",
+      "size": 16,
+      "metrics": {
+        "fm": {
+          "recomputed": {
+            "median": 0.053,
+            "q1": 0.0336,
+            "q3": 0.0677
+          },
+          "archived": {
+            "median": 0.053,
+            "q1": 0.0336,
+            "q3": 0.0677
+          },
+          "identical": true
+        },
+        "fs": {
+          "recomputed": {
+            "median": 0.0985,
+            "q1": 0.0606,
+            "q3": 0.1894
+          },
+          "archived": {
+            "median": 0.0985,
+            "q1": 0.0606,
+            "q3": 0.1894
+          },
+          "identical": true
+        }
+      }
+    },
+    {
+      "mode": "balanced",
+      "size": 64,
+      "metrics": {
+        "fm": {
+          "recomputed": {
+            "median": 0.0562,
+            "q1": 0.0483,
+            "q3": 0.0612
+          },
+          "archived": {
+            "median": 0.0562,
+            "q1": 0.0483,
+            "q3": 0.0612
+          },
+          "identical": true
+        },
+        "fs": {
+          "recomputed": {
+            "median": 0.0714,
+            "q1": 0.0536,
+            "q3": 0.0952
+          },
+          "archived": {
+            "median": 0.0714,
+            "q1": 0.0536,
+            "q3": 0.0952
+          },
+          "identical": true
+        }
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "scenario": "historical_pair_remainder",
+      "source_n": 6775,
+      "source_positive": 1864,
+      "calibration_pool_n": 10292,
+      "calibration_pool_positive": 74,
+      "evaluation_n": 10292,
+      "evaluation_positive": 74,
+      "assumed_target_prior": 0.007190050524679362,
+      "source_coefficient": 10.509844641362522,
+      "source_intercept": -7.7746480598984915,
+      "source_baseline": {
+        "n": 10292,
+        "n_positive": 74,
+        "fm": 0.0004893325504012527,
+        "fs": 0.8108108108108109,
+        "balanced_error": 0.4056500716806061,
+        "population_error": 0.006315584920326467,
+        "log_loss": 0.050483504052429885,
+        "brier": 0.006700124867266187,
+        "auroc": 0.9738484814820692
+      },
+      "settings": [
+        {
+          "mode": "random",
+          "size": 16,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 1.0,
+                "q1": 1.0,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.5,
+                "q1": 0.5,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.007201245620864149,
+                "q1": 0.007201245620864149,
+                "q3": 0.007201245620864149
+              },
+              "log_loss": {
+                "median": 0.23829315523841063,
+                "q1": 0.23829315523841063,
+                "q3": 0.23829315523841063
+              },
+              "brier": {
+                "median": 0.007201245620864033,
+                "q1": 0.007201245620864033,
+                "q3": 0.007201245620864033
+              },
+              "auroc": {
+                "median": 0.9738485299649777,
+                "q1": 0.9738329659791138,
+                "q3": 0.9738574709781336
+              },
+              "draws": 10,
+              "degenerate_draws": 10
+            }
+          }
+        },
+        {
+          "mode": "random",
+          "size": 64,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9794520547945205,
+                "q1": 0.9246575342465754,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.48972602739726023,
+                "q1": 0.4623287671232877,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.006990614000782167,
+                "q1": 0.006599530700039108,
+                "q3": 0.007235041063746578
+              },
+              "log_loss": {
+                "median": 0.04504019926314097,
+                "q1": 0.030914506214317485,
+                "q3": 0.23941146492275203
+              },
+              "brier": {
+                "median": 0.006347312473355826,
+                "q1": 0.005694417002606588,
+                "q3": 0.007235041063746462
+              },
+              "auroc": {
+                "median": 0.973797438368051,
+                "q1": 0.9735217147906087,
+                "q3": 0.9738892665077503
+              },
+              "draws": 10,
+              "degenerate_draws": 4
+            }
+          }
+        },
+        {
+          "mode": "random",
+          "size": 256,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9860133020344288,
+                "q1": 0.9753521126760564,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.4930066510172144,
+                "q1": 0.4876760563380282,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.007024711040255082,
+                "q1": 0.006900159426066162,
+                "q3": 0.0072738142686329214
+              },
+              "log_loss": {
+                "median": 0.027768122918547262,
+                "q1": 0.02732852503654288,
+                "q3": 0.028178051148773312
+              },
+              "brier": {
+                "median": 0.00595823733249891,
+                "q1": 0.005695601346386364,
+                "q3": 0.006536347333957415
+              },
+              "auroc": {
+                "median": 0.9736668165478545,
+                "q1": 0.9733952772705806,
+                "q3": 0.9739364415460491
+              },
+              "draws": 10,
+              "degenerate_draws": 1
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 16,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.052987267384916756,
+                "q1": 0.033692458374142996,
+                "q3": 0.06767874632713027
+              },
+              "fs": {
+                "median": 0.09848484848484848,
+                "q1": 0.06060606060606061,
+                "q3": 0.1893939393939394
+              },
+              "balanced_error": {
+                "median": 0.07541774255780133,
+                "q1": 0.06475343543169204,
+                "q3": 0.11089432523076011
+              },
+              "population_error": {
+                "median": 0.05327948618139354,
+                "q1": 0.034692487349163095,
+                "q3": 0.06756033476060724
+              },
+              "log_loss": {
+                "median": 0.30253762188106303,
+                "q1": 0.2388777508992853,
+                "q3": 0.3392106234497952
+              },
+              "brier": {
+                "median": 0.07791431813597866,
+                "q1": 0.05487165231199102,
+                "q3": 0.09194249526663877
+              },
+              "auroc": {
+                "median": 0.9721908111477162,
+                "q1": 0.971241429970617,
+                "q3": 0.9746898465556644
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "prior_corrected": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 1.0,
+                "q1": 1.0,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.5,
+                "q1": 0.5,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.006422732580770728,
+                "q1": 0.006422732580770728,
+                "q3": 0.006422732580770728
+              },
+              "log_loss": {
+                "median": 0.02631123928173211,
+                "q1": 0.02569041820183007,
+                "q3": 0.02761716615010082
+              },
+              "brier": {
+                "median": 0.005920442881529781,
+                "q1": 0.005838376704469907,
+                "q3": 0.00602242427732986
+              },
+              "auroc": {
+                "median": 0.9721908111477162,
+                "q1": 0.971241429970617,
+                "q3": 0.9746898465556644
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "importance_weighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9848484848484849,
+                "q1": 0.9848484848484849,
+                "q3": 0.9848484848484849
+              },
+              "balanced_error": {
+                "median": 0.49242424242424243,
+                "q1": 0.49242424242424243,
+                "q3": 0.49242424242424243
+              },
+              "population_error": {
+                "median": 0.00632541845075905,
+                "q1": 0.00632541845075905,
+                "q3": 0.00632541845075905
+              },
+              "log_loss": {
+                "median": 0.025557312186585225,
+                "q1": 0.025231884714696926,
+                "q3": 0.025667328271396665
+              },
+              "brier": {
+                "median": 0.00537973735818984,
+                "q1": 0.005306619489585999,
+                "q3": 0.005431844824496843
+              },
+              "auroc": {
+                "median": 0.9721908111477162,
+                "q1": 0.971241429970617,
+                "q3": 0.9746898465556644
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 64,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.056155507559395246,
+                "q1": 0.04827704692715492,
+                "q3": 0.06118692322795995
+              },
+              "fs": {
+                "median": 0.07142857142857142,
+                "q1": 0.05357142857142857,
+                "q3": 0.09523809523809523
+              },
+              "balanced_error": {
+                "median": 0.06678634540405598,
+                "q1": 0.06385865754116293,
+                "q3": 0.07524274681402111
+              },
+              "population_error": {
+                "median": 0.05616933906922174,
+                "q1": 0.048494329292139225,
+                "q3": 0.061253421978881506
+              },
+              "log_loss": {
+                "median": 0.31011883162848475,
+                "q1": 0.29260177231109813,
+                "q3": 0.32054311134339214
+              },
+              "brier": {
+                "median": 0.08064255109308238,
+                "q1": 0.07405600265403896,
+                "q3": 0.08465004063959211
+              },
+              "auroc": {
+                "median": 0.9722845548979457,
+                "q1": 0.9661808224173235,
+                "q3": 0.9807760184380054
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "prior_corrected": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 1.0,
+                "q1": 1.0,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.5,
+                "q1": 0.5,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.004106374657802112,
+                "q1": 0.004106374657802112,
+                "q3": 0.004106374657802112
+              },
+              "log_loss": {
+                "median": 0.017782934861144982,
+                "q1": 0.01757443691324437,
+                "q3": 0.018057535738603456
+              },
+              "brier": {
+                "median": 0.003763828101722963,
+                "q1": 0.003749655583518154,
+                "q3": 0.003823306561089523
+              },
+              "auroc": {
+                "median": 0.9722845548979457,
+                "q1": 0.9661808224173235,
+                "q3": 0.9807760184380054
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "importance_weighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 1.0,
+                "q1": 0.9761904761904762,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.5,
+                "q1": 0.4880952380952381,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.004106374657802112,
+                "q1": 0.004008603832616347,
+                "q3": 0.004106374657802112
+              },
+              "log_loss": {
+                "median": 0.018618120997632263,
+                "q1": 0.017909759276604424,
+                "q3": 0.01910405229380409
+              },
+              "brier": {
+                "median": 0.0035642517022442676,
+                "q1": 0.003504461472248904,
+                "q3": 0.0035942057351620164
+              },
+              "auroc": {
+                "median": 0.9722845548979457,
+                "q1": 0.9661808224173235,
+                "q3": 0.9807760184380054
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 256,
+          "infeasible": true
+        }
+      ]
+    },
+    {
+      "scenario": "source_without_lme_pair_remainder",
+      "source_n": 5277,
+      "source_positive": 1237,
+      "calibration_pool_n": 10292,
+      "calibration_pool_positive": 74,
+      "evaluation_n": 10292,
+      "evaluation_positive": 74,
+      "assumed_target_prior": 0.007190050524679362,
+      "source_coefficient": 13.278475679926826,
+      "source_intercept": -10.384111258820855,
+      "source_baseline": {
+        "n": 10292,
+        "n_positive": 74,
+        "fm": 9.786651008025054e-05,
+        "fs": 0.8918918918918919,
+        "balanced_error": 0.44599487920098607,
+        "population_error": 0.006509910610182666,
+        "log_loss": 0.026180387335766806,
+        "brier": 0.0052695599709964465,
+        "auroc": 0.9738484814820692
+      },
+      "settings": [
+        {
+          "mode": "random",
+          "size": 16,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 1.0,
+                "q1": 1.0,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.5,
+                "q1": 0.5,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.007201245620864149,
+                "q1": 0.007201245620864149,
+                "q3": 0.007201245620864149
+              },
+              "log_loss": {
+                "median": 0.22518564846544392,
+                "q1": 0.22518564846544392,
+                "q3": 0.22518564846544392
+              },
+              "brier": {
+                "median": 0.007201245620863109,
+                "q1": 0.007201245620863109,
+                "q3": 0.007201245620863109
+              },
+              "auroc": {
+                "median": 0.9738485299649777,
+                "q1": 0.9738329659791138,
+                "q3": 0.9738574709781336
+              },
+              "draws": 10,
+              "degenerate_draws": 10
+            }
+          }
+        },
+        {
+          "mode": "random",
+          "size": 64,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0002708025603151157
+              },
+              "fs": {
+                "median": 0.9383561643835616,
+                "q1": 0.8287671232876712,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.4691780821917808,
+                "q1": 0.41451896292399315,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.006697301525224873,
+                "q1": 0.006281775518185373,
+                "q3": 0.007235041063746578
+              },
+              "log_loss": {
+                "median": 0.04232136300932778,
+                "q1": 0.02904590611034829,
+                "q3": 0.2262424446256259
+              },
+              "brier": {
+                "median": 0.006436527989207805,
+                "q1": 0.00541732080288407,
+                "q3": 0.007235041063745533
+              },
+              "auroc": {
+                "median": 0.973797438368051,
+                "q1": 0.9735217147906087,
+                "q3": 0.9738892665077503
+              },
+              "draws": 10,
+              "degenerate_draws": 4
+            }
+          }
+        },
+        {
+          "mode": "random",
+          "size": 256,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9299687010954616,
+                "q1": 0.8908450704225352,
+                "q3": 0.9726027397260274
+              },
+              "balanced_error": {
+                "median": 0.4649843505477308,
+                "q1": 0.4454601669222561,
+                "q3": 0.4863013698630137
+              },
+              "population_error": {
+                "median": 0.0066261458748505375,
+                "q1": 0.006377042646472699,
+                "q3": 0.007074531685930649
+              },
+              "log_loss": {
+                "median": 0.025240960839421896,
+                "q1": 0.024557790410158438,
+                "q3": 0.02548068033831289
+              },
+              "brier": {
+                "median": 0.0055307945300494404,
+                "q1": 0.005245289678449377,
+                "q3": 0.006093808229803072
+              },
+              "auroc": {
+                "median": 0.9736668165478545,
+                "q1": 0.9733952772705806,
+                "q3": 0.9739364415460491
+              },
+              "draws": 10,
+              "degenerate_draws": 1
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 16,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.05675808031341822,
+                "q1": 0.03425563173359452,
+                "q3": 0.07529382957884427
+              },
+              "fs": {
+                "median": 0.09848484848484848,
+                "q1": 0.06060606060606061,
+                "q3": 0.1893939393939394
+              },
+              "balanced_error": {
+                "median": 0.07708277683791886,
+                "q1": 0.06875686344344523,
+                "q3": 0.11066171014750839
+              },
+              "population_error": {
+                "median": 0.05702608018684313,
+                "q1": 0.035252043596730245,
+                "q3": 0.07512650836901519
+              },
+              "log_loss": {
+                "median": 0.2679684919589506,
+                "q1": 0.1938089596938569,
+                "q3": 0.3110282388802871
+              },
+              "brier": {
+                "median": 0.06849140940145733,
+                "q1": 0.043488746391485686,
+                "q3": 0.08391770341836144
+              },
+              "auroc": {
+                "median": 0.9721908111477162,
+                "q1": 0.971241429970617,
+                "q3": 0.9746898465556644
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "prior_corrected": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9848484848484849,
+                "q1": 0.9848484848484849,
+                "q3": 0.9848484848484849
+              },
+              "balanced_error": {
+                "median": 0.49242424242424243,
+                "q1": 0.49242424242424243,
+                "q3": 0.49242424242424243
+              },
+              "population_error": {
+                "median": 0.00632541845075905,
+                "q1": 0.00632541845075905,
+                "q3": 0.00632541845075905
+              },
+              "log_loss": {
+                "median": 0.02388414982753939,
+                "q1": 0.023069977056140847,
+                "q3": 0.02582520190989016
+              },
+              "brier": {
+                "median": 0.005601228821348428,
+                "q1": 0.00546352369203903,
+                "q3": 0.005813823800151354
+              },
+              "auroc": {
+                "median": 0.9721908111477162,
+                "q1": 0.971241429970617,
+                "q3": 0.9746898465556644
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "importance_weighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9090909090909091,
+                "q1": 0.8977272727272727,
+                "q3": 0.9204545454545454
+              },
+              "balanced_error": {
+                "median": 0.45454545454545453,
+                "q1": 0.44886363636363635,
+                "q3": 0.4602395156263912
+              },
+              "population_error": {
+                "median": 0.0058388478007006615,
+                "q1": 0.0057658622031919035,
+                "q3": 0.005936161930712339
+              },
+              "log_loss": {
+                "median": 0.02358659126518916,
+                "q1": 0.023020460663125283,
+                "q3": 0.023706871482620483
+              },
+              "brier": {
+                "median": 0.004918804139284165,
+                "q1": 0.004893968068733821,
+                "q3": 0.00501493489619013
+              },
+              "auroc": {
+                "median": 0.9721908111477162,
+                "q1": 0.971241429970617,
+                "q3": 0.9746898465556644
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 64,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.059738857255055955,
+                "q1": 0.05019143923031612,
+                "q3": 0.062438641272334575
+              },
+              "fs": {
+                "median": 0.07142857142857142,
+                "q1": 0.05357142857142857,
+                "q3": 0.09523809523809523
+              },
+              "balanced_error": {
+                "median": 0.06798897646629828,
+                "q1": 0.06512323169990555,
+                "q3": 0.07553726870681514
+              },
+              "population_error": {
+                "median": 0.05968908877590927,
+                "q1": 0.050425303089558074,
+                "q3": 0.0625
+              },
+              "log_loss": {
+                "median": 0.27172709061733735,
+                "q1": 0.24967289289685626,
+                "q3": 0.27934289614770336
+              },
+              "brier": {
+                "median": 0.06958291990739149,
+                "q1": 0.06186765992551887,
+                "q3": 0.07231985297401282
+              },
+              "auroc": {
+                "median": 0.9722845548979457,
+                "q1": 0.9661808224173235,
+                "q3": 0.9807760184380054
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "prior_corrected": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9761904761904762,
+                "q1": 0.9761904761904762,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.4880952380952381,
+                "q1": 0.4880952380952381,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.004008603832616347,
+                "q1": 0.004008603832616347,
+                "q3": 0.004106374657802112
+              },
+              "log_loss": {
+                "median": 0.016199945296384112,
+                "q1": 0.015987008695453664,
+                "q3": 0.016482853133977966
+              },
+              "brier": {
+                "median": 0.003566474833816213,
+                "q1": 0.0035458084018482948,
+                "q3": 0.0036587602810021456
+              },
+              "auroc": {
+                "median": 0.9722845548979457,
+                "q1": 0.9661808224173235,
+                "q3": 0.9807760184380054
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "importance_weighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9523809523809523,
+                "q1": 0.9285714285714286,
+                "q3": 0.9523809523809523
+              },
+              "balanced_error": {
+                "median": 0.47619047619047616,
+                "q1": 0.4642857142857143,
+                "q3": 0.47619047619047616
+              },
+              "population_error": {
+                "median": 0.003910833007430583,
+                "q1": 0.003813062182244818,
+                "q3": 0.003910833007430583
+              },
+              "log_loss": {
+                "median": 0.016868519760322442,
+                "q1": 0.016169156244613417,
+                "q3": 0.01780607824452303
+              },
+              "brier": {
+                "median": 0.0033821333824750827,
+                "q1": 0.0032832889259220266,
+                "q3": 0.0033938795894739512
+              },
+              "auroc": {
+                "median": 0.9722845548979457,
+                "q1": 0.9661808224173235,
+                "q3": 0.9807760184380054
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 256,
+          "infeasible": true
+        }
+      ]
+    },
+    {
+      "scenario": "source_without_lme_item_disjoint_calibration",
+      "source_n": 5277,
+      "source_positive": 1237,
+      "calibration_pool_n": 2626,
+      "calibration_pool_positive": 38,
+      "evaluation_n": 2483,
+      "evaluation_positive": 36,
+      "assumed_target_prior": 0.014470677837014471,
+      "source_coefficient": 13.278475679926826,
+      "source_intercept": -10.384111258820855,
+      "source_baseline": {
+        "n": 2483,
+        "n_positive": 36,
+        "fm": 0.0,
+        "fs": 0.8611111111111112,
+        "balanced_error": 0.4305555555555556,
+        "population_error": 0.012484897301651228,
+        "log_loss": 0.03853882613054945,
+        "brier": 0.009642385904877135,
+        "auroc": 0.985458384416292
+      },
+      "settings": [
+        {
+          "mode": "random",
+          "size": 16,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 1.0,
+                "q1": 1.0,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.5,
+                "q1": 0.5,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.01449859041482078,
+                "q1": 0.01449859041482078,
+                "q3": 0.01449859041482078
+              },
+              "log_loss": {
+                "median": 0.4526779641309143,
+                "q1": 0.4526779641309143,
+                "q3": 0.4526779641309143
+              },
+              "brier": {
+                "median": 0.014498590414818697,
+                "q1": 0.014498590414818697,
+                "q3": 0.014498590414818697
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 9
+            }
+          }
+        },
+        {
+          "mode": "random",
+          "size": 64,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9583333333333333,
+                "q1": 0.8611111111111112,
+                "q3": 1.0
+              },
+              "balanced_error": {
+                "median": 0.47916666666666663,
+                "q1": 0.4305555555555556,
+                "q3": 0.5
+              },
+              "population_error": {
+                "median": 0.013894482480869915,
+                "q1": 0.012484897301651228,
+                "q3": 0.01449859041482078
+              },
+              "log_loss": {
+                "median": 0.25015022480907434,
+                "q1": 0.03970514274114675,
+                "q3": 0.4526779641309143
+              },
+              "brier": {
+                "median": 0.012615289913663369,
+                "q1": 0.010134110182469725,
+                "q3": 0.014498590414818697
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 5
+            }
+          }
+        },
+        {
+          "mode": "random",
+          "size": 256,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.8888888888888888,
+                "q1": 0.8611111111111112,
+                "q3": 0.9722222222222222
+              },
+              "balanced_error": {
+                "median": 0.4444444444444444,
+                "q1": 0.4305555555555556,
+                "q3": 0.4861111111111111
+              },
+              "population_error": {
+                "median": 0.01288763592428514,
+                "q1": 0.012484897301651228,
+                "q3": 0.014095851792186871
+              },
+              "log_loss": {
+                "median": 0.04113162684255306,
+                "q1": 0.03879277561087127,
+                "q3": 0.04603444964509871
+              },
+              "brier": {
+                "median": 0.010506042980008377,
+                "q1": 0.009753954196662272,
+                "q3": 0.011923607216839554
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 16,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.030036779730281977,
+                "q1": 0.01951369023293829,
+                "q3": 0.04679199019207192
+              },
+              "fs": {
+                "median": 0.08333333333333333,
+                "q1": 0.027777777777777776,
+                "q3": 0.16666666666666666
+              },
+              "balanced_error": {
+                "median": 0.055050401852608635,
+                "q1": 0.04791013939971848,
+                "q3": 0.09375425691322707
+              },
+              "population_error": {
+                "median": 0.030809504631494157,
+                "q1": 0.021647200966572695,
+                "q3": 0.04651631091421667
+              },
+              "log_loss": {
+                "median": 0.22830647303804488,
+                "q1": 0.18059520230877116,
+                "q3": 0.2611887775902482
+              },
+              "brier": {
+                "median": 0.05303494327937037,
+                "q1": 0.0376150946581427,
+                "q3": 0.06460012448834254
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "prior_corrected": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9305555555555556,
+                "q1": 0.9166666666666666,
+                "q3": 0.9861111111111112
+              },
+              "balanced_error": {
+                "median": 0.4652777777777778,
+                "q1": 0.4583333333333333,
+                "q3": 0.4930555555555556
+              },
+              "population_error": {
+                "median": 0.013491743858236004,
+                "q1": 0.013290374546919049,
+                "q3": 0.014297221103503826
+              },
+              "log_loss": {
+                "median": 0.043249490677725065,
+                "q1": 0.041894504939688264,
+                "q3": 0.04599855329861817
+              },
+              "brier": {
+                "median": 0.011405863834807763,
+                "q1": 0.011098221475436862,
+                "q3": 0.01190623134086555
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "importance_weighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.8888888888888888,
+                "q1": 0.8611111111111112,
+                "q3": 0.9861111111111112
+              },
+              "balanced_error": {
+                "median": 0.4444444444444444,
+                "q1": 0.4305555555555556,
+                "q3": 0.4930555555555556
+              },
+              "population_error": {
+                "median": 0.01288763592428514,
+                "q1": 0.012484897301651228,
+                "q3": 0.014297221103503826
+              },
+              "log_loss": {
+                "median": 0.04085521149309197,
+                "q1": 0.03890960763184671,
+                "q3": 0.04594729341407893
+              },
+              "brier": {
+                "median": 0.01071499469550426,
+                "q1": 0.009535607285220684,
+                "q3": 0.011902342379006762
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 64,
+          "methods": {
+            "unweighted": {
+              "fm": {
+                "median": 0.030036779730281977,
+                "q1": 0.028708622803432775,
+                "q3": 0.04311401716387413
+              },
+              "fs": {
+                "median": 0.08333333333333333,
+                "q1": 0.027777777777777776,
+                "q3": 0.08333333333333333
+              },
+              "balanced_error": {
+                "median": 0.05525473368750851,
+                "q1": 0.037591381737274665,
+                "q3": 0.05648072469690778
+              },
+              "population_error": {
+                "median": 0.03080950463149416,
+                "q1": 0.029500604107933953,
+                "q3": 0.042891663310511474
+              },
+              "log_loss": {
+                "median": 0.23164407993103248,
+                "q1": 0.22470945471857182,
+                "q3": 0.2529605391292199
+              },
+              "brier": {
+                "median": 0.05414956978488797,
+                "q1": 0.051772680738996255,
+                "q3": 0.06163969455330107
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "prior_corrected": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.9166666666666666,
+                "q1": 0.9166666666666666,
+                "q3": 0.9166666666666666
+              },
+              "balanced_error": {
+                "median": 0.4583333333333333,
+                "q1": 0.4583333333333333,
+                "q3": 0.4583333333333333
+              },
+              "population_error": {
+                "median": 0.013290374546919049,
+                "q1": 0.013290374546919049,
+                "q3": 0.013290374546919049
+              },
+              "log_loss": {
+                "median": 0.043079739595120924,
+                "q1": 0.042198276372690226,
+                "q3": 0.04339881521324153
+              },
+              "brier": {
+                "median": 0.01137227573578718,
+                "q1": 0.011172531285633846,
+                "q3": 0.011439641554590416
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            },
+            "importance_weighted": {
+              "fm": {
+                "median": 0.0,
+                "q1": 0.0,
+                "q3": 0.0
+              },
+              "fs": {
+                "median": 0.8611111111111112,
+                "q1": 0.8611111111111112,
+                "q3": 0.8819444444444444
+              },
+              "balanced_error": {
+                "median": 0.4305555555555556,
+                "q1": 0.4305555555555556,
+                "q3": 0.4409722222222222
+              },
+              "population_error": {
+                "median": 0.012484897301651228,
+                "q1": 0.012484897301651228,
+                "q3": 0.012786951268626662
+              },
+              "log_loss": {
+                "median": 0.03965188426327754,
+                "q1": 0.03922310666954017,
+                "q3": 0.04012620728117898
+              },
+              "brier": {
+                "median": 0.010399194501401903,
+                "q1": 0.009935042733642641,
+                "q3": 0.010578724061356286
+              },
+              "auroc": {
+                "median": 0.985458384416292,
+                "q1": 0.985458384416292,
+                "q3": 0.985458384416292
+              },
+              "draws": 10,
+              "degenerate_draws": 0
+            }
+          }
+        },
+        {
+          "mode": "balanced",
+          "size": 256,
+          "infeasible": true
+        }
+      ]
+    }
+  ]
+}

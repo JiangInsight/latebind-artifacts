@@ -55,6 +55,47 @@ assert sum(D['subject']['class_counts'].values()) == 830
 assert len(D['rank']['results']) == 9
 assert len(D['restricted_view']) == 6
 
+calibration_audit = json.loads((ROOT/'data/calibration_objective_audit.json').read_text(encoding='utf-8'))
+calibration_rows = read('calibration_objective_summary.csv')
+calibration_by_key = {(r['scenario'], r['mode'], int(r['size']), r['method']):r for r in calibration_rows}
+assert len(calibration_by_key) == len(calibration_rows)
+expected_keys = set()
+for scenario in calibration_audit['scenarios']:
+    for setting in scenario['settings']:
+        for method, values in setting.get('methods', {}).items():
+            key = (scenario['scenario'], setting['mode'], setting['size'], method)
+            expected_keys.add(key)
+            row = calibration_by_key[key]
+            assert int(row['degenerate']) == values['degenerate_draws']
+            for metric in ('fm', 'fs', 'balanced_error', 'population_error', 'log_loss'):
+                for quantile in ('median', 'q1', 'q3'):
+                    assert float(row[metric+'_'+quantile]) == values[metric][quantile]
+assert expected_keys == set(calibration_by_key)
+assert all(metric['identical'] for r in calibration_audit['reproduction'] for metric in r['metrics'].values())
+split = calibration_audit['metadata']['item_split']
+assert 'calibration_ids' not in split and 'evaluation_ids' not in split
+assert split['calibration_item_count'] == split['evaluation_item_count'] == 36
+assert split['exact_text_overlap'] == 0
+
+expanded_evidence = read('expanded_66_cells_evidence.csv')
+assert len(expanded_evidence) == 66
+table_cells = {(r['reader'], r['unit'].upper()):r for r in expanded}
+recovered = 0
+for row in expanded_evidence:
+    cell = table_cells[(row['table_model_label'], row['unit'].upper())]
+    assert float(row['table_reported_delta']) == float(cell['mean_accuracy_difference'])
+    assert row['table_reported_interval_sign'] == cell['ci_status']
+    if row['ci95_low'] == '':
+        assert all(row[k] == '' for k in ('ci95_high', 'lb_sup_accuracy', 'rag_sup_accuracy', 'delta_sup'))
+        continue
+    recovered += 1
+    lo, hi = float(row['ci95_low']), float(row['ci95_high'])
+    sign = 'above_zero' if lo > 0 else 'below_zero' if hi < 0 else 'includes_zero'
+    assert sign == row['numeric_interval_sign'] == row['table_reported_interval_sign']
+    assert abs(float(row['lb_sup_accuracy']) - float(row['rag_sup_accuracy']) - float(row['delta_sup'])) < 1e-12
+    assert f"{float(row['delta_sup']):.2f}" == f"{float(cell['mean_accuracy_difference']):.2f}"
+assert recovered == 43
+
 deployed = read('deployed_operation_counts.csv')
 assert len(deployed) == len(D['deployed']) == 18
 assert len({r['source_file'] for r in deployed}) == 18
@@ -92,9 +133,14 @@ report = {
     'expanded_non_generated_mean_from_rounded_cells': sum(float(r['mean_accuracy_difference']) for r in non_generated)/55,
     'expanded_all_mean_from_rounded_cells': sum(float(r['mean_accuracy_difference']) for r in expanded)/66,
     'precision_note': 'Aggregate differences computed from stored rounded summaries may differ in their last digits from unrounded author analyses.',
-    'expanded_ci_note': 'Interval direction is checked against author table flags. Endpoints and bootstrap recomputation are not available in this deposit.',
+    'expanded_numeric_interval_cells': recovered,
+    'expanded_summary_only_cells': 66-recovered,
+    'derived_calibration_rows': len(calibration_rows),
+    'calibration_historical_reproduction': 'passed',
+    'calibration_disjoint_item_and_text_overlap': 0,
+    'expanded_ci_note': 'The separate evidence CSV provides recovered bounds for 43 cells. The original author-table export and the other 23 cells retain blank endpoints; no missing-cell bootstrap is reconstructed.',
     'source_files': {p.relative_to(ROOT).as_posix(): hashlib.sha256(p.read_bytes()).hexdigest()
                      for p in sorted((ROOT/'data').iterdir()) if p.is_file()}
 }
-(out/'validation.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8')
+(out/'validation.json').write_text(json.dumps(report, indent=2)+'\n', encoding='utf-8', newline='\n')
 print(json.dumps({k:v for k,v in report.items() if k != 'source_files'}, indent=2))
