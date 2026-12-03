@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Fresh query-pivot trace counts on superseding queries at the 16-token limit. \mbox{Accepted counts acceptance of} the latest gold record. Displaced counts its displacement by a newer accepted off-slot record despite accepting the gold record. \mbox{Projected counts correct single-record} projection; Reader|projected and Reader|fallback count strict matches conditional on the named event. \mbox{Entries are numerator/denominator; N/A} means no conditioning events occurred. \mbox{These event rates do not form a mutually exclusive partition.}}
+\label{tab:freshtrace}
+\begin{tabular}{@{}llllllll@{}}
+\toprule
+Reader & Unit & Accepted & Displaced & Fallback & Projected & Reader|projected & Reader|fallback \\
+\midrule
+Q1.5 & p264 & 9/24 & 0/24 & 3/24 & 10/24 & 3/10 & 0/3 \\
+Q1.5 & p36 & 4/24 & 0/24 & 5/24 & 5/24 & 1/5 & 0/5 \\
+Q1.5 & synth & 23/24 & 12/24 & 0/24 & 11/24 & 6/11 & N/A \\
+G2 & p264 & 20/24 & 0/24 & 0/24 & 20/24 & 10/20 & N/A \\
+G2 & p36 & 11/24 & 4/24 & 0/24 & 7/24 & 2/7 & N/A \\
+G2 & synth & 18/24 & 12/24 & 0/24 & 6/24 & 6/6 & N/A \\
+\bottomrule
+\end{tabular}
+\end{table}

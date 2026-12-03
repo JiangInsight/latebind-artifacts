@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "model": "qwen2.5:1.5b-instruct",
+  "seed": 20261203,
+  "context_tokens": 8192,
+  "reader_cap": 64,
+  "judge_cap": 8,
+  "actual_query_instances": 20,
+  "distinct_base_queries": 4,
+  "distinct_base_streams": 4,
+  "actual_superseding_query_fraction": 1.0,
+  "input_inventory_query_instances": 60,
+  "input_inventory_superseding_query_fraction": 0.6666666666666666,
+  "answers": 100,
+  "calls": 1248,
+  "pivot_judge_calls": 1148,
+  "conditions": 5,
+  "arms": [
+    "lb-pivot",
+    "rag",
+    "full-context",
+    "rag-time",
+    "full-context-time"
+  ],
+  "source_inputs_sha256": "5e83ceb68e6233aad059fedc370d27a9f8a2575d421c2c923bcb8af360d36b6c",
+  "plan_sha256": "cf005b2ec2ddd0ba4b2f39fc48a1468f19282ba0b6459c0f0fb284ba57fd515d",
+  "source_archive_hashes": {
+    "data/cf_stratum_P264.json": "c807073571391c55fcc2ce23fa54ce042c5dd0d84255241cb0bc9d83dc8756b3",
+    "data/cf_stratum_P36.json": "a00fa444ac56953c329b5892ec6f0dac67e3ad725e984b28997470b9d3ba7a68",
+    "data/synth_streams.json": "c3d178d438f60de3ccc10a32035265d3acfb4450c675316e9ef0ea89e73cf9b4",
+    "experiments/datasets/make_cf_stratum.py": "28757a2665bb239b9deb8819fd866a99014265c71ab8ef55e45d609b62b40436"
+  },
+  "runner_sha256": "db11f83735b7b717f0c1fffbc86aaa39c3d7f3d245f20c8e6a34e6bacc505dc9",
+  "adapter_sha256": "0683e3a4fbd88d7bed42810250812493de17bfd53c3e4931e068f8728a582a8a",
+  "summarizer_sha256": "75fe7611997a5089a253b461d38dff7bca4d0c63cb11359f80cb648e8e04c8b3",
+  "call_cache_counts_validated": true,
+  "chat_cost": {
+    "calls": 1248,
+    "input_tokens": 325481,
+    "cached_input_tokens": 231948,
+    "uncached_input_tokens": 93533,
+    "output_tokens": 4893,
+    "wall_seconds": 87.12252630025614,
+    "load_seconds": 17.5883878,
+    "server_seconds": 69.4054899,
+    "prompt_eval_seconds": 21.487976986,
+    "generation_seconds": 21.140550918
+  },
+  "embedding_preprocessing": {
+    "calls": 18,
+    "input_texts": 571,
+    "input_tokens": 6678,
+    "wall_seconds": 5.959320599853527,
+    "load_seconds": 1.5271986,
+    "server_seconds": 5.6177827,
+    "allocation": "Shared preprocessing: reported separately; not silently allocated to each arm.",
+    "cached_input_tokens": "not_reported_by_embedding_endpoint"
+  },
+  "positive_cache_calls": 1246,
+  "caveats": [
+    "Descriptive four-base-stream pilot; no confidence intervals or population claims.",
+    "Low/high is repeated archived-slot record fraction, not semantic update density.",
+    "Prefix caching is measured; wall time includes model load/residency effects and is not fully cold latency.",
+    "Cases use appended relation-disjoint archival distractors; this is not human-authored long dialogue."
+  ],
+  "source_sha256": {
+    "plan.json": "5d130ac889b5eda5ddcb85c2256ce15091175729167b76b3c50ead00982133e5",
+    "calls.jsonl": "b92a6e7a33f8d01462d5a33808e27ebfd65ba06a492f942999de4396daec7374",
+    "answers.jsonl": "fd0b80d15eb11be74621127517e41544e4f08dde0f3db9e1e2e94904d8269ba6",
+    "embedding_calls.jsonl": "d4a698e415f91ec85e99f01c0418b1b4548e352ea5068165c648c3e29398f3f9"
+  }
+}

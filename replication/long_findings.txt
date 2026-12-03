@@ -1,0 +1,35 @@
+Completed controlled longer-history pilot
+
+The offline summary validates 100 reader answers and 1248 distinct chat calls: 1148 pivot judgments and 100 readers. Every saved call is assigned exactly once, response/request/plan hashes agree, all outputs rescore identically, reader payloads reconstruct exactly, and pivot selections, fallback and target traces reproduce from raw judgments. Every chat call reports a cached-input count between zero and total input. No reader reached its output cap.
+
+Actual execution uses 20 primary superseding query instances, comprising the same four distinct base queries/streams under five conditions; all executed queries are superseding. The prepared input inventory instead contains 60 query objects with 2/3 superseding. The model is qwen2.5:1.5b-instruct, context 8192, reader cap 64 and judge cap 8. Low/high denotes archived-slot repetition, not update density. Opposing-relation archival distractors preserve target-slot gold but do not supply validated global partition gold.
+
+Accuracy, legacy / strict normalized exact match
+7 baseline: Pivot .50/.25; RAG 0/0; Context 0/0; RAG+t 0/0; Context+t 0/0.
+28 low, 28 high, 112 low, 112 high: each condition has Pivot .50/.25; RAG 0/0; Context 0/0; RAG+t .25/.25; Context+t 0/0.
+Therefore strict accuracy is tied between pivot and timestamp-aware RAG at both longer lengths. This pilot supports preserved observed behavior under relation-distinct distractor load, not an accuracy advantage over timestamp-aware retrieval. There is no observed low/high accuracy difference in these four base streams; this does not establish equivalence.
+
+Pivot trace
+Every condition has 2/4 correct latest-record projections, 2/4 latest records accepted, 1/4 fallback, and zero newer off-slot displacements. Among the two correct projections, one answer is strict-correct (conditional accuracy .50). These are repeated base queries, not 20 independent demonstrations. The legacy/strict gap repeats for the same base response across five conditions. All direct baselines serve the latest gold record among their multi-record context; their failures are not absence of the gold record.
+
+Assigned per-query cost, pivot
+7 baseline: 8 calls, 1672.75 total input tokens, 1349 cached, 323.75 uncached, 26.5 output, .796358 wall seconds, .375226 load seconds.
+28 low: 29 calls, 6459 total input, 5477.75 cached, 981.25 uncached, 110.5 output, 1.801620 wall seconds, .357209 load seconds.
+28 high: 29 calls, 6443.5 total input, 5443.75 cached, 999.75 uncached, 110.5 output, 1.895364 wall seconds, .375849 load seconds.
+112 low: 113 calls, 25581.5 total input, 21617 cached, 3964.5 uncached, 446.5 output, 7.578567 wall seconds, 1.538338 load seconds.
+112 high: 113 calls, 25542.5 total input, 21610.75 cached, 3931.75 uncached, 446.5 output, 7.452205 wall seconds, 1.506030 load seconds.
+Direct arms make one reader call per query. At length 112 their per-query measured wall times range .131082-.180357 seconds. Pivot's all-candidate judging increases cost with record count, despite serving one record to its reader. These costs include measured runtime caching and load effects; do not describe them as cold or fully uncached latency.
+
+All chat calls total 325481 input tokens = 231948 cached + 93533 uncached; 4893 output tokens; 87.122526 measured wall seconds and 17.588388 load seconds. Positive cached-token counts occur in 1246/1248 chat calls. Shared embedding preprocessing separately comprises 18 calls for 571 input texts, 6678 input tokens, 5.959321 wall seconds and 1.527199 load seconds. Embedding cached-token counts are not returned.
+
+Files in long_qwen15b_ctx8192_cap64/summary:
+long_by_condition_arm.csv: 25 public-safe rows including accuracy, conditional traces, separate reader/judge costs and assigned per-query costs.
+long_public_metadata.json: public-safe source hashes, plan/runner/adapter/summarizer hashes, exact sample/call counts and cache/cost scope.
+long_descriptive_aggregate.json: descriptive pooled arm accuracy over repeated conditions, not independent samples.
+tab_long_accuracy.tex: five-condition table, legacy / strict order.
+tab_long_cost.tex: 25 condition-arm rows, assigned per-query cost.
+
+Offline reproduction:
+python summarize_long_revalidation.py --run LONG_RUN_DIRECTORY
+python build_long_tables.py --csv LONG_RUN_DIRECTORY/summary/long_by_condition_arm.csv --out OUTPUT_DIRECTORY
+The table builder needs only the public aggregate CSV and Python standard library. The summarizer needs the local raw run and paired_prompt_records.py. Raw answers/queries/source records remain local.

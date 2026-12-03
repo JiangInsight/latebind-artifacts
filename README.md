@@ -71,3 +71,50 @@ LangMem operation counts come from changes between adjacent stored states; INSER
 Third-party benchmark records, model weights, credentials, and private conversational data are not included. Acquire external resources from their original providers under their applicable licenses and access conditions. This repository does not claim to replace the complete primary experiment archive.
 
 Analysis code is licensed under MIT; result data, protocols, rendered outputs, and research documentation are licensed under CC BY 4.0. See `LICENSING.md`, `CODE_LICENSE`, and `DATA_LICENSE` for scope and attribution. The attribution name is LATEBIND contributors during anonymous review.
+
+
+## Fresh paired replication
+
+The `replication/` directory deposits a separate two-reader validation with preserved local response logs. It does not recover missing original responses or replace the 33-cell and expanded studies. The frozen sample uses 12 streams in each of p264, p36, synth and lme, seed 20261203, one shared ingestion permutation, Qwen2.5-1.5B-Instruct and Gemma2-2B, 8-token judgments and 16/64-token reader limits. All 10,748 chat calls completed; 3,668 principal answer rows are distinguished from 524 gold-evidence diagnostic slots. Model digests, quantization, source hashes and runtime information are in `replication_provenance.json`.
+
+Seven principal arms include timestamp-aware RAG and full context with explicit recorded-time fields and a shared interpretation instruction. Strict exact match uses NFKC, case folding and whitespace collapse, retaining punctuation and extra explanation. The old parser scores the same raw responses. All-query, superseding and non-superseding strata are reported separately. LME includes historical questions; latest-record diagnostics therefore do not apply there. The paired intervals resample whole streams within a reader/unit/limit/stratum, not individual questions. The CSV files retain every tested arm and both reader limits, including negative results.
+
+The results show reader-dependent behavior. At 16 tokens, Gemma's p264 superseding accuracy is 0.4167 versus 0.0417 for timestamp-aware RAG, while Qwen scores 0.1250 versus 0.3333. On synth, both readers accept newer off-slot records that displace an accepted latest correct record in 12 of 24 superseding questions. These observations support operation-level diagnosis; they do not establish universal superiority over temporally informed retrieval. Increasing the output limit does not generally restore accuracy. The blinded response and semantic-pair audits still require independent human annotation; no completed human validation is claimed.
+
+To reproduce the paired run with a locally served Ollama instance and the external licensed experiment archive:
+
+```sh
+cd replication
+python -m pip install numpy
+python run_paired_revalidation.py --archive PATH_TO_EXPERIMENT_ARCHIVE --out LOCAL_RUN --models qwen2.5:1.5b-instruct gemma2:2b --per-unit 12
+python summarize_paired_revalidation.py --run-dir LOCAL_RUN --archive PATH_TO_EXPERIMENT_ARCHIVE
+```
+
+The server must already contain the named readers and `nomic-embed-text`. Model tags can change; the recorded digests identify this execution. The embedder digest was not captured and is not inferred from a later installation. The runner records full requests, responses and checkpointed selections locally. Do not publish these local logs without reviewing third-party source-data terms. The deposit contains derived metrics and hash metadata, not benchmark text, raw answers or annotation keys.
+
+`paired_metrics.csv` and `paired_deltas.csv` describe all-query aggregates; `stratified_metrics.csv`, `stratified_paired_effects.csv` and `stratified_trace_metrics.csv` contain the stratified results. `final_control_effects.csv` adds paired cap and timestamp contrasts. `paired_summary.json` records inventory, exclusion, cache and aggregation rules. The three `fresh_*.csv` files are exact copies of the corresponding stratified summaries used by `build_fresh_tables.py`:
+
+```sh
+python build_fresh_tables.py
+```
+
+Runtime costs distinguish input, cached input, uncached input, output, loading and wall time. All 10,748 requests have valid provider cache counts; 942,133 of 1,946,735 input tokens are reported cached. These run-wide totals include diagnostics. Assigned per-arm judge costs may share actual calls and must not be summed as unique execution costs. Runtime prefix caching remains active; observed latency is not an isolated cold-run estimate.
+
+
+## Controlled history extension
+
+A separate four-base-stream probe extends histories from 7 to 28 and 112 records with opposite-relation distractors. Each base has five conditions and one primary superseding question: 20 evaluated instances, all superseding, and 100 answers across five arms. The 60-query input inventory is not the evaluated population. Low/high varies repeated archived-slot records, not independently validated semantic update density. Base texts and query gold are preserved; appended records exclude base subjects and relations. These are controlled extensions, not naturally long human conversations or hard same-relation distractors.
+
+The 1,248 chat calls include 1,148 pivot judgments and 100 readers, all with Qwen2.5-1.5B and a 64-token reader limit. Pivot scores 0.50 under the original parser and 0.25 under strict exact match in every condition. Timestamp-aware RAG matches 0.25 strict accuracy at 28 and 112 records. At 112 records, pivot makes 113 calls per query and takes 7.45–7.58 seconds, versus one call and 0.131–0.180 seconds for direct controls. No accuracy-cost advantage over timestamp-aware RAG is established by this sample. Provider prefix caching occurs in 1,246 of 1,248 calls; these are observed runtime costs, not cold-run latency. Shared embedding preprocessing is separately recorded.
+
+`long_by_condition_arm.csv` contains all 25 condition/arm rows, original and strict scores, event counts, reader/judge token usage and timing. `long_public_metadata.json` preserves hashes and accounting. `long_descriptive_aggregate.json` pools repeated conditions descriptively; it must not be used as 20 independent base queries or for an independence-based confidence interval.
+
+```sh
+cd replication
+python prepare_long_cases.py --archive PATH_TO_EXPERIMENT_ARCHIVE --out LOCAL_CASES
+python run_long_revalidation.py --cases LOCAL_CASES/long_cases.json --out LOCAL_LONG_RUN
+python summarize_long_revalidation.py --run LOCAL_LONG_RUN
+python build_long_tables.py --csv long_by_condition_arm.csv --out TABLE_OUTPUT
+```
+
+The final command regenerates the two supplementary tables using only public aggregates. The preceding commands require licensed source records and the locally served models; their raw outputs stay local. `long_cases_protocol.txt` describes construction safety, repetition and query scope. The local model files are not changed or distributed by this deposit.

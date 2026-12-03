@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "calls": 10748,
+  "answer_slots": 4192,
+  "principal_answer_rows": 3668,
+  "diagnostic_slots_excluded": 524,
+  "diagnostic_na_slots": 16,
+  "checks": {
+    "cap_input_pairs": 3668,
+    "timestamp_matched_payload_pairs": 1048,
+    "summary_groups": 112,
+    "paired_bootstrap_groups": 288
+  },
+  "all_scored_answers_independently_recomputed": true,
+  "principal_strict_visible_disagreements": 0,
+  "total_logged_prompt_tokens": 1946735,
+  "total_logged_cached_prompt_tokens": 942133,
+  "cached_fraction_of_logged_prompt_tokens": 0.4839554433448826,
+  "scope": "Inventory/score/control audit. Gold-assisted diagnostic excluded. Percentile intervals use paired streams; units/models/caps remain separate."
+}

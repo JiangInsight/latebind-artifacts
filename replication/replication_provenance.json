@@ -1,0 +1,252 @@
+{
+  "schema_version": 1,
+  "metadata_scope": "Public-safe protocol and provenance metadata only. No source record text, raw model responses, user names, host identifiers, absolute paths, credentials, or incomplete scientific conclusions.",
+  "created_utc": "2026-12-03T03:29:48.111215+00:00",
+  "study_name": "Selected-local paired replication",
+  "software": {
+    "python": "3.13.12",
+    "numpy": "2.4.6",
+    "python_numpy_provenance": "Observed in the local audit interpreter; these versions were not embedded in the frozen execution plan, so exact launch-time identity is not independently attested.",
+    "ollama": "0.40.19",
+    "ollama_provenance": "Recorded in frozen execution plan"
+  },
+  "models": [
+    {
+      "name": "qwen2.5:1.5b-instruct",
+      "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+      "parameter_size": "1.5B",
+      "quantization_level": "Q4_K_M",
+      "format": "gguf"
+    },
+    {
+      "name": "gemma2:2b",
+      "digest": "8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7",
+      "parameter_size": "2.6B",
+      "quantization_level": "Q4_0",
+      "format": "gguf"
+    }
+  ],
+  "embedder": {
+    "name": "nomic-embed-text",
+    "digest": null,
+    "digest_note": "The paired runner did not save the embedder tag digest in its plan; do not infer one from later local installations.",
+    "saved_embedding_vectors_sha256": "175fa78e10b0565aceaaa3888f2f43b4450b8bb230113cecc39fe048e20416fd",
+    "normalization": "NumPy float64 L2 normalization without instruction prefixes; raw saved vectors are normalized at query execution."
+  },
+  "frozen_plan_file_sha256": "81b2260a5f3e662dc1aa1dd3951e8d4598a9959893c50678ad1fd01e0a4066ea",
+  "script_sha256": {
+    "run_paired_revalidation.py": "4f3ed80791650de071334271c774f1f975cdc74f9ff197a45e2f0fa0765c69b8",
+    "paired_prompt_records.py": "0683e3a4fbd88d7bed42810250812493de17bfd53c3e4931e068f8728a582a8a",
+    "summarize_paired_revalidation.py": "a541f32736a26e4ecabd87bc0ab174595f47dc2aa8914077943de2c49b942fb3",
+    "prepare_long_cases.py": "9b6e089dffc7b72145899799e84e42795aee9d835c443b2f08a697f9c66488b3",
+    "run_long_revalidation.py": "db11f83735b7b717f0c1fffbc86aaa39c3d7f3d245f20c8e6a34e6bacc505dc9"
+  },
+  "execution_script_checks": {
+    "runner_matches_frozen_plan": true,
+    "prompt_adapter_matches_frozen_plan": true,
+    "other_scripts": "Summarizer and long-history scripts are audit-time snapshots, not paired-run execution inputs."
+  },
+  "source_input_sha256": {
+    "cf_stratum_P264.json": "c807073571391c55fcc2ce23fa54ce042c5dd0d84255241cb0bc9d83dc8756b3",
+    "cf_stratum_P36.json": "a00fa444ac56953c329b5892ec6f0dac67e3ad725e984b28997470b9d3ba7a68",
+    "synth_streams.json": "c3d178d438f60de3ccc10a32035265d3acfb4450c675316e9ef0ea89e73cf9b4",
+    "lme_streams.json": "94884623c45cf6295682756c70f80fc7c88c240f1d6a1081719f18b35370a197"
+  },
+  "sampling": {
+    "seed": 20261203,
+    "algorithm": "Within each unit, sort stream IDs as strings; independently initialize Python random.Random(seed) and sample 12 streams without replacement. Preserve all queries.",
+    "unit_inventory": {
+      "p264": {
+        "selected_streams": 12,
+        "all_queries": 36,
+        "superseding_queries": 24,
+        "non_superseding_queries": 12,
+        "query_stratum_rule": "bool(original_query.superseded); an empty list is absence of a labeled superseding stratum, not proof of no temporal updates",
+        "unique_record_times_within_each_selected_stream": true,
+        "history_record_counts": [
+          7
+        ],
+        "role": "primary_controlled_current_value"
+      },
+      "p36": {
+        "selected_streams": 12,
+        "all_queries": 36,
+        "superseding_queries": 24,
+        "non_superseding_queries": 12,
+        "query_stratum_rule": "bool(original_query.superseded); an empty list is absence of a labeled superseding stratum, not proof of no temporal updates",
+        "unique_record_times_within_each_selected_stream": true,
+        "history_record_counts": [
+          7
+        ],
+        "role": "primary_controlled_current_value"
+      },
+      "synth": {
+        "selected_streams": 12,
+        "all_queries": 36,
+        "superseding_queries": 24,
+        "non_superseding_queries": 12,
+        "query_stratum_rule": "bool(original_query.superseded); an empty list is absence of a labeled superseding stratum, not proof of no temporal updates",
+        "unique_record_times_within_each_selected_stream": true,
+        "history_record_counts": [
+          7
+        ],
+        "role": "primary_controlled_current_value"
+      },
+      "lme": {
+        "selected_streams": 12,
+        "all_queries": 23,
+        "superseding_queries": 0,
+        "non_superseding_queries": 23,
+        "query_stratum_rule": "bool(original_query.superseded); an empty list is absence of a labeled superseding stratum, not proof of no temporal updates",
+        "unique_record_times_within_each_selected_stream": true,
+        "history_record_counts": [
+          3,
+          4,
+          5
+        ],
+        "role": "additional_archival_query_setting_including_historical_questions"
+      }
+    },
+    "principal_units": [
+      "p264",
+      "p36",
+      "synth"
+    ],
+    "additional_unit": "lme",
+    "selected_stream_id_lists_sha256": "ca68a4230995e39eb2eace843d993568cee0cbacd544f5612793c36fcfc5c0d4"
+  },
+  "decoding": {
+    "temperature": 0,
+    "requested_generation_seed": 20261203,
+    "judge_output_token_cap": 8,
+    "reader_output_token_caps": [
+      16,
+      64
+    ],
+    "context_tokens": 8192,
+    "ingestion_permutations_per_stream": 1,
+    "note": "A supplied seed and temperature zero do not establish bitwise deterministic inference."
+  },
+  "actual_request_audit": {
+    "complete_logged_calls_checked": 10748,
+    "all_observed_options_match_frozen_protocol": true,
+    "observed_option_combinations": [
+      {
+        "num_ctx": 8192,
+        "num_predict": 16,
+        "seed": 20261203,
+        "temperature": 0
+      },
+      {
+        "num_ctx": 8192,
+        "num_predict": 64,
+        "seed": 20261203,
+        "temperature": 0
+      },
+      {
+        "num_ctx": 8192,
+        "num_predict": 8,
+        "seed": 20261203,
+        "temperature": 0
+      }
+    ],
+    "scope": "Metadata-only consistency checks on complete newline-terminated saved call records."
+  },
+  "time_and_selection_policy": {
+    "ingestion_shuffle": "Seed + integer from first 8 hex digits of SHA256 over JSON-serialized original stream ID; one shuffle shared across models and arms. The digest uses the adapter canonical JSON representation.",
+    "rag": "All records in descending query cosine similarity; equal similarities break by stable original record ID.",
+    "full_context": "All records in ascending recorded t; equal t would preserve shuffled arrival order.",
+    "pivot": "Latest t among linked records; equal t would choose first enumerated accepted record. If no link, use first RAG-ranked record.",
+    "pair": "Connected component containing query-nearest record, then latest t in that component.",
+    "write_log": "First-positive group match against last-arrived group representative; latest-t surviving representative per group; query chooses representative with greatest cosine, ties by group order.",
+    "actual_selected_timestamp_ties": false,
+    "timestamp_controls": "Same records and ordering as respective plain RAG/context, with [t=...] prefixes and the shared appended timestamp instruction. This jointly tests explicit time annotation and instruction.",
+    "invariance_limit": "Only one ingestion permutation is run; no empirical permutation-invariance claim follows."
+  },
+  "scoring": {
+    "gold_alias_policy": "Only original archived gold string; no inferred aliases.",
+    "strict_em": "Entire raw final-content field: Unicode NFKC -> casefold -> collapse whitespace; exact equality to normalized gold. No punctuation stripping, candidate extraction, or explanatory-text removal.",
+    "strict_visible_em": "Same exact comparison after removing <think>...</think> with DOTALL and trimming; secondary diagnostic.",
+    "old_score": "Strip think blocks, lowercase; select first vocabulary entry in original vocabulary order appearing as substring; otherwise first 24 trimmed characters. Correct if lowercase gold is a substring of this parsed value.",
+    "source_of_truth": "Full raw requests/responses are retained locally; this public metadata does not contain those records."
+  },
+  "trace_scope": {
+    "controlled_units": "Latest-gold availability, link acceptance, newer off-slot displacement, fallback and correct single-record projection, with conditional reader accuracy. Latest target record is checked to contain archived gold.",
+    "lme_unavailable_fields": [
+      "latest_gold_record_ids",
+      "latest_gold_in_candidates",
+      "latest_gold_in_served",
+      "latest_accepted",
+      "newer_offslot_displacement",
+      "correct_single_projection",
+      "current_trace_available",
+      "strict_given_correct_projection"
+    ],
+    "lme_reason": "Historical questions can require an earlier record; latest same-slot is not guaranteed to answer the query. These diagnostics are null with observed denominator zero, not zero-valued outcomes.",
+    "lme_available": "Original answer scores, provider usage, actual fallback event and fallback-conditional answer scores remain available.",
+    "gold_evidence": "Gold-assisted diagnostic excluded from method comparisons. On LME it is available only for exactly one same-slot record containing the gold string; otherwise N/A."
+  },
+  "cost_scope": "No response/verdict memoization across queries. Pair verdicts reused within one query for matched pair/write controls; cost assigned to each arm by trace. Runtime prompt-prefix caching may remain; do not label measurements fully cold/uncached.",
+  "analysis": {
+    "aggregation": "Within-stream mean, then equal weights across streams, separately by model/unit/arm/cap and query stratum.",
+    "strata": [
+      "all",
+      "superseding",
+      "non_superseding"
+    ],
+    "paired_intervals": "10000 whole-stream paired bootstrap draws, seed 20261203, only for at least 10 paired streams; same indices for old/strict/strict-visible/effect differences. No independent query confidence intervals or p-values.",
+    "scope_limit": "Selected local models and stream samples do not by themselves validate the headline claim or replace archived population estimates."
+  },
+  "completion_inventory_snapshot": {
+    "qwen2.5:1.5b-instruct": {
+      "persisted_unique_answer_slots": 2096,
+      "expected_answer_slots_including_diagnostic_na": 2096,
+      "answer_slot_inventory_complete": true,
+      "principal_result_rows": 1834,
+      "status_scope": "File inventory only; no accuracy result or scientific conclusion is reported."
+    },
+    "gemma2:2b": {
+      "persisted_unique_answer_slots": 2096,
+      "expected_answer_slots_including_diagnostic_na": 2096,
+      "answer_slot_inventory_complete": true,
+      "principal_result_rows": 1834,
+      "status_scope": "File inventory only; no accuracy result or scientific conclusion is reported."
+    }
+  },
+  "conclusions": "None; this file records protocol/provenance rather than comparative experimental findings.",
+  "long_history_protocol": {
+    "status": "Planned/executing status is separate from paired replication; no result reported here.",
+    "plan_sha256": "5d130ac889b5eda5ddcb85c2256ce15091175729167b76b3c50ead00982133e5",
+    "input_sha256": "5e83ceb68e6233aad059fedc370d27a9f8a2575d421c2c923bcb8af360d36b6c",
+    "runner_sha256": "db11f83735b7b717f0c1fffbc86aaa39c3d7f3d245f20c8e6a34e6bacc505dc9",
+    "adapter_sha256": "0683e3a4fbd88d7bed42810250812493de17bfd53c3e4931e068f8728a582a8a",
+    "model": "qwen2.5:1.5b-instruct",
+    "judge_cap": 8,
+    "reader_cap": 64,
+    "context_tokens": 8192,
+    "independent_base_streams": 4,
+    "conditions_per_base": 5,
+    "input_cases": 20,
+    "evaluated_queries_per_case": 1,
+    "distinct_base_queries": 4,
+    "evaluated_query_stratum": "All are source-index-0 superseding primary queries. The stored three-query inventory fraction of 2/3 is not the evaluated-query fraction.",
+    "lengths": [
+      7,
+      28,
+      112
+    ],
+    "low_high_definition": "Added-record repeated archived-slot fraction (n_added - n_distinct_archived_slots)/n_added: low=0, high=2/3. Not semantic update density.",
+    "time_policy": "Original base t=0..6 unchanged; additions receive t=7 onward. Pivot tie-break uses maximum (t, record_id); chronological order uses ascending (t, record_id).",
+    "interpretation": "Controlled relation-disjoint distractor load; not human long conversations. Four independent base streams, not 20 independent samples. No global partition FM/FS."
+  },
+  "provider_cache_metadata": {
+    "definition_source": "https://github.com/ollama/ollama/blob/main/docs/api/usage.mdx",
+    "input_definition": "prompt_eval_count includes all prompt tokens; prompt_eval_cached_count counts the subset read from cache. prompt_eval_duration measures uncached input evaluation.",
+    "valid_observed_call_count": 10748,
+    "invalid_observed_call_count": 0,
+    "missing_comparable_field_count": 0,
+    "uncached_derivation": "Subtract cached count from input only when both exist and 0 <= cached <= input; otherwise null.",
+    "timing_conversion": "Provider load_duration, prompt_eval_duration, eval_duration and total_duration are divided by 1e9 to obtain seconds.",
+    "interpretation": "Cache usage can be quantified from saved responses; application verdict reuse and runtime prefix caching are different mechanisms. No cold-run latency claim follows."
+  }
+}

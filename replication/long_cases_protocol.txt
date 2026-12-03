@@ -1,0 +1,40 @@
+Controlled longer-history input protocol
+Input preparation dated 2026-12-03; seed 20261203. Input preparation made no model/API calls. The completed local-model run is distinguished below.
+
+Purpose
+Prepare a small paired distractor-load probe from archived CounterFact-based streams. This is newly constructed longer controlled input, not human-authored long conversation and not a representative new benchmark. Four base streams yield 20 input histories and 60 query instances. The same 12 base queries recur across conditions; they are not 60 independent questions.
+
+Inputs and deterministic selection
+The source files are data/cf_stratum_P264.json and data/cf_stratum_P36.json in the recovered archive. Both supply seven-record streams with three queries. Sort each unit by x_case and use Python random.Random(20261203).sample to select two streams, processing p264 before p36. Selected p264 streams: cf3079 and cf1092. Selected p36 streams: cf6942 and cf11207. File and generator hashes are stored in long_cases.json and long_cases_validation.json.
+
+Each source slot is explicitly subject|relation, e.g. Freddy Cannon|P264, rather than a stream-local anonymous slot. The preparation preserves that slot and all source record text. A separate provenance_slot field adds source unit and stream ID; it identifies the originating observation, not semantic slot inequality. Downstream code must not use provenance_slot to declare two otherwise identical subject-attribute facts different slots.
+
+Preserved target histories and queries
+The seven base record texts and their original timestamps 0..6 are unchanged. The full query objects, including gold values, descriptions, superseded values, and candidate vocabularies, are copied unchanged. Additional distractors are appended with new controlled timestamps 7 onward; source_record_t separately preserves their original within-stream timestamp. The archived target-slot record sequence is unchanged in every condition. Query-specific gold therefore retains its archival meaning under the relation-disjoint additions; no new human verification of the original labels is claimed.
+
+Safe target exclusion
+For a p264 base, add only P36 records from the other archive. For a p36 base, add only P264 records. The chosen base streams contain neither the donor relation as a primary nor as a secondary base slot; this is asserted. Further exclude donor statements whose normalized subject equals a base subject, whose text mentions a normalized base subject, or whose raw text equals a base record. Consequently no added record asserts the attribute relation of any base query, regardless of whether differently spelled donor entities are aliases. This conservative exclusion makes the manipulation a relation-distinct distractor-load probe; it does not test ambiguous same-relation distractors or the hardest entity-binding confounds.
+
+Lengths and repeated-record conditions
+Each base has one seven-record baseline, a low/high pair at length 28, and a low/high pair at length 112. The appended low pool takes one original archived statement for each normalized subject|relation key. The high pool consists of three-record primary chains from single source streams, preserving their source order and selecting no normalized slot twice across donor chains. Local shuffle seeds are SHA256-derived from seed, base unit, and stream ID. Prefixes give nested 21/105-record additions within each condition.
+
+At 28 records, low uses 21 distinct archived distractor slots and high uses 7 three-record chains. At 112 records, low uses 105 distinct archived distractor slots and high uses 35 three-record chains. The repeated_archived_slot_record_fraction is (number of added records - distinct archived distractor slots) / number of added records: low 0 and high 2/3. This is an archived-slot repetition statistic, not an independently validated semantic update density. A high chain has an original statement, a restatement of its original value, and a changed value; not every repeated record is an update. The fraction of the three evaluated queries with superseded values stays 2/3 in every history and is reported separately.
+
+Gold limits and excluded synthetic streams
+The archive does not supply canonical entity IDs for every neighbor subject. Different surface names may name the same entity, so we cannot certify that every donor-to-donor slot partition is semantically disjoint. No full-history partition gold or false-merge/false-split evaluation is supplied: full_history_partition_gold_available is false. The low/high claim is confined to archived-slot repetition. Query-gold safety relies instead on the stronger donor/base relation exclusion above. Do not reinterpret stream IDs as entity identifiers.
+
+Synthetic streams were inspected but not concatenated. Their first-person statements reuse the same user/attribute semantics across stream IDs. Combining them as distinct subjects would fabricate gold unless speaker identity were added to the text, which the request forbids. Existing lme historical questions are not relabeled as current-value queries.
+
+Recommended execution and analysis
+Run the same retained base queries, candidate policy, reader instruction, decoding, and scoring across the five histories for each base. Save full served views, rendered request payloads, raw answers, completion status, token use, latency, and all judge verdicts. A k=1 control and an explicit one-record direct reader should have identical served evidence; RAG with all available records is a separate multi-record baseline. Include direct timestamp-aware reading as a separate declared control if tested. Analyze results descriptively at the four-base-stream level; do not attach independent-cell significance to the repeated queries. The construction does not establish human long-history validity or a general update-density operating region.
+
+Actual completed execution
+The frozen run plan selects only source_index 0, the primary superseding query, from each prepared history. Thus the executed sample comprises 20 query instances: four distinct base queries from four distinct base streams, each repeated under five conditions. All 20 executed instances are superseding. The inventory of 60 query objects and its superseding fraction 2/3 describe the input file only, not the executed sample. The five arms produce 100 reader answers; pivot additionally uses 1148 individual candidate judgments, giving 1248 chat calls. The run uses qwen2.5:1.5b-instruct, context 8192, reader cap 64, judge cap 8 and temperature 0. Similarity-ranked RAG serves all available records; the chronological control serves the same records in temporal order. Their timestamp-aware variants additionally expose timestamps and a timestamp instruction. Runtime prefix-cache hits are returned and measured, so reported wall time is not fully cold inference latency. Shared embedding preprocessing is reported separately. The same four base streams recur under every condition; the analysis is descriptive without confidence intervals.
+
+Reproduction
+python prepare_long_cases.py --archive PATH_TO_RECOVERED_EXPERIMENT_ARCHIVE --out OUTPUT_DIRECTORY
+
+Outputs
+long_cases.json: 20 prepared cases with unchanged archived record text, query objects, record provenance, manipulation metadata, and source hashes.
+long_cases_validation.json: inventory and invariants plus script and output hashes.
+These local files contain third-party source records. They are not authorized for automatic upload to the public artifact repository; publish only derived results and construction code within source-data licensing constraints.

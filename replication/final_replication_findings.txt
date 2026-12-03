@@ -1,0 +1,44 @@
+Independent completed-run verification
+
+PASS: 10,748 saved calls; 4,192 answer slots; 3,668 principal responses. All 524 gold-assisted diagnostic slots are excluded from method comparisons; 16 of those slots are N/A. Both models completed their exact 2,096-slot inventories. Independent raw-response scoring reproduced every scored answer. All 112 all-query summary groups and 288 stratified paired-bootstrap groups matched. Strict raw and strict-visible scores agree for every principal response. All 1,048 plain-versus-timestamped payload pairs preserve record IDs/order; every cap16/cap64 pair preserves messages and selection traces.
+
+Scope
+Each controlled unit (p264, p36, synth) has 12 streams, 24 superseding and 12 non-superseding queries per model/cap/arm. LME has 12 streams and 23 queries, with no labeled superseding stratum. One ingestion permutation was evaluated. No cross-unit pooling is needed for the findings below. Bootstrap intervals resample paired streams (10,000 draws, seed 20261203), are exploratory and not multiplicity-adjusted. They are not independent-query intervals or proof of general superiority.
+
+Strict EM on superseding queries at cap64
+Rows are model/unit; columns are pivot, write-log, lb-pair, RAG, chronological context, timestamped RAG, timestamped context.
+Qwen1.5/p264: 0.1667, 0.2500, 0.0417, 0.1250, 0.1250, 0.3750, 0.2083.
+Qwen1.5/p36: 0.0417, 0.1250, 0.0000, 0.0000, 0.0000, 0.0417, 0.0417.
+Qwen1.5/synth: 0.2083, 0.0833, 0.0417, 0.2083, 0.3750, 0.2917, 0.2917.
+Gemma2/p264: 0.4167, 0.1667, 0.0833, 0.0417, 0.2083, 0.0833, 0.1667.
+Gemma2/p36: 0.0833, 0.0000, 0.0000, 0.0000, 0.0417, 0.0417, 0.1667.
+Gemma2/synth: 0.2500, 0.1667, 0.0417, 0.5000, 0.4583, 0.4583, 0.4583.
+
+Supported positive comparison
+Gemma2/p264 pivot minus write-log is +0.2500 [0.0833, 0.4583]; pivot minus RAG is +0.3750 [0.1667, 0.6250]; pivot minus timestamped context is +0.2500 [0.0833, 0.4583]. These results support a local p264 benefit under the specified model, sample and scoring, not uniform dominance.
+
+Negative/mixed comparisons that must be retained
+Qwen/p264 and Qwen/p36 pivot are each 0.0833 below write-log, with paired intervals [-0.2500, 0.0833]. On synth, Qwen pivot 0.2083 is below chronological context 0.3750 and timestamped context 0.2917. Gemma synth pivot 0.2500 is below RAG 0.5000 (difference -0.2500, interval [-0.5000, 0.0000]) and timestamped context 0.4583 (difference -0.2083, interval [-0.5000, 0.0833]). Gemma/p36 timestamped context 0.1667 exceeds pivot 0.0833. Do not describe these settings as supporting universal end-to-end superiority.
+
+Scoring sensitivity
+At cap64, Gemma/p36 pivot is 0.2083 under the original parser-based score but 0.0833 under strict EM. Qwen pivot changes from old to strict by 0.2500 -> 0.1667 on p264, 0.0417 -> 0.0417 on p36, and 0.2917 -> 0.2083 on synth. Thus parser-based accuracy is not interchangeable with exact-answer accuracy. Strict EM can also reject semantically equivalent answers outside the unchanged gold alias; no human semantic audit has been completed by these machine checks.
+
+Output-cap sensitivity
+Across all seven principal arms and both caps, the three controlled units have zero length-finished reader responses. The only three principal length endings are Qwen/LME at cap16 (RAG, chronological context and timestamped RAG, one each); all cap64 reader responses finish normally. Gemma pivot scores are identical at 16 and 64 on all units. Qwen superseding pivot strict EM changes p264 0.1250 -> 0.1667, p36 0.0417 -> 0.0417, synth 0.2500 -> 0.2083. Raising the cap does not provide a general rescue. Differences despite no length ending are observations from separate requests, not evidence of truncation. A fixed seed and temperature zero do not establish response identity.
+
+Timestamp controls
+On Qwen/p264 at cap64, timestamped RAG raises strict superseding accuracy from 0.1250 to 0.3750: +0.2500 [0.0417, 0.4583], exceeding pivot 0.1667. The timestamp manipulation includes both explicit recorded-time prefixes and a shared instruction; it does not isolate the prefix alone. Effects are mixed elsewhere: Qwen/synth timestamped chronological context is 0.0833 below plain chronological context; Gemma/synth timestamped RAG is 0.0417 below plain RAG. Preserve these controls rather than treating plain chronological text as equivalent to an explicit-time reader.
+
+Mechanism traces
+On synth superseding queries, Qwen accepts the latest target record in 23/24 cases, but projects it in only 11/24; 12/24 have a newer off-slot displacement. Gemma accepts the latest target in 18/24, projects it in 6/24, and also has 12/24 newer off-slot displacements. Neither model falls back in these synth cases. This identifies an observable false-positive-link/latest-selection failure, not a missing-target-link explanation alone. With correct projection, Qwen gives strict-correct answers in 5 of 11 query instances; Gemma gives 6 of 6. These conditional counts are descriptive, not causal attributions; conditional stream-macro means differ from pooled ratios where stream subset sizes vary. LME latest/current traces remain null because historical questions need not target the latest record.
+
+LME
+Cap64 strict EM (stream-macro): pivot 0.5833 for both models; Qwen write-log/RAG 0.4583/0.4583; Gemma write-log/RAG 0.5000/0.3750. These are mixed archival questions, not a supersession result, and must not be pooled into the three controlled superseding strata.
+
+Costs and caching
+All 10,748 calls have valid cache counts. Recorded total input is 1,946,735 tokens, including 942,133 cached tokens (48.40%). These are run-wide bookkeeping totals including diagnostic calls, not a method-efficiency comparison. Assigned per-arm judge costs and actual unique-call totals are distinct. Runtime caching is substantial; reported wall time is not a cold-run estimate. Method costs require the per-model/unit/arm/cap summary with judge trace attribution.
+
+New audit outputs
+final_replication_independent_audit.json: verification counts and scope.
+final_control_effects.csv: independent cap64-minus-cap16 and timestamp-minus-plain paired-stream effects with intervals, separated by model/unit/stratum.
+replication_provenance.json: refreshed completed inventories and public-safe protocol metadata.

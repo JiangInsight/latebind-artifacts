@@ -1,0 +1,18 @@
+\begin{table}[pos=htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Fresh paired replication: strict exact-match accuracy on superseding queries with a 16-token reader limit. \mbox{Each cell uses 12} streams and 24 queries. T-RAG and T-Context include explicit timestamps and their shared interpretation instruction. The final column is Pivot minus T-RAG with a 95\% paired stream-bootstrap interval; \mbox{these are new local-model results, separate from the archived experiments.}}
+\label{tab:fresh}
+\begin{tabular}{@{}llrrrrl@{}}
+\toprule
+Unit & Reader & Pivot & RAG & T-RAG & T-Context & Difference [95\% interval] \\
+\midrule
+p264 & Q1.5 & 0.1250 & 0.1250 & 0.3333 & 0.2500 & -0.2083 [-0.3750, -0.0417] \\
+p36 & Q1.5 & 0.0417 & 0.0000 & 0.0417 & 0.0833 & 0.0000 [-0.1250, 0.1250] \\
+synth & Q1.5 & 0.2500 & 0.2083 & 0.2500 & 0.2917 & 0.0000 [-0.2500, 0.2500] \\
+p264 & G2 & 0.4167 & 0.0417 & 0.0417 & 0.1667 & 0.3750 [0.1667, 0.5833] \\
+p36 & G2 & 0.0833 & 0.0000 & 0.0417 & 0.1667 & 0.0417 [-0.0833, 0.1667] \\
+synth & G2 & 0.2500 & 0.5000 & 0.4167 & 0.4583 & -0.1667 [-0.4167, 0.0833] \\
+\bottomrule
+\end{tabular}
+\end{table}
