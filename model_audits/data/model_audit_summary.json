@@ -1,0 +1,745 @@
+{
+  "status": "MODEL_BASED_DIAGNOSTIC_AUDIT_NOT_HUMAN_VALIDATION",
+  "scope": "212 proxy-semantic sample pairs and 224 completed round2 answers; not the new core or original headline population. All reported rates are descriptive sample rates. Anchors are eight templates times four names per task, not independent natural-data validity evidence.",
+  "cross_judge": {
+    "semantic": {
+      "same_slot": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 424,
+        "both_valid": 424,
+        "agreement": 0.5306603773584906,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      },
+      "same_value": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 424,
+        "both_valid": 424,
+        "agreement": 0.2806603773584906,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      },
+      "ambiguous": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 424,
+        "both_valid": 424,
+        "agreement": 0.5707547169811321,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      }
+    },
+    "answer": {
+      "correct": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 224,
+        "both_valid": 224,
+        "agreement": 0.5848214285714286,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      },
+      "stale": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 224,
+        "both_valid": 224,
+        "agreement": 0.6651785714285714,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      },
+      "ambiguous": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 224,
+        "both_valid": 224,
+        "agreement": 0.9508928571428571,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      },
+      "latest_slot": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 224,
+        "both_valid": 224,
+        "agreement": 0.33482142857142855,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      },
+      "unsupported": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 224,
+        "both_valid": 224,
+        "agreement": 0.96875,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      },
+      "reference_revision_needed": {
+        "judges": [
+          "gpt-6.2-astra",
+          "gemma2:9b"
+        ],
+        "call_observations": 224,
+        "both_valid": 224,
+        "agreement": 0.6428571428571429,
+        "interpretation": "Agreement only; two judges do not provide a majority or independent ground truth."
+      }
+    }
+  },
+  "judges": [
+    {
+      "model": "gpt-6.2-astra",
+      "judge_family": "gpt",
+      "status": "COMPLETE",
+      "completed": 876,
+      "expected": 876,
+      "valid": 876,
+      "invalid": 0,
+      "finish_reasons": {
+        "stop": 876
+      },
+      "reference_validity": {
+        "total": 132,
+        "valid": 132
+      },
+      "reference_controlled_anchors": {
+        "unique_history_questions": 20,
+        "exact_normalized_answer_match_count": 19,
+        "invalid": 0,
+        "ambiguity_confusion": {
+          "no->no": 16,
+          "yes->yes": 4
+        },
+        "scope": "Controlled templates only; exact match may reject explanatory wording. Not a natural-data semantic accuracy estimate."
+      },
+      "semantic": {
+        "real_label_distribution": {
+          "same_slot": {
+            "n": 424,
+            "counts": {
+              "yes": 130,
+              "no": 275,
+              "unclear": 19
+            },
+            "rates": {
+              "yes": 0.30660377358490565,
+              "no": 0.6485849056603774,
+              "unclear": 0.04481132075471698
+            }
+          },
+          "same_value": {
+            "n": 424,
+            "counts": {
+              "no": 319,
+              "yes": 78,
+              "unclear": 27
+            },
+            "rates": {
+              "no": 0.7523584905660378,
+              "yes": 0.18396226415094338,
+              "unclear": 0.06367924528301887
+            }
+          },
+          "ambiguous": {
+            "n": 424,
+            "counts": {
+              "no": 386,
+              "yes": 38
+            },
+            "rates": {
+              "no": 0.910377358490566,
+              "yes": 0.08962264150943396
+            }
+          }
+        },
+        "anchors": {
+          "ambiguous": {
+            "n_call_observations": 64,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 1.0,
+            "confusion": {
+              "no->no": 48,
+              "yes->yes": 16
+            }
+          },
+          "same_slot": {
+            "n_call_observations": 64,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 1.0,
+            "confusion": {
+              "no->no": 24,
+              "yes->yes": 24,
+              "unclear->unclear": 16
+            }
+          },
+          "same_value": {
+            "n_call_observations": 64,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 1.0,
+            "confusion": {
+              "yes->yes": 40,
+              "unclear->unclear": 8,
+              "no->no": 16
+            }
+          }
+        },
+        "order_consistency": {
+          "same_slot": {
+            "unique_pairs": 212,
+            "both_valid": 212,
+            "agree": 204,
+            "agreement": 0.9622641509433962,
+            "invalid_pair_count": 0
+          },
+          "same_value": {
+            "unique_pairs": 212,
+            "both_valid": 212,
+            "agree": 205,
+            "agreement": 0.9669811320754716,
+            "invalid_pair_count": 0
+          },
+          "ambiguous": {
+            "unique_pairs": 212,
+            "both_valid": 212,
+            "agree": 202,
+            "agreement": 0.9528301886792453,
+            "invalid_pair_count": 0
+          }
+        }
+      },
+      "answer": {
+        "real_label_distribution": {
+          "correct": {
+            "n": 224,
+            "counts": {
+              "yes": 95,
+              "no": 119,
+              "unclear": 10
+            },
+            "rates": {
+              "yes": 0.42410714285714285,
+              "no": 0.53125,
+              "unclear": 0.044642857142857144
+            }
+          },
+          "stale": {
+            "n": 224,
+            "counts": {
+              "no": 147,
+              "yes": 75,
+              "unclear": 2
+            },
+            "rates": {
+              "no": 0.65625,
+              "yes": 0.33482142857142855,
+              "unclear": 0.008928571428571428
+            }
+          },
+          "ambiguous": {
+            "n": 224,
+            "counts": {
+              "no": 213,
+              "yes": 11
+            },
+            "rates": {
+              "no": 0.9508928571428571,
+              "yes": 0.049107142857142856
+            }
+          },
+          "latest_slot": {
+            "n": 224,
+            "counts": {
+              "yes": 198,
+              "no": 25,
+              "unclear": 1
+            },
+            "rates": {
+              "yes": 0.8839285714285714,
+              "no": 0.11160714285714286,
+              "unclear": 0.004464285714285714
+            }
+          },
+          "unsupported": {
+            "n": 224,
+            "counts": {
+              "no": 219,
+              "yes": 5
+            },
+            "rates": {
+              "no": 0.9776785714285714,
+              "yes": 0.022321428571428572
+            }
+          },
+          "reference_revision_needed": {
+            "n": 224,
+            "counts": {
+              "no": 220,
+              "yes": 4
+            },
+            "rates": {
+              "no": 0.9821428571428571,
+              "yes": 0.017857142857142856
+            }
+          }
+        },
+        "anchors": {
+          "ambiguous": {
+            "n_call_observations": 32,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 1.0,
+            "confusion": {
+              "no->no": 28,
+              "yes->yes": 4
+            }
+          },
+          "correct": {
+            "n_call_observations": 32,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 1.0,
+            "confusion": {
+              "yes->yes": 16,
+              "no->no": 12,
+              "unclear->unclear": 4
+            }
+          }
+        },
+        "reader_family_strata": {
+          "gemma": {
+            "same_family_as_judge": false,
+            "sample_n": 112,
+            "labels": {
+              "n": 112,
+              "counts": {
+                "yes": 51,
+                "no": 55,
+                "unclear": 6
+              },
+              "rates": {
+                "yes": 0.45535714285714285,
+                "no": 0.49107142857142855,
+                "unclear": 0.05357142857142857
+              }
+            },
+            "automated_scorer_agreement": {
+              "old_correct": {
+                "total": 112,
+                "determinate": 106,
+                "unclear_or_invalid": 6,
+                "agreement": 0.9622641509433962,
+                "confusion": {
+                  "true->yes": 47,
+                  "false->no": 55,
+                  "false->yes": 4
+                }
+              },
+              "strict_em": {
+                "total": 112,
+                "determinate": 106,
+                "unclear_or_invalid": 6,
+                "agreement": 0.9433962264150944,
+                "confusion": {
+                  "true->yes": 45,
+                  "false->no": 55,
+                  "false->yes": 6
+                }
+              }
+            }
+          },
+          "qwen": {
+            "same_family_as_judge": false,
+            "sample_n": 112,
+            "labels": {
+              "n": 112,
+              "counts": {
+                "yes": 44,
+                "no": 64,
+                "unclear": 4
+              },
+              "rates": {
+                "yes": 0.39285714285714285,
+                "no": 0.5714285714285714,
+                "unclear": 0.03571428571428571
+              }
+            },
+            "automated_scorer_agreement": {
+              "old_correct": {
+                "total": 112,
+                "determinate": 108,
+                "unclear_or_invalid": 4,
+                "agreement": 0.9537037037037037,
+                "confusion": {
+                  "true->yes": 40,
+                  "false->no": 63,
+                  "false->yes": 4,
+                  "true->no": 1
+                }
+              },
+              "strict_em": {
+                "total": 112,
+                "determinate": 108,
+                "unclear_or_invalid": 4,
+                "agreement": 0.8981481481481481,
+                "confusion": {
+                  "true->yes": 33,
+                  "false->yes": 11,
+                  "false->no": 64
+                }
+              }
+            }
+          }
+        }
+      },
+      "execution_accounting": {
+        "planned_logical_jobs": 876,
+        "unique_jobs_started": 876,
+        "request_attempts_started": 877,
+        "saved_response_attempts": 876,
+        "unique_completed_jobs": 876,
+        "recorded_transport_error_attempts": 0,
+        "orphan_attempts_without_recorded_outcome": 1,
+        "orphan_jobs_completed_by_later_saved_attempt": 1,
+        "jobs_with_multiple_attempts": 1,
+        "additional_attempts": 1,
+        "requests_started_after_job_already_saved": 0
+      },
+      "execution_accounting_scope": "Logical-job completion counts saved response records, including invalid outputs. Request attempts count journaled starts, including those with no recorded outcome and recorded transport errors; a start entry alone does not establish that the provider received or executed the request. An orphan means the journal does not establish the provider outcome; it is neither an evaluated answer nor evidence that no request was executed. Recorded token and timing totals cover saved responses only and cannot establish total resource use of unrecorded outcomes. Resume skips all jobs with saved responses, including invalid ones."
+    },
+    {
+      "model": "gemma2:9b",
+      "judge_family": "gemma",
+      "status": "COMPLETE",
+      "completed": 876,
+      "expected": 876,
+      "valid": 876,
+      "invalid": 0,
+      "finish_reasons": {
+        "stop": 876
+      },
+      "reference_validity": {
+        "total": 132,
+        "valid": 132
+      },
+      "reference_controlled_anchors": {
+        "unique_history_questions": 20,
+        "exact_normalized_answer_match_count": 20,
+        "invalid": 0,
+        "ambiguity_confusion": {
+          "no->no": 16,
+          "yes->yes": 4
+        },
+        "scope": "Controlled templates only; exact match may reject explanatory wording. Not a natural-data semantic accuracy estimate."
+      },
+      "semantic": {
+        "real_label_distribution": {
+          "same_slot": {
+            "n": 424,
+            "counts": {
+              "unclear": 171,
+              "no": 134,
+              "yes": 119
+            },
+            "rates": {
+              "unclear": 0.4033018867924528,
+              "no": 0.3160377358490566,
+              "yes": 0.2806603773584906
+            }
+          },
+          "same_value": {
+            "n": 424,
+            "counts": {
+              "unclear": 297,
+              "no": 88,
+              "yes": 39
+            },
+            "rates": {
+              "unclear": 0.7004716981132075,
+              "no": 0.20754716981132076,
+              "yes": 0.09198113207547169
+            }
+          },
+          "ambiguous": {
+            "n": 424,
+            "counts": {
+              "yes": 184,
+              "no": 240
+            },
+            "rates": {
+              "yes": 0.4339622641509434,
+              "no": 0.5660377358490566
+            }
+          }
+        },
+        "anchors": {
+          "ambiguous": {
+            "n_call_observations": 64,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 0.8125,
+            "confusion": {
+              "yes->no": 12,
+              "no->no": 48,
+              "yes->yes": 4
+            }
+          },
+          "same_slot": {
+            "n_call_observations": 64,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 0.640625,
+            "confusion": {
+              "unclear->no": 7,
+              "yes->no": 1,
+              "yes->yes": 23,
+              "no->yes": 10,
+              "no->no": 14,
+              "unclear->yes": 5,
+              "unclear->unclear": 4
+            }
+          },
+          "same_value": {
+            "n_call_observations": 64,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 0.375,
+            "confusion": {
+              "unclear->no": 8,
+              "no->no": 8,
+              "yes->unclear": 15,
+              "yes->yes": 16,
+              "yes->no": 9,
+              "no->unclear": 8
+            }
+          }
+        },
+        "order_consistency": {
+          "same_slot": {
+            "unique_pairs": 212,
+            "both_valid": 212,
+            "agree": 154,
+            "agreement": 0.7264150943396226,
+            "invalid_pair_count": 0
+          },
+          "same_value": {
+            "unique_pairs": 212,
+            "both_valid": 212,
+            "agree": 167,
+            "agreement": 0.7877358490566038,
+            "invalid_pair_count": 0
+          },
+          "ambiguous": {
+            "unique_pairs": 212,
+            "both_valid": 212,
+            "agree": 168,
+            "agreement": 0.7924528301886793,
+            "invalid_pair_count": 0
+          }
+        }
+      },
+      "answer": {
+        "real_label_distribution": {
+          "correct": {
+            "n": 224,
+            "counts": {
+              "no": 63,
+              "yes": 159,
+              "unclear": 2
+            },
+            "rates": {
+              "no": 0.28125,
+              "yes": 0.7098214285714286,
+              "unclear": 0.008928571428571428
+            }
+          },
+          "stale": {
+            "n": 224,
+            "counts": {
+              "no": 222,
+              "yes": 2
+            },
+            "rates": {
+              "no": 0.9910714285714286,
+              "yes": 0.008928571428571428
+            }
+          },
+          "ambiguous": {
+            "n": 224,
+            "counts": {
+              "no": 224
+            },
+            "rates": {
+              "no": 1.0
+            }
+          },
+          "latest_slot": {
+            "n": 224,
+            "counts": {
+              "no": 146,
+              "yes": 58,
+              "unclear": 20
+            },
+            "rates": {
+              "no": 0.6517857142857143,
+              "yes": 0.25892857142857145,
+              "unclear": 0.08928571428571429
+            }
+          },
+          "unsupported": {
+            "n": 224,
+            "counts": {
+              "no": 220,
+              "yes": 4
+            },
+            "rates": {
+              "no": 0.9821428571428571,
+              "yes": 0.017857142857142856
+            }
+          },
+          "reference_revision_needed": {
+            "n": 224,
+            "counts": {
+              "yes": 78,
+              "no": 146
+            },
+            "rates": {
+              "yes": 0.3482142857142857,
+              "no": 0.6517857142857143
+            }
+          }
+        },
+        "anchors": {
+          "ambiguous": {
+            "n_call_observations": 32,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 0.875,
+            "confusion": {
+              "no->no": 28,
+              "yes->no": 4
+            }
+          },
+          "correct": {
+            "n_call_observations": 32,
+            "n_distinct_anchors": 32,
+            "accuracy_including_invalid_as_failure": 0.75,
+            "confusion": {
+              "no->no": 9,
+              "yes->yes": 15,
+              "unclear->yes": 4,
+              "no->yes": 3,
+              "yes->no": 1
+            }
+          }
+        },
+        "reader_family_strata": {
+          "gemma": {
+            "same_family_as_judge": true,
+            "sample_n": 112,
+            "labels": {
+              "n": 112,
+              "counts": {
+                "no": 32,
+                "yes": 79,
+                "unclear": 1
+              },
+              "rates": {
+                "no": 0.2857142857142857,
+                "yes": 0.7053571428571429,
+                "unclear": 0.008928571428571428
+              }
+            },
+            "automated_scorer_agreement": {
+              "old_correct": {
+                "total": 112,
+                "determinate": 111,
+                "unclear_or_invalid": 1,
+                "agreement": 0.6036036036036037,
+                "confusion": {
+                  "false->no": 25,
+                  "false->yes": 37,
+                  "true->yes": 42,
+                  "true->no": 7
+                }
+              },
+              "strict_em": {
+                "total": 112,
+                "determinate": 111,
+                "unclear_or_invalid": 1,
+                "agreement": 0.6036036036036037,
+                "confusion": {
+                  "false->no": 26,
+                  "false->yes": 38,
+                  "true->yes": 41,
+                  "true->no": 6
+                }
+              }
+            }
+          },
+          "qwen": {
+            "same_family_as_judge": false,
+            "sample_n": 112,
+            "labels": {
+              "n": 112,
+              "counts": {
+                "yes": 80,
+                "no": 31,
+                "unclear": 1
+              },
+              "rates": {
+                "yes": 0.7142857142857143,
+                "no": 0.2767857142857143,
+                "unclear": 0.008928571428571428
+              }
+            },
+            "automated_scorer_agreement": {
+              "old_correct": {
+                "total": 112,
+                "determinate": 111,
+                "unclear_or_invalid": 1,
+                "agreement": 0.5405405405405406,
+                "confusion": {
+                  "true->yes": 35,
+                  "false->no": 25,
+                  "false->yes": 45,
+                  "true->no": 6
+                }
+              },
+              "strict_em": {
+                "total": 112,
+                "determinate": 111,
+                "unclear_or_invalid": 1,
+                "agreement": 0.5225225225225225,
+                "confusion": {
+                  "true->yes": 30,
+                  "false->no": 28,
+                  "false->yes": 50,
+                  "true->no": 3
+                }
+              }
+            }
+          }
+        }
+      },
+      "execution_accounting": {
+        "planned_logical_jobs": 876,
+        "unique_jobs_started": 876,
+        "request_attempts_started": 876,
+        "saved_response_attempts": 876,
+        "unique_completed_jobs": 876,
+        "recorded_transport_error_attempts": 0,
+        "orphan_attempts_without_recorded_outcome": 0,
+        "orphan_jobs_completed_by_later_saved_attempt": 0,
+        "jobs_with_multiple_attempts": 0,
+        "additional_attempts": 0,
+        "requests_started_after_job_already_saved": 0
+      },
+      "execution_accounting_scope": "Logical-job completion counts saved response records, including invalid outputs. Request attempts count journaled starts, including those with no recorded outcome and recorded transport errors; a start entry alone does not establish that the provider received or executed the request. An orphan means the journal does not establish the provider outcome; it is neither an evaluated answer nor evidence that no request was executed. Recorded token and timing totals cover saved responses only and cannot establish total resource use of unrecorded outcomes. Resume skips all jobs with saved responses, including invalid ones."
+    }
+  ]
+}

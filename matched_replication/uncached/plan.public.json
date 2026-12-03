@@ -1,0 +1,54 @@
+{
+  "seed": 20261204,
+  "model": "qwen2.5:7b-instruct",
+  "cases": [
+    "p264-cf12947-n7-baseline",
+    "p264-cf12947-n28-low",
+    "p264-cf12947-n112-low",
+    "p36-cf12668-n7-baseline",
+    "p36-cf12668-n28-low",
+    "p36-cf12668-n112-low"
+  ],
+  "base_selection": {
+    "p264": "cf12947",
+    "p36": "cf12668"
+  },
+  "source_sha256": "e20b3e39934670c29a8727fd2b9a34526f632d19ecf4c799d855bdd5a583a336",
+  "source_archive_hashes": {
+    "data/cf_stratum_P264.json": "c807073571391c55fcc2ce23fa54ce042c5dd0d84255241cb0bc9d83dc8756b3",
+    "data/cf_stratum_P36.json": "a00fa444ac56953c329b5892ec6f0dac67e3ad725e984b28997470b9d3ba7a68",
+    "data/synth_streams.json": "c3d178d438f60de3ccc10a32035265d3acfb4450c675316e9ef0ea89e73cf9b4",
+    "experiments/datasets/make_cf_stratum.py": "28757a2665bb239b9deb8819fd866a99014265c71ab8ef55e45d609b62b40436"
+  },
+  "selected_case_sha256": {
+    "p264-cf12947-n7-baseline": "b9912b8a5535dc3c39662fd4b6b5cb7559eee9e6620e4933d9d836d463497421",
+    "p264-cf12947-n28-low": "f44f2773e1cf9d3e21bb2cf6d6121b0232ec32844b746f2ee38bfe48a8caab12",
+    "p264-cf12947-n112-low": "2c00db05556745599b715e1e5973678d1d85ff1ca7566f12546706b6b65c747d",
+    "p36-cf12668-n7-baseline": "79402f9b859eda369df53a44387ffabf050ddcabf6fb1a8c149135a63f1a517b",
+    "p36-cf12668-n28-low": "e7eda5c31a6b79453266310178024f632ee902867dfa49ef0956220bcb5456a9",
+    "p36-cf12668-n112-low": "91f6b70ef07f2752a0df215d6c40622c168b5df8404e02007662252a067b6431"
+  },
+  "arms": [
+    "pivot-k4",
+    "trag-k4",
+    "tcontext-full"
+  ],
+  "judges_per_query": 4,
+  "reader_cap": 64,
+  "judge_cap": 8,
+  "context_tokens": 8192,
+  "temperature": 0,
+  "embed_model": "nomic-embed-text",
+  "scope": "Intentional uncached-prompt/model-reload microbenchmark. Explicitly unload the target model and verify absence before every chat request, then require returned prompt_eval_cached_count == 0. OS file caches are not controlled. Request wall includes model reload; report load and unload wait separately. This is not normal warm-serving or fully cold-system latency.",
+  "sampling": "Lexicographically first base ID within each unit in the prespecified extension input; baseline and low-repetition 28/112 histories only. Two base queries repeated at three lengths, descriptive cost audit.",
+  "prompt_protocol": "Original pivot and reader prompts; unchanged timestamp instruction for T-RAG-k4 and timestamp context. The 8192-token context configuration is retained.",
+  "cost_scope": "Four individual pivot judgments plus its reader, versus one reader each direct arm. All 42 chat calls must have zero returned cached input. Shared embedding preprocessing and unload control calls reported separately.",
+  "expected_chat_calls": 42,
+  "expected_readers": 18,
+  "expected_judges": 24,
+  "runner_sha256": "dc933b3ced1f56f14e71b3cebf8e9b04384025803cae347bfd7b602f5fdd3ab4",
+  "adapter_sha256": "0683e3a4fbd88d7bed42810250812493de17bfd53c3e4931e068f8728a582a8a",
+  "journal_helper_sha256": "624b3b36b1b1676d3e617f7c50d4ad57aab28af6022cb0d85e0755b0386deb23",
+  "execution_plan_sha256": "3f7d28272bc7937dfdba7da2f053a2105523a59333cfb2e6b889836dad224088",
+  "export_scope": "Selected execution-plan fields: source IDs, hashes, configuration and protocol only. No model paths, raw model configuration, records, prompts, answers or credentials."
+}

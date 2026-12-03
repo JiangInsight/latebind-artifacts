@@ -1,0 +1,29 @@
+{
+  "status": "complete",
+  "runs": {
+    "core": {
+      "unique_chat_calls": 15678,
+      "reader_answers": 7236,
+      "unique_judge_calls": 8442,
+      "execution_plan_sha256": "73627b72fa9e4e86156f9a047e52cfac2680db10cb3ce4c0a5484da7a2db5d63"
+    },
+    "long": {
+      "unique_chat_calls": 5072,
+      "reader_answers": 480,
+      "unique_judge_calls": 4592,
+      "execution_plan_sha256": "f8f7a2ecf70be6abbe9aa6db8e7b54fc99dcd00416aad2a834f48f2ad368012c"
+    },
+    "uncached": {
+      "unique_chat_calls": 42,
+      "reader_answers": 18,
+      "unique_judge_calls": 24,
+      "execution_plan_sha256": "3f7d28272bc7937dfdba7da2f053a2105523a59333cfb2e6b889836dad224088"
+    }
+  },
+  "inventory_totals_only": {
+    "unique_chat_calls": 20792,
+    "reader_answers": 7734,
+    "unique_judge_calls": 13058
+  },
+  "warning": "These totals count independent run artifacts. They are not pooled accuracy, independent sample size or aggregate efficacy evidence. Core, shared-donor extension and uncached/model-reload microbenchmark retain their separate designs and inference scopes."
+}

@@ -1,0 +1,1677 @@
+{
+  "seed": 20261204,
+  "per_unit_limit": 53,
+  "sampling": "Each unit separately initializes random.Random(seed), samples min(limit,n) from string-ID-sorted streams.",
+  "units": {
+    "p264": {
+      "input_sha256": "c807073571391c55fcc2ce23fa54ce042c5dd0d84255241cb0bc9d83dc8756b3",
+      "available_streams": 53,
+      "selected_streams": 53,
+      "selected_stream_ids": [
+        "cf798",
+        "cf3079",
+        "cf1000",
+        "cf18772",
+        "cf1202",
+        "cf14029",
+        "cf13673",
+        "cf1268",
+        "cf3378",
+        "cf4492",
+        "cf8315",
+        "cf19603",
+        "cf9565",
+        "cf6877",
+        "cf18464",
+        "cf10597",
+        "cf6116",
+        "cf11481",
+        "cf4709",
+        "cf6102",
+        "cf19729",
+        "cf8929",
+        "cf14335",
+        "cf16480",
+        "cf17250",
+        "cf13889",
+        "cf7255",
+        "cf9455",
+        "cf17726",
+        "cf13486",
+        "cf12994",
+        "cf8624",
+        "cf14779",
+        "cf5413",
+        "cf3092",
+        "cf20140",
+        "cf10761",
+        "cf19852",
+        "cf2858",
+        "cf6786",
+        "cf5799",
+        "cf3707",
+        "cf6991",
+        "cf1092",
+        "cf2299",
+        "cf13538",
+        "cf20938",
+        "cf8903",
+        "cf17892",
+        "cf5607",
+        "cf17947",
+        "cf2506",
+        "cf12947"
+      ],
+      "queries": 159,
+      "superseding_queries": 106,
+      "source_case_components": 53,
+      "source_case_component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "record_overlap_components": 47,
+      "source_slot_record_overlap_components": 22,
+      "source_slot_record_component_sizes": [
+        13,
+        6,
+        5,
+        4,
+        4,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "distinct_source_cases": 106,
+      "source_cases_in_multiple_streams": 0,
+      "canonical_slots_in_multiple_streams": 28,
+      "identical_normalized_records_in_multiple_streams": 6,
+      "primary_template_family_counts": {},
+      "all_template_family_overlap_components": null,
+      "ci_policy": "Use shared source-case/normalized-slot/exact-record connected components as resampling blocks; preserve stream-macro estimand and condition on this relation/construction."
+    },
+    "p36": {
+      "input_sha256": "a00fa444ac56953c329b5892ec6f0dac67e3ad725e984b28997470b9d3ba7a68",
+      "available_streams": 139,
+      "selected_streams": 53,
+      "selected_stream_ids": [
+        "cf8287",
+        "cf1042",
+        "cf3373",
+        "cf12791",
+        "cf17861",
+        "cf16571",
+        "cf13137",
+        "cf9378",
+        "cf4132",
+        "cf16989",
+        "cf3052",
+        "cf10544",
+        "cf17160",
+        "cf2613",
+        "cf11071",
+        "cf7044",
+        "cf21736",
+        "cf8308",
+        "cf12886",
+        "cf8020",
+        "cf3156",
+        "cf17196",
+        "cf7985",
+        "cf10369",
+        "cf19301",
+        "cf1993",
+        "cf2112",
+        "cf17674",
+        "cf8888",
+        "cf10035",
+        "cf21333",
+        "cf15333",
+        "cf14798",
+        "cf4704",
+        "cf12677",
+        "cf19910",
+        "cf8475",
+        "cf21539",
+        "cf9682",
+        "cf6689",
+        "cf11145",
+        "cf9750",
+        "cf14635",
+        "cf4716",
+        "cf7463",
+        "cf1298",
+        "cf17331",
+        "cf4520",
+        "cf21797",
+        "cf20823",
+        "cf13522",
+        "cf11966",
+        "cf7271"
+      ],
+      "queries": 159,
+      "superseding_queries": 106,
+      "source_case_components": 53,
+      "source_case_component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "record_overlap_components": 50,
+      "source_slot_record_overlap_components": 42,
+      "source_slot_record_component_sizes": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "distinct_source_cases": 106,
+      "source_cases_in_multiple_streams": 0,
+      "canonical_slots_in_multiple_streams": 13,
+      "identical_normalized_records_in_multiple_streams": 4,
+      "primary_template_family_counts": {},
+      "all_template_family_overlap_components": null,
+      "ci_policy": "Use shared source-case/normalized-slot/exact-record connected components as resampling blocks; preserve stream-macro estimand and condition on this relation/construction."
+    },
+    "synth": {
+      "input_sha256": "c3d178d438f60de3ccc10a32035265d3acfb4450c675316e9ef0ea89e73cf9b4",
+      "available_streams": 28,
+      "selected_streams": 28,
+      "selected_stream_ids": [
+        "laptop-r2",
+        "job-r0",
+        "car-r0",
+        "drink-r0",
+        "car-r2",
+        "city-r1",
+        "city-r0",
+        "car-r3",
+        "job-r1",
+        "job-r2",
+        "laptop-r1",
+        "pet-r0",
+        "laptop-r0",
+        "city-r3",
+        "city-r5",
+        "pet-r2",
+        "pet-r1",
+        "drink-r1",
+        "car-r1",
+        "drink-r2",
+        "pet-r3",
+        "drink-r3",
+        "job-r5",
+        "car-r4",
+        "job-r4",
+        "city-r4",
+        "city-r2",
+        "job-r3"
+      ],
+      "queries": 84,
+      "superseding_queries": 56,
+      "source_case_components": 28,
+      "source_case_component_sizes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "record_overlap_components": 3,
+      "source_slot_record_overlap_components": 1,
+      "source_slot_record_component_sizes": [
+        28
+      ],
+      "distinct_source_cases": 0,
+      "source_cases_in_multiple_streams": 0,
+      "canonical_slots_in_multiple_streams": 18,
+      "identical_normalized_records_in_multiple_streams": 50,
+      "primary_template_family_counts": {
+        "laptop": 3,
+        "job": 6,
+        "car": 5,
+        "drink": 4,
+        "city": 6,
+        "pet": 4
+      },
+      "all_template_family_overlap_components": 1,
+      "ci_policy": "No population bootstrap CI: complete fixed synthetic grid with six primary families and cross-family reuse."
+    }
+  },
+  "cross_unit_source_slot_record_components": 61,
+  "cluster_rule": "Within unit, link streams sharing a CounterFact x/y source-case ID, NFKC/casefold/whitespace-normalized slot identity, or normalized exact record text; take connected components. No raw text or subject names are exported.",
+  "independence_limit": "Components remove observed item reuse; they do not establish independence across common templates, relations, model calls or unknown entity aliases. CF intervals condition on a fixed relation and construction. Synth primary-family groups themselves share secondary-family templates, so a six-family bootstrap would not fully remove dependence.",
+  "mapping": [
+    {
+      "unit": "p264",
+      "stream_id": "cf798",
+      "source_overlap_cluster": "cluster_021",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:798",
+        "cfcase:55"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf3079",
+      "source_overlap_cluster": "cluster_017",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:3079",
+        "cfcase:6621"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf1000",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:1000",
+        "cfcase:10522"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf18772",
+      "source_overlap_cluster": "cluster_007",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:18772",
+        "cfcase:20305"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf1202",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:1202",
+        "cfcase:14613"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf14029",
+      "source_overlap_cluster": "cluster_011",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:14029",
+        "cfcase:14439"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf13673",
+      "source_overlap_cluster": "cluster_010",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:13673",
+        "cfcase:9047"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf1268",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:1268",
+        "cfcase:10640"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf3378",
+      "source_overlap_cluster": "cluster_018",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:3378",
+        "cfcase:17374"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf4492",
+      "source_overlap_cluster": "cluster_005",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:4492",
+        "cfcase:11218"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf8315",
+      "source_overlap_cluster": "cluster_019",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:8315",
+        "cfcase:2032"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf19603",
+      "source_overlap_cluster": "cluster_012",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:19603",
+        "cfcase:4794"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf9565",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:9565",
+        "cfcase:3770"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf6877",
+      "source_overlap_cluster": "cluster_012",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:6877",
+        "cfcase:12564"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf18464",
+      "source_overlap_cluster": "cluster_003",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:18464",
+        "cfcase:16893"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf10597",
+      "source_overlap_cluster": "cluster_002",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:10597",
+        "cfcase:15179"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf6116",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:6116",
+        "cfcase:10486"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf11481",
+      "source_overlap_cluster": "cluster_005",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:11481",
+        "cfcase:620"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf4709",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:4709",
+        "cfcase:13307"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf6102",
+      "source_overlap_cluster": "cluster_003",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:6102",
+        "cfcase:8994"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf19729",
+      "source_overlap_cluster": "cluster_013",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:19729",
+        "cfcase:18097"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf8929",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:8929",
+        "cfcase:20242"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf14335",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:14335",
+        "cfcase:17213"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf16480",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:16480",
+        "cfcase:3428"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf17250",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:17250",
+        "cfcase:3748"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf13889",
+      "source_overlap_cluster": "cluster_010",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:13889",
+        "cfcase:13782"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf7255",
+      "source_overlap_cluster": "cluster_020",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:7255",
+        "cfcase:12648"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf9455",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:9455",
+        "cfcase:6559"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf17726",
+      "source_overlap_cluster": "cluster_010",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:17726",
+        "cfcase:16818"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf13486",
+      "source_overlap_cluster": "cluster_008",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:13486",
+        "cfcase:1811"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf12994",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:12994",
+        "cfcase:14018"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf8624",
+      "source_overlap_cluster": "cluster_012",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:8624",
+        "cfcase:3584"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf14779",
+      "source_overlap_cluster": "cluster_007",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:14779",
+        "cfcase:2343"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf5413",
+      "source_overlap_cluster": "cluster_010",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:5413",
+        "cfcase:21792"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf3092",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:3092",
+        "cfcase:9187"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf20140",
+      "source_overlap_cluster": "cluster_014",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:20140",
+        "cfcase:6590"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf10761",
+      "source_overlap_cluster": "cluster_003",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:10761",
+        "cfcase:19754"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf19852",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:19852",
+        "cfcase:62"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf2858",
+      "source_overlap_cluster": "cluster_016",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:2858",
+        "cfcase:1949"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf6786",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:6786",
+        "cfcase:13389"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf5799",
+      "source_overlap_cluster": "cluster_007",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:5799",
+        "cfcase:2738"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf3707",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:3707",
+        "cfcase:2580"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf6991",
+      "source_overlap_cluster": "cluster_019",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:6991",
+        "cfcase:8498"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf1092",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:1092",
+        "cfcase:13360"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf2299",
+      "source_overlap_cluster": "cluster_003",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:2299",
+        "cfcase:16112"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf13538",
+      "source_overlap_cluster": "cluster_009",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:13538",
+        "cfcase:5288"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf20938",
+      "source_overlap_cluster": "cluster_015",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:20938",
+        "cfcase:9562"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf8903",
+      "source_overlap_cluster": "cluster_022",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:8903",
+        "cfcase:18377"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf17892",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:17892",
+        "cfcase:3386"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf5607",
+      "source_overlap_cluster": "cluster_007",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:5607",
+        "cfcase:1993"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf17947",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:17947",
+        "cfcase:10189"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf2506",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:2506",
+        "cfcase:390"
+      ]
+    },
+    {
+      "unit": "p264",
+      "stream_id": "cf12947",
+      "source_overlap_cluster": "cluster_007",
+      "primary_template_family": "P264",
+      "source_case_ids": [
+        "cfcase:12947",
+        "cfcase:3499"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf8287",
+      "source_overlap_cluster": "cluster_037",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:8287",
+        "cfcase:16480"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf1042",
+      "source_overlap_cluster": "cluster_003",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:1042",
+        "cfcase:390"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf3373",
+      "source_overlap_cluster": "cluster_030",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:3373",
+        "cfcase:1368"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf12791",
+      "source_overlap_cluster": "cluster_009",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:12791",
+        "cfcase:14942"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf17861",
+      "source_overlap_cluster": "cluster_020",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:17861",
+        "cfcase:2317"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf16571",
+      "source_overlap_cluster": "cluster_015",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:16571",
+        "cfcase:11848"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf13137",
+      "source_overlap_cluster": "cluster_011",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:13137",
+        "cfcase:10117"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf9378",
+      "source_overlap_cluster": "cluster_023",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:9378",
+        "cfcase:9413"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf4132",
+      "source_overlap_cluster": "cluster_013",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:4132",
+        "cfcase:2476"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf16989",
+      "source_overlap_cluster": "cluster_016",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:16989",
+        "cfcase:7456"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf3052",
+      "source_overlap_cluster": "cluster_029",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:3052",
+        "cfcase:10767"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf10544",
+      "source_overlap_cluster": "cluster_004",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:10544",
+        "cfcase:6643"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf17160",
+      "source_overlap_cluster": "cluster_017",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:17160",
+        "cfcase:1129"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf2613",
+      "source_overlap_cluster": "cluster_028",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:2613",
+        "cfcase:12944"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf11071",
+      "source_overlap_cluster": "cluster_005",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:11071",
+        "cfcase:840"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf7044",
+      "source_overlap_cluster": "cluster_034",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:7044",
+        "cfcase:6779"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf21736",
+      "source_overlap_cluster": "cluster_015",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:21736",
+        "cfcase:18141"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf8308",
+      "source_overlap_cluster": "cluster_038",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:8308",
+        "cfcase:404"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf12886",
+      "source_overlap_cluster": "cluster_010",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:12886",
+        "cfcase:7392"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf8020",
+      "source_overlap_cluster": "cluster_014",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:8020",
+        "cfcase:18417"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf3156",
+      "source_overlap_cluster": "cluster_008",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:3156",
+        "cfcase:6042"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf17196",
+      "source_overlap_cluster": "cluster_018",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:17196",
+        "cfcase:2709"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf7985",
+      "source_overlap_cluster": "cluster_022",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:7985",
+        "cfcase:8481"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf10369",
+      "source_overlap_cluster": "cluster_002",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:10369",
+        "cfcase:15208"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf19301",
+      "source_overlap_cluster": "cluster_021",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:19301",
+        "cfcase:13154"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf1993",
+      "source_overlap_cluster": "cluster_023",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:1993",
+        "cfcase:12127"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf2112",
+      "source_overlap_cluster": "cluster_025",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:2112",
+        "cfcase:20162"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf17674",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:17674",
+        "cfcase:5704"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf8888",
+      "source_overlap_cluster": "cluster_040",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:8888",
+        "cfcase:938"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf10035",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:10035",
+        "cfcase:1120"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf21333",
+      "source_overlap_cluster": "cluster_026",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:21333",
+        "cfcase:4560"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf15333",
+      "source_overlap_cluster": "cluster_014",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:15333",
+        "cfcase:9681"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf14798",
+      "source_overlap_cluster": "cluster_013",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:14798",
+        "cfcase:13009"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf4704",
+      "source_overlap_cluster": "cluster_031",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:4704",
+        "cfcase:10286"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf12677",
+      "source_overlap_cluster": "cluster_008",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:12677",
+        "cfcase:17857"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf19910",
+      "source_overlap_cluster": "cluster_022",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:19910",
+        "cfcase:12126"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf8475",
+      "source_overlap_cluster": "cluster_039",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:8475",
+        "cfcase:8683"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf21539",
+      "source_overlap_cluster": "cluster_011",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:21539",
+        "cfcase:12043"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf9682",
+      "source_overlap_cluster": "cluster_041",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:9682",
+        "cfcase:5991"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf6689",
+      "source_overlap_cluster": "cluster_033",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:6689",
+        "cfcase:2881"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf11145",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:11145",
+        "cfcase:8133"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf9750",
+      "source_overlap_cluster": "cluster_042",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:9750",
+        "cfcase:14229"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf14635",
+      "source_overlap_cluster": "cluster_006",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:14635",
+        "cfcase:6364"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf4716",
+      "source_overlap_cluster": "cluster_032",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:4716",
+        "cfcase:14604"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf7463",
+      "source_overlap_cluster": "cluster_036",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:7463",
+        "cfcase:1178"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf1298",
+      "source_overlap_cluster": "cluster_008",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:1298",
+        "cfcase:9187"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf17331",
+      "source_overlap_cluster": "cluster_019",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:17331",
+        "cfcase:16611"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf4520",
+      "source_overlap_cluster": "cluster_023",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:4520",
+        "cfcase:6133"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf21797",
+      "source_overlap_cluster": "cluster_027",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:21797",
+        "cfcase:6701"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf20823",
+      "source_overlap_cluster": "cluster_024",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:20823",
+        "cfcase:4963"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf13522",
+      "source_overlap_cluster": "cluster_012",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:13522",
+        "cfcase:13094"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf11966",
+      "source_overlap_cluster": "cluster_007",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:11966",
+        "cfcase:8201"
+      ]
+    },
+    {
+      "unit": "p36",
+      "stream_id": "cf7271",
+      "source_overlap_cluster": "cluster_035",
+      "primary_template_family": "P36",
+      "source_case_ids": [
+        "cfcase:7271",
+        "cfcase:11107"
+      ]
+    },
+    {
+      "unit": "synth",
+      "stream_id": "laptop-r2",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "laptop",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "job-r0",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "job",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "car-r0",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "car",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "drink-r0",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "drink",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "car-r2",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "car",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "city-r1",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "city",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "city-r0",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "city",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "car-r3",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "car",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "job-r1",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "job",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "job-r2",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "job",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "laptop-r1",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "laptop",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "pet-r0",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "pet",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "laptop-r0",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "laptop",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "city-r3",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "city",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "city-r5",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "city",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "pet-r2",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "pet",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "pet-r1",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "pet",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "drink-r1",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "drink",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "car-r1",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "car",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "drink-r2",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "drink",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "pet-r3",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "pet",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "drink-r3",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "drink",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "job-r5",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "job",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "car-r4",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "car",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "job-r4",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "job",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "city-r4",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "city",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "city-r2",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "city",
+      "source_case_ids": []
+    },
+    {
+      "unit": "synth",
+      "stream_id": "job-r3",
+      "source_overlap_cluster": "cluster_001",
+      "primary_template_family": "job",
+      "source_case_ids": []
+    }
+  ]
+}

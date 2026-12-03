@@ -1,0 +1,41 @@
+Descriptive model-reload/uncached-prompt cost microbenchmark. OS page/file caches are not controlled. Not normal warm-serving latency and not fully cold-system latency. Each unit/length/arm has one query, so no accuracy CI, pooled accuracy, or efficacy estimate is provided. Never pool these responses with matched_core/matched_long accuracy.
+
+request_wall_seconds includes model reload; load_seconds is the provider-reported subset. unload_wait_seconds covers the unload control request and residency polling and is reported separately. Request-plus-unload is an observed lifecycle total, not an isolated inference estimate.
+
+Validated 42 calls and 18 readers; total input=11632, cached input=0, output=174. Shared embedding preprocessing is separate.
+
+p264 / N=7 / pivot-k4: strict=0, legacy=1, latest candidate recall=1, calls=5, input=984, output=22, request wall=14.150000s, load=12.318251s, unload wait=6.720200s.
+
+p264 / N=7 / tcontext-full: strict=0, legacy=0, latest candidate recall=1, calls=1, input=190, output=4, request wall=2.774174s, load=2.377637s, unload wait=2.309430s.
+
+p264 / N=7 / trag-k4: strict=0, legacy=0, latest candidate recall=1, calls=1, input=154, output=4, request wall=2.753849s, load=2.359258s, unload wait=2.192417s.
+
+p264 / N=28 / pivot-k4: strict=0, legacy=1, latest candidate recall=1, calls=5, input=984, output=22, request wall=14.192305s, load=12.284276s, unload wait=10.790657s.
+
+p264 / N=28 / tcontext-full: strict=0, legacy=0, latest candidate recall=1, calls=1, input=508, output=4, request wall=3.784827s, load=3.236193s, unload wait=2.238973s.
+
+p264 / N=28 / trag-k4: strict=0, legacy=0, latest candidate recall=1, calls=1, input=154, output=4, request wall=3.001320s, load=2.614733s, unload wait=2.131585s.
+
+p264 / N=112 / pivot-k4: strict=0, legacy=1, latest candidate recall=1, calls=5, input=984, output=22, request wall=17.903461s, load=16.160838s, unload wait=0.681136s.
+
+p264 / N=112 / tcontext-full: strict=0, legacy=0, latest candidate recall=1, calls=1, input=1783, output=4, request wall=4.396314s, load=3.148244s, unload wait=0.126260s.
+
+p264 / N=112 / trag-k4: strict=0, legacy=0, latest candidate recall=1, calls=1, input=154, output=4, request wall=3.616096s, load=3.224551s, unload wait=0.142549s.
+
+p36 / N=7 / pivot-k4: strict=0, legacy=0, latest candidate recall=1, calls=5, input=965, output=20, request wall=18.282943s, load=16.482572s, unload wait=0.573441s.
+
+p36 / N=7 / tcontext-full: strict=0, legacy=0, latest candidate recall=1, calls=1, input=187, output=4, request wall=3.752805s, load=3.462706s, unload wait=0.166312s.
+
+p36 / N=7 / trag-k4: strict=0, legacy=0, latest candidate recall=1, calls=1, input=147, output=4, request wall=3.404684s, load=3.153726s, unload wait=0.119956s.
+
+p36 / N=28 / pivot-k4: strict=0, legacy=0, latest candidate recall=1, calls=5, input=965, output=20, request wall=17.798967s, load=16.125793s, unload wait=0.631885s.
+
+p36 / N=28 / tcontext-full: strict=0, legacy=0, latest candidate recall=1, calls=1, input=486, output=4, request wall=3.860310s, load=3.273478s, unload wait=0.107646s.
+
+p36 / N=28 / trag-k4: strict=0, legacy=0, latest candidate recall=1, calls=1, input=147, output=4, request wall=3.651250s, load=3.289845s, unload wait=0.127415s.
+
+p36 / N=112 / pivot-k4: strict=0, legacy=0, latest candidate recall=1, calls=5, input=965, output=20, request wall=18.558169s, load=16.637583s, unload wait=0.663919s.
+
+p36 / N=112 / tcontext-full: strict=0, legacy=0, latest candidate recall=1, calls=1, input=1728, output=4, request wall=4.263908s, load=3.267952s, unload wait=0.149222s.
+
+p36 / N=112 / trag-k4: strict=0, legacy=0, latest candidate recall=1, calls=1, input=147, output=4, request wall=3.481353s, load=3.197396s, unload wait=0.139465s.

@@ -1,0 +1,27 @@
+{
+  "original_source_url": "https://rome.baulab.info/data/dsets/counterfact.json",
+  "counterfact_raw_sha256": "d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f",
+  "constructor_source_sha256": {
+    "make_counterfact.py": "23f8019f47d65354154fa9ba37a486198654a93a0eb9e0c632e1f3b40fe8b2d4",
+    "make_cf_stratum.py": "28757a2665bb239b9deb8819fd866a99014265c71ab8ef55e45d609b62b40436",
+    "make_parachain.py": "3206539cadf875ceb1bb0de2e241f5a86811cd9be1fbfa07fc394b2ee01c67b8",
+    "run_kappa.py": "4f9f27daf6480c15c987b8980aa2d8078e145cd15889b924e4bb9ef46159b449"
+  },
+  "products": {
+    "cf_stratum_P264.json": {
+      "historical_file_sha256": "c807073571391c55fcc2ce23fa54ce042c5dd0d84255241cb0bc9d83dc8756b3",
+      "semantic_sha256": "e21b6f62954e5524fc50f4655eddc9c862acb04901c6da3971f9b750f3f2373d",
+      "streams": 53
+    },
+    "cf_stratum_P36.json": {
+      "historical_file_sha256": "a00fa444ac56953c329b5892ec6f0dac67e3ad725e984b28997470b9d3ba7a68",
+      "semantic_sha256": "d7c3bf380a1527c8731ed5541e323992494f811f78958613268020aa1b6d68c2",
+      "streams": 139
+    },
+    "synth_streams.json": {
+      "historical_file_sha256": "c3d178d438f60de3ccc10a32035265d3acfb4450c675316e9ef0ea89e73cf9b4",
+      "semantic_sha256": "14040c2e9aab570f65af6b98d7c8935105cda8d687a8e69bd25fb709314e1904",
+      "streams": 28
+    }
+  }
+}

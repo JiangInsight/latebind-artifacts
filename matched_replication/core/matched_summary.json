@@ -1,0 +1,91 @@
+{
+  "status": "complete",
+  "plan_sha256": "73627b72fa9e4e86156f9a047e52cfac2680db10cb3ce4c0a5484da7a2db5d63",
+  "input_mode": "original_archive",
+  "answer_rows": 7236,
+  "expected_answer_rows": 7236,
+  "actual_unique_calls": 15678,
+  "expected_actual_unique_calls": 15678,
+  "actual_unique_judge_calls": 8442,
+  "arm_assigned_judge_calls": 13266,
+  "actual_unique_chat_cost": {
+    "calls": 15678,
+    "input_tokens": 2817062,
+    "cached_input_tokens": 1551838,
+    "uncached_input_tokens": 1265224,
+    "output_tokens": 65505,
+    "wall_seconds": 2717.560387699341,
+    "load_seconds": 215.9444087,
+    "prompt_seconds": 1059.287354774,
+    "generation_seconds": 1043.734082711,
+    "server_seconds": 2551.4925825
+  },
+  "embedding_preprocessing": {
+    "calls": 38,
+    "wall_seconds": 33.24137539998628,
+    "allocation": "Shared preprocessing, not allocated repeatedly to each arm"
+  },
+  "bootstrap": "10000 cluster draws with replacement; each sampled source block carries all streams. Point and replicate statistics are sums of stream means divided by number of observed streams, retaining stream-macro estimand despite unequal block sizes. Models/arms use identical draws within a unit.",
+  "scope": "CF source-overlap blocks condition on the fixed relation/construction, not independent task distributions. Synth complete grid and shared-donor history extensions are descriptive without CI. No p-values or query-level IID intervals.",
+  "cost_scope": "Arm-assigned judges include reused full/k4 decisions and cannot be summed as actual cost. Cached/uncached input tokens and observed timing remain distinct; no hypothetical cold-run latency is inferred.",
+  "human_validation": "No independent human annotations were supplied to this summary. Strict and legacy scoring are automated.",
+  "comparisons_prespecified": [
+    [
+      "pivotfull",
+      "timestamp-RAGfull"
+    ],
+    [
+      "pivotfull",
+      "timestamp-contextfull"
+    ],
+    [
+      "pivotk4",
+      "timestamp-RAGk4"
+    ],
+    [
+      "pivotk4",
+      "timestamp-RAGfull"
+    ],
+    [
+      "pivotk4",
+      "timestamp-contextfull"
+    ],
+    [
+      "pivotk4",
+      "pivotfull"
+    ],
+    [
+      "pivotk4",
+      "nearest1"
+    ],
+    [
+      "pivotfull",
+      "nearest1"
+    ],
+    [
+      "timestamp-RAGk4",
+      "timestamp-RAGfull"
+    ],
+    [
+      "timestamp-contextfull",
+      "timestamp-RAGfull"
+    ]
+  ],
+  "tables": {
+    "absolute": "matched_absolute_metrics.csv",
+    "paired": "matched_paired_effects.csv",
+    "reader_interactions": "matched_reader_interactions.csv",
+    "family": "matched_synth_family_metrics.csv",
+    "streams": "matched_stream_metrics.csv"
+  },
+  "source_cluster_counts": {
+    "p264": 22,
+    "p36": 42,
+    "synth": 1
+  },
+  "public_audit_exports": [
+    "public_query_audit.csv",
+    "public_call_usage.csv",
+    "matched_public_provenance.json"
+  ]
+}

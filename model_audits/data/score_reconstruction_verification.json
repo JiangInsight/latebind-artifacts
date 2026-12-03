@@ -1,0 +1,559 @@
+{
+  "status": "COMPLETE_SCORE_RECONSTRUCTION_NO_JUDGE_RESULTS",
+  "sample_pairs": 212,
+  "sources": [
+    {
+      "dataset": "Extr",
+      "backend": "tfidf",
+      "source": "offline_full_corpus_tfidf_reconstruction",
+      "all_five_tasks_match_stored_precision": true,
+      "historical_claim": "Matches reported rounded summary precision; original individual premise scores were not archived, so bitwise equivalence is unverified."
+    },
+    {
+      "dataset": "Extr",
+      "backend": "nomic",
+      "source": "archived_learned_rule_nomic_vector_cache",
+      "all_five_tasks_match_stored_precision": true,
+      "historical_claim": "Matches reported rounded summary precision; original individual premise scores were not archived, so bitwise equivalence is unverified."
+    },
+    {
+      "dataset": "Hum",
+      "backend": "tfidf",
+      "source": "offline_full_corpus_tfidf_reconstruction",
+      "all_five_tasks_match_stored_precision": true,
+      "historical_claim": "Matches reported rounded summary precision; original individual premise scores were not archived, so bitwise equivalence is unverified."
+    },
+    {
+      "dataset": "Hum",
+      "backend": "nomic",
+      "source": "archived_learned_rule_nomic_vector_cache",
+      "all_five_tasks_match_stored_precision": true,
+      "historical_claim": "Matches reported rounded summary precision; original individual premise scores were not archived, so bitwise equivalence is unverified."
+    }
+  ],
+  "checks": [
+    {
+      "dataset": "Extr",
+      "backend": "tfidf",
+      "task": "A",
+      "recomputed": {
+        "auroc": 0.8337,
+        "n_pos": 1864,
+        "n_neg": 4911,
+        "best_f1": 0.682,
+        "theta": 0.322,
+        "false_merge_rate": 0.077,
+        "false_split_rate": 0.3777
+      },
+      "archived": {
+        "auroc": 0.8337,
+        "n_pos": 1864,
+        "n_neg": 4911,
+        "best_f1": 0.682,
+        "theta": 0.322,
+        "false_merge_rate": 0.077,
+        "false_split_rate": 0.3777
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.07697006719609041,
+        "false_split_rate": 0.3776824034334764,
+        "negative_weight": 4911.0,
+        "positive_weight": 1864.0
+      }
+    },
+    {
+      "dataset": "Extr",
+      "backend": "tfidf",
+      "task": "B",
+      "recomputed": {
+        "auroc": 0.6436,
+        "n_pos": 1169,
+        "n_neg": 1803
+      },
+      "archived": {
+        "auroc": 0.6436,
+        "n_pos": 1169,
+        "n_neg": 1803
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": null
+    },
+    {
+      "dataset": "Extr",
+      "backend": "tfidf",
+      "task": "C2",
+      "recomputed": {
+        "auroc": 0.7022,
+        "n_pos": 695,
+        "n_neg": 1803,
+        "best_f1": 0.6965,
+        "theta": 0.538,
+        "false_merge_rate": 0.0422,
+        "false_split_rate": 0.4072
+      },
+      "archived": {
+        "auroc": 0.7022,
+        "n_pos": 695,
+        "n_neg": 1803,
+        "best_f1": 0.6965,
+        "theta": 0.538,
+        "false_merge_rate": 0.0422,
+        "false_split_rate": 0.4072
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.04215196894065446,
+        "false_split_rate": 0.4071942446043165,
+        "negative_weight": 1803.0,
+        "positive_weight": 695.0
+      }
+    },
+    {
+      "dataset": "Extr",
+      "backend": "tfidf",
+      "task": "D",
+      "recomputed": {
+        "auroc": 0.9233,
+        "n_pos": 1169,
+        "n_neg": 3108,
+        "best_f1": 0.8476,
+        "theta": 0.124,
+        "false_merge_rate": 0.0084,
+        "false_split_rate": 0.2481
+      },
+      "archived": {
+        "auroc": 0.9233,
+        "n_pos": 1169,
+        "n_neg": 3108,
+        "best_f1": 0.8476,
+        "theta": 0.124,
+        "false_merge_rate": 0.0084,
+        "false_split_rate": 0.2481
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.008365508365508366,
+        "false_split_rate": 0.24807527801539778,
+        "negative_weight": 3108.0,
+        "positive_weight": 1169.0
+      }
+    },
+    {
+      "dataset": "Extr",
+      "backend": "tfidf",
+      "task": "E",
+      "recomputed": {
+        "auroc": 0.8278,
+        "n_pos": 2498,
+        "n_neg": 4277
+      },
+      "archived": {
+        "auroc": 0.8278,
+        "n_pos": 2498,
+        "n_neg": 4277
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": null
+    },
+    {
+      "dataset": "Extr",
+      "backend": "nomic",
+      "task": "A",
+      "recomputed": {
+        "auroc": 0.8895,
+        "n_pos": 1864,
+        "n_neg": 4911,
+        "best_f1": 0.6897,
+        "theta": 0.71,
+        "false_merge_rate": 0.1032,
+        "false_split_rate": 0.3305
+      },
+      "archived": {
+        "auroc": 0.8895,
+        "n_pos": 1864,
+        "n_neg": 4911,
+        "best_f1": 0.6897,
+        "theta": 0.71,
+        "false_merge_rate": 0.1032,
+        "false_split_rate": 0.3305
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.1032376298106292,
+        "false_split_rate": 0.33047210300429186,
+        "negative_weight": 4911.0,
+        "positive_weight": 1864.0
+      }
+    },
+    {
+      "dataset": "Extr",
+      "backend": "nomic",
+      "task": "B",
+      "recomputed": {
+        "auroc": 0.7219,
+        "n_pos": 1169,
+        "n_neg": 1803
+      },
+      "archived": {
+        "auroc": 0.7219,
+        "n_pos": 1169,
+        "n_neg": 1803
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": null
+    },
+    {
+      "dataset": "Extr",
+      "backend": "nomic",
+      "task": "C2",
+      "recomputed": {
+        "auroc": 0.7859,
+        "n_pos": 695,
+        "n_neg": 1803,
+        "best_f1": 0.719,
+        "theta": 0.867,
+        "false_merge_rate": 0.0266,
+        "false_split_rate": 0.4
+      },
+      "archived": {
+        "auroc": 0.7859,
+        "n_pos": 695,
+        "n_neg": 1803,
+        "best_f1": 0.719,
+        "theta": 0.867,
+        "false_merge_rate": 0.0266,
+        "false_split_rate": 0.4
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.026622296173044926,
+        "false_split_rate": 0.4,
+        "negative_weight": 1803.0,
+        "positive_weight": 695.0
+      }
+    },
+    {
+      "dataset": "Extr",
+      "backend": "nomic",
+      "task": "D",
+      "recomputed": {
+        "auroc": 0.9743,
+        "n_pos": 1169,
+        "n_neg": 3108,
+        "best_f1": 0.8873,
+        "theta": 0.6,
+        "false_merge_rate": 0.029,
+        "false_split_rate": 0.1411
+      },
+      "archived": {
+        "auroc": 0.9743,
+        "n_pos": 1169,
+        "n_neg": 3108,
+        "best_f1": 0.8873,
+        "theta": 0.6,
+        "false_merge_rate": 0.029,
+        "false_split_rate": 0.1411
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.02895752895752896,
+        "false_split_rate": 0.14114627887082976,
+        "negative_weight": 3108.0,
+        "positive_weight": 1169.0
+      }
+    },
+    {
+      "dataset": "Extr",
+      "backend": "nomic",
+      "task": "E",
+      "recomputed": {
+        "auroc": 0.7869,
+        "n_pos": 2498,
+        "n_neg": 4277
+      },
+      "archived": {
+        "auroc": 0.7869,
+        "n_pos": 2498,
+        "n_neg": 4277
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": null
+    },
+    {
+      "dataset": "Hum",
+      "backend": "tfidf",
+      "task": "A",
+      "recomputed": {
+        "auroc": 0.9696,
+        "n_pos": 74,
+        "n_neg": 10218,
+        "best_f1": 0.6479,
+        "theta": 0.234,
+        "false_merge_rate": 0.0022,
+        "false_split_rate": 0.3784
+      },
+      "archived": {
+        "auroc": 0.9696,
+        "n_pos": 74,
+        "n_neg": 10218,
+        "best_f1": 0.6479,
+        "theta": 0.234,
+        "false_merge_rate": 0.0022,
+        "false_split_rate": 0.3784
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.002153063221765512,
+        "false_split_rate": 0.3783783783783784,
+        "negative_weight": 10218.0,
+        "positive_weight": 74.0
+      }
+    },
+    {
+      "dataset": "Hum",
+      "backend": "tfidf",
+      "task": "B",
+      "recomputed": {
+        "auroc": 0.9536,
+        "n_pos": 72,
+        "n_neg": 71
+      },
+      "archived": {
+        "auroc": 0.9536,
+        "n_pos": 72,
+        "n_neg": 71
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": null
+    },
+    {
+      "dataset": "Hum",
+      "backend": "tfidf",
+      "task": "C2",
+      "recomputed": {
+        "auroc": 0.9225,
+        "n_pos": 2,
+        "n_neg": 71,
+        "best_f1": 0.4,
+        "theta": 0.208,
+        "false_merge_rate": 0.0282,
+        "false_split_rate": 0.5
+      },
+      "archived": {
+        "auroc": 0.9225,
+        "n_pos": 2,
+        "n_neg": 71,
+        "best_f1": 0.4,
+        "theta": 0.208,
+        "false_merge_rate": 0.0282,
+        "false_split_rate": 0.5
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.028169014084507043,
+        "false_split_rate": 0.5,
+        "negative_weight": 71.0,
+        "positive_weight": 2.0
+      }
+    },
+    {
+      "dataset": "Hum",
+      "backend": "tfidf",
+      "task": "D",
+      "recomputed": {
+        "auroc": 0.9699,
+        "n_pos": 72,
+        "n_neg": 10147,
+        "best_f1": 0.6619,
+        "theta": 0.234,
+        "false_merge_rate": 0.0021,
+        "false_split_rate": 0.3611
+      },
+      "archived": {
+        "auroc": 0.9699,
+        "n_pos": 72,
+        "n_neg": 10147,
+        "best_f1": 0.6619,
+        "theta": 0.234,
+        "false_merge_rate": 0.0021,
+        "false_split_rate": 0.3611
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.0020695772149403767,
+        "false_split_rate": 0.3611111111111111,
+        "negative_weight": 10147.0,
+        "positive_weight": 72.0
+      }
+    },
+    {
+      "dataset": "Hum",
+      "backend": "tfidf",
+      "task": "E",
+      "recomputed": {
+        "auroc": 0.607,
+        "n_pos": 73,
+        "n_neg": 10219
+      },
+      "archived": {
+        "auroc": 0.607,
+        "n_pos": 73,
+        "n_neg": 10219
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": null
+    },
+    {
+      "dataset": "Hum",
+      "backend": "nomic",
+      "task": "A",
+      "recomputed": {
+        "auroc": 0.9738,
+        "n_pos": 74,
+        "n_neg": 10218,
+        "best_f1": 0.4906,
+        "theta": 0.657,
+        "false_merge_rate": 0.0045,
+        "false_split_rate": 0.473
+      },
+      "archived": {
+        "auroc": 0.9738,
+        "n_pos": 74,
+        "n_neg": 10218,
+        "best_f1": 0.4906,
+        "theta": 0.657,
+        "false_merge_rate": 0.0045,
+        "false_split_rate": 0.473
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.004501859463691525,
+        "false_split_rate": 0.47297297297297297,
+        "negative_weight": 10218.0,
+        "positive_weight": 74.0
+      }
+    },
+    {
+      "dataset": "Hum",
+      "backend": "nomic",
+      "task": "B",
+      "recomputed": {
+        "auroc": 0.9626,
+        "n_pos": 72,
+        "n_neg": 71
+      },
+      "archived": {
+        "auroc": 0.9626,
+        "n_pos": 72,
+        "n_neg": 71
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": null
+    },
+    {
+      "dataset": "Hum",
+      "backend": "nomic",
+      "task": "C2",
+      "recomputed": {
+        "auroc": 0.9718,
+        "n_pos": 2,
+        "n_neg": 71,
+        "best_f1": 0.5714,
+        "theta": 0.545,
+        "false_merge_rate": 0.0423,
+        "false_split_rate": 0.0
+      },
+      "archived": {
+        "auroc": 0.9718,
+        "n_pos": 2,
+        "n_neg": 71,
+        "best_f1": 0.5714,
+        "theta": 0.545,
+        "false_merge_rate": 0.0423,
+        "false_split_rate": 0.0
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.04225352112676056,
+        "false_split_rate": 0.0,
+        "negative_weight": 71.0,
+        "positive_weight": 2.0
+      }
+    },
+    {
+      "dataset": "Hum",
+      "backend": "nomic",
+      "task": "D",
+      "recomputed": {
+        "auroc": 0.9739,
+        "n_pos": 72,
+        "n_neg": 10147,
+        "best_f1": 0.5,
+        "theta": 0.657,
+        "false_merge_rate": 0.0044,
+        "false_split_rate": 0.4583
+      },
+      "archived": {
+        "auroc": 0.9739,
+        "n_pos": 72,
+        "n_neg": 10147,
+        "best_f1": 0.5,
+        "theta": 0.657,
+        "false_merge_rate": 0.0044,
+        "false_split_rate": 0.4583
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": {
+        "false_merge_rate": 0.0044348083177293786,
+        "false_split_rate": 0.4583333333333333,
+        "negative_weight": 10147.0,
+        "positive_weight": 72.0
+      }
+    },
+    {
+      "dataset": "Hum",
+      "backend": "nomic",
+      "task": "E",
+      "recomputed": {
+        "auroc": 0.608,
+        "n_pos": 73,
+        "n_neg": 10219
+      },
+      "archived": {
+        "auroc": 0.608,
+        "n_pos": 73,
+        "n_neg": 10219
+      },
+      "matches_stored_precision": true,
+      "differences": {},
+      "rates_at_archived_threshold": null
+    }
+  ],
+  "runtime": {
+    "python": "3.13.12",
+    "numpy": "2.4.6",
+    "sklearn": "1.8.0"
+  },
+  "other_backends": "MiniLM and bge-m3 only have archived aggregate summaries; no per-pair scores reconstructed.",
+  "no_generation_calls": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "COMPLETE_DERIVED_EXPORT_READY_FOR_REVIEW",
+  "raw_text_included": false,
+  "private_mapping_included": false,
+  "credentials_included": false,
+  "financial_data_included": false,
+  "model_judges": 2,
+  "old_sample_pairs": 212,
+  "old_answer_sample": 224,
+  "new_answer_sample": 648,
+  "files_sha256": {
+    "README.txt": "423cb1c63496829ea2f9064e5f5fbdcde6ab053f63a02a842d65dcde88b214c0",
+    "reproduce_label_sensitivity.py": "3db3a67cf963769c94d99107419de025143cb3b5e256b7cd4171d7fbe487135b",
+    "sensitivity_math.py": "a0af296929c35066afd800ad72e8b18a33c737ae006b492fa48677946f2b3af1",
+    "data/execution_notes.json": "b17e059df1ad1629aa8a95676351b5cb913100405bbc61dfc92c7c1339c3424b",
+    "data/fixed_thresholds.json": "985341f1a986f050c2a5bce71278bb85098d620cb85758187030ceed30a31df2",
+    "data/judge_prompts.json": "30e9331641351db3bc8bcf3b1e1a6b43d2e1541dfeeaac0de2d1a2421ca1c448",
+    "data/label_sensitivity_summary.json": "4c165f27c108fc47380d569b5cf64691dc1ec9bd74e5b2ddadedc8da78379075",
+    "data/matched_answer_summary.json": "4eb60742b7f94d5082ad45b80d74043d284251271d4fa252a0ee82866f6766e0",
+    "data/model_audit_summary.json": "bf00a9be6bdbc5a3ffa0aad3944e8d28c1de561a98ebe16b00ad48d6eac9e371",
+    "data/model_labels_anonymous.csv": "31165d2c8f7cda662540bf09f442faac6b906dd68544f0f7044171efbac9f8de",
+    "data/paired_method_score_sensitivity.csv": "ab930071a92503f1ebc9c327b5db727a0fa6f0a130f6070fd4797867a3b07f40",
+    "data/reader_unit_arm_score_sensitivity.csv": "f57cf1938362301db0367279dc353aec3795a7cc05fa127a0cbd538f2594e9ca",
+    "data/sample_scores.csv": "d361e4ca30b4f8dd305211dd8e839d41068db3b946af44712567338305ef9d94",
+    "data/score_reconstruction_verification.json": "fbb400b9977eed2ddbe3176739808e8b46bd732b49812eedf3a0ed69820b6ff6",
+    "data/source_block_descriptive_scores.csv": "a5b2d52ff4bd31252c522696e6e4a8e48150e80b7a11766b4575364346859624"
+  }
+}

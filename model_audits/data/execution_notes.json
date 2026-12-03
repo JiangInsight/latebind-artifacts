@@ -1,0 +1,54 @@
+{
+  "status": "COMPLETE_JOURNAL_EXECUTION_ACCOUNTING",
+  "scope": "Logical-job completion counts saved response records, including invalid outputs. Request attempts count journaled starts, including those with no recorded outcome and recorded transport errors; a start entry alone does not establish that the provider received or executed the request. An orphan means the journal does not establish the provider outcome; it is neither an evaluated answer nor evidence that no request was executed. Recorded token and timing totals cover saved responses only and cannot establish total resource use of unrecorded outcomes. Resume skips all jobs with saved responses, including invalid ones.",
+  "runs": [
+    {
+      "study": "fixed_diagnostic_audit",
+      "judge": "gpt-6.2-astra",
+      "judge_family": "gpt",
+      "planned_logical_jobs": 876,
+      "unique_jobs_started": 876,
+      "request_attempts_started": 877,
+      "saved_response_attempts": 876,
+      "unique_completed_jobs": 876,
+      "recorded_transport_error_attempts": 0,
+      "orphan_attempts_without_recorded_outcome": 1,
+      "orphan_jobs_completed_by_later_saved_attempt": 1,
+      "jobs_with_multiple_attempts": 1,
+      "additional_attempts": 1,
+      "requests_started_after_job_already_saved": 0
+    },
+    {
+      "study": "fixed_diagnostic_audit",
+      "judge": "gemma2:9b",
+      "judge_family": "gemma",
+      "planned_logical_jobs": 876,
+      "unique_jobs_started": 876,
+      "request_attempts_started": 876,
+      "saved_response_attempts": 876,
+      "unique_completed_jobs": 876,
+      "recorded_transport_error_attempts": 0,
+      "orphan_attempts_without_recorded_outcome": 0,
+      "orphan_jobs_completed_by_later_saved_attempt": 0,
+      "jobs_with_multiple_attempts": 0,
+      "additional_attempts": 0,
+      "requests_started_after_job_already_saved": 0
+    },
+    {
+      "study": "prespecified_matched_answer_audit",
+      "judge": "gpt-6.2-astra",
+      "judge_family": "gpt",
+      "planned_logical_jobs": 684,
+      "unique_jobs_started": 684,
+      "request_attempts_started": 685,
+      "saved_response_attempts": 684,
+      "unique_completed_jobs": 684,
+      "recorded_transport_error_attempts": 1,
+      "orphan_attempts_without_recorded_outcome": 0,
+      "orphan_jobs_completed_by_later_saved_attempt": 0,
+      "jobs_with_multiple_attempts": 1,
+      "additional_attempts": 1,
+      "requests_started_after_job_already_saved": 0
+    }
+  ]
+}

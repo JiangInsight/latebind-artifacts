@@ -1,0 +1,26 @@
+Independent protocol assessment
+
+The larger plan substantially increases within-construction coverage but is not an a priori power demonstration. Its three reader versions belong to two model families (Qwen 1.5B/7B and Gemma 2B); they are chosen configurations, not a random sample of readers. Report model-specific absolute accuracy and paired effects, and direct reader-effect contrasts, rather than pooling configurations to claim general efficacy.
+
+CounterFact input dependence
+Under the exact seed20261204 min53 sampling, p264 has 53 streams and p36 has 53 sampled from 139. Although x_case/y_case source IDs are distinct within each selected unit, streams reuse neighbor entities, canonical slots and some exact record texts. Linking shared source-case IDs, normalized slots or normalized exact record text yields 22 p264 components and 42 p36 components. Connected-component blocks absorb this observed reuse. They do not certify independence across a common relation template, unknown entity aliases or shared model behavior. The estimand and CI must remain conditional on the fixed construction and relation.
+
+Use stream-macro point estimates. For a bootstrap draw, sample the same number of source blocks with replacement, bring every stream in each selected block, and compute the sum of stream means divided by the number of carried streams. Do not average block means equally, which would change the estimand when block sizes differ. Use the same draws for absolute method estimates, paired method differences and reader-effect differences. Report the block count and stream count together. No independent-query binomial/normal interval is justified here.
+
+Synthetic dependence
+The 28 streams exhaust six primary template families, and each family borrows the following family's secondary-chain material. Their source/slot graph has one connected component; even primary-family groups are not independent of their neighboring template family. Therefore the full synthetic grid receives descriptive absolute/paired scores and six family-specific rows, without a 28-stream or six-family population CI. This is a property of the design, not a missing-data issue.
+
+Restricted-candidate mechanism and cost
+Pivotfull versus pivotk4 holds the actual seven query-record verdicts, selection rule and one-record untimestamped presentation fixed; k4 applies the same decisions to its similarity top four. It identifies the consequences of candidate restriction for this procedure, not the separate causal effect of temporary memory versus persistent grouping. Pair it with timestamp-RAGk4, timestamp-RAGfull, timestamp-contextfull and nearest1. Report candidate latest-record recall, projection coverage, strict accuracy, and attributed actual call/input/uncached-input/latency together. Seven full-view and four restricted-view assigned judge calls share actual requests; their assigned costs cannot be summed to recover total execution cost. Uncached token counts are measurable but do not establish uncached latency or a fully cold execution experiment.
+
+Long-history extension
+The extension contains 16 base streams, eight per relation, each recurring across five conditions. Its 80 instances are not 80 independent questions. Opposite-relation donor pools are heavily shared. The summary uses separate model/unit/length/repetition descriptive rows and no population intervals, rather than treating cases or donor records as independent evidence. A hypothetical base bootstrap would need explicit conditioning on the fixed donor pool and would still have only eight bases per relation. Do not call low/high archived-slot repetition semantic update density.
+
+Human validation status
+The existing pair audit has 212 rows; all human fields are blank. Existing response audit templates likewise contain no human judgments. No human agreement, adjudicated proxy error, adjudicated AUROC or semantically adjudicated answer accuracy can be reported. Independent annotators and documented adjudication are still required. Strict exact match remains automated and is not a substitute for semantic validation. No generated or model-produced labels have been filled into those human fields.
+
+Executable reconstruction
+reconstruct_core_streams.py and reconstruction_expected.json reproduce all three historical core files byte-for-byte from the author's public CounterFact file and included original synthetic templates. portable_prepare_long_cases.py reconstructs the Round3 long input with the exact target SHA using a declared historical-constructor-hash fallback. RECONSTRUCTION.txt records commands, source URL, hashes, recipe and the boundary between executable code and third-party raw data.
+
+Summary outputs
+summarize_matched_revalidation.py produces absolute accuracies with source-block intervals where justified, ten prespecified paired contrasts, reader-effect interactions, synthetic-family descriptive rows, stream-level derived metrics, and public per-query boolean/ID and per-call usage exports. All arms and negative results remain included. Round2 pilot naive-stream intervals are historical sensitivity estimates; the stronger Round3 block analysis replaces them in the main matched-evaluation inference rather than retroactively validating them.

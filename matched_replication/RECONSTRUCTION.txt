@@ -1,0 +1,38 @@
+Exact reconstruction from public original resources
+
+This route does not require the authors' private experiment archive. Python's standard library suffices for input construction; model execution and clustered summaries additionally require NumPy and a locally served Ollama installation containing the declared model digests. It makes no automatic model requests during construction. Obtain the original CounterFact release from the authors' public resource, under its source access and use terms:
+https://rome.baulab.info/data/dsets/counterfact.json
+Author repository: https://github.com/kmeng01/rome
+
+Verified raw input SHA256:
+d017056125178a13728594e66a801357a8db9ed7973a7425554bb4271de9fc6f
+
+Place reconstruct_core_streams.py and reconstruction_expected.json together, then run:
+python reconstruct_core_streams.py --counterfact PATH_TO_COUNTERFACT_JSON --out RECONSTRUCTED_ARCHIVE
+
+The script reconstructs all 53 p264 streams, all 139 p36 streams, and the complete 28-stream synthetic template grid. It verifies semantic JSON hashes before writing. Historical CRLF formatting is emitted explicitly so the actual input-file bytes also match the archived hashes on any platform. Verified outputs:
+data/cf_stratum_P264.json c807073571391c55fcc2ce23fa54ce042c5dd0d84255241cb0bc9d83dc8756b3
+data/cf_stratum_P36.json a00fa444ac56953c329b5892ec6f0dac67e3ad725e984b28997470b9d3ba7a68
+data/synth_streams.json c3d178d438f60de3ccc10a32035265d3acfb4450c675316e9ef0ea89e73cf9b4
+
+Core construction recipe
+For CounterFact, collect relation-specific cloze templates from requested_rewrite.prompt. Retain records with different normalized original/new values, at least two distinct cleaned paraphrase stems, and a parseable neighboring subject. Strip a paraphrase prefix only when it ends with a relation template instantiated with the subject. Sort eligible records by case_id within each relation. Every eligible primary record of the selected relation generates one stream. Its secondary update chain is the ((primary-index * 977) modulo pool-size) entry in the eligible other-relation pool sorted by relation then case_id. Exact original query/gold/vocabulary objects and source x_case/y_case identifiers are reconstructed.
+
+Synthetic construction uses the included six original template/value families and build_streams(0): all 6 city, 6 job, 5 car, 4 pet, 4 drink and 3 laptop value rotations. Each stream reuses the following family's distractor templates. These are controlled author-generated histories, not independent human updates.
+
+Round3 core selection
+The execution runner independently initializes random.Random(20261204) for each unit, samples min(53, available-streams) from string-ID-sorted streams and retains all three questions. Thus p264=53, p36=53 and synth=28 streams, not 53 synthetic streams. Exact selected source IDs and block assignments are supplied in source_independence_audit.json and source_cluster_map.csv. Reproduce the mapping with:
+python audit_source_independence.py --archive RECONSTRUCTED_ARCHIVE --seed 20261204 --per-unit 53
+
+Long-history reconstruction
+Place portable_prepare_long_cases.py and reconstruction_expected.json together, then run:
+python portable_prepare_long_cases.py --archive RECONSTRUCTED_ARCHIVE --out RECONSTRUCTED_LONG_INPUTS
+
+This script uses the exact Round3 eight-base-per-unit recipe. When the historical make_cf_stratum.py file is absent, it obtains that historical constructor's provenance hash from reconstruction_expected.json; it does not pretend that this historical source file was executed. All three reconstructed source data file hashes are verified. No private source-tree dependency remains.
+
+Verified RECONSTRUCTED_LONG_INPUTS/long_cases.json SHA256:
+e20b3e39934670c29a8727fd2b9a34526f632d19ecf4c799d855bdd5a583a336
+
+The public portable script may be renamed prepare_long_cases.py without changing the reconstructed long_cases.json bytes. Its own script hash in long_cases_validation.json will then identify the actual portable generator, separately from the historical constructor provenance hash.
+
+The original CounterFact download and reconstructed statement/query files remain local. Distribute the builder, hash manifest, source identifiers and derived results; do not add third-party raw records to the artifact automatically. Full response and annotation files likewise remain outside the public-safe aggregate/per-query-boolean export.

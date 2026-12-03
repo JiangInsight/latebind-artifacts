@@ -1,7 +1,7 @@
 {
   "dataset": "LATEBIND result summaries and audit artifacts",
-  "version": "1.0.2",
-  "scope": "Results and audit regeneration; not a complete raw-data or model-execution archive",
+  "version": "1.1.0",
+  "scope": "Historical result summaries, completed matched replications and model-based sensitivity checks; raw third-party text and model responses remain excluded",
   "counts": {
     "main_rows": 297,
     "main_cells": 33,
@@ -48,6 +48,31 @@
       "e5_langmem_fd_p264_qwenplus.json": "78d96576dd22d31e598d9b7da87750bf0fdd5554782b131d8cd507cf7b5e4c60",
       "e5_langmem_fd_synth_deepseekchat.json": "9982df2fe3bc66e5acde852675c03376400145caf640b703e62e4f36ceb76f4f",
       "e5_langmem_fd_synth_qwenplus.json": "52646da10f483969435be4d3bad5d58420a5e493d7e625030549930cc0f2be9b"
+    }
+  },
+  "completed_additions": {
+    "matched_core": {
+      "streams": 134,
+      "reader_answers": 7236,
+      "unique_chat_calls": 15678
+    },
+    "history_extension": {
+      "bases": 16,
+      "variants": 80,
+      "reader_answers": 480,
+      "unique_chat_calls": 5072
+    },
+    "uncached_prompt_cost": {
+      "bases": 2,
+      "variants": 6,
+      "reader_answers": 18,
+      "unique_chat_calls": 42
+    },
+    "model_audits": {
+      "semantic_pairs": 212,
+      "historical_responses": 224,
+      "new_matched_responses": 648,
+      "human_annotations": 0
     }
   }
 }

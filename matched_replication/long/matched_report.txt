@@ -1,0 +1,137 @@
+Matched evaluation summary: complete
+
+10000 cluster draws with replacement; each sampled source block carries all streams. Point and replicate statistics are sums of stream means divided by number of observed streams, retaining stream-macro estimand despite unequal block sizes. Models/arms use identical draws within a unit.
+
+CF source-overlap blocks condition on the fixed relation/construction, not independent task distributions. Synth complete grid and shared-donor history extensions are descriptive without CI. No p-values or query-level IID intervals.
+
+Arm-assigned judges include reused full/k4 decisions and cannot be summed as actual cost. Cached/uncached input tokens and observed timing remain distinct; no hypothetical cold-run latency is inferred.
+
+No independent human annotations were supplied to this summary. Strict and legacy scoring are automated.
+
+{
+  "answer_rows": 480,
+  "actual_unique_calls": 5072,
+  "actual_unique_judge_calls": 4592,
+  "arm_assigned_judge_calls": 4912,
+  "source_cluster_counts": null
+}
+
+qwen2.5:7b-instruct | p264 | 7/baseline | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=22.0, assigned wall seconds=0.14581223749701167.
+
+qwen2.5:7b-instruct | p264 | 7/baseline | pivotfull: strict=0.125, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=294.0, assigned wall seconds=1.3997270874679089.
+
+qwen2.5:7b-instruct | p264 | 7/baseline | pivotk4: strict=0.25, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=151.25, assigned wall seconds=0.6431953624633024.
+
+qwen2.5:7b-instruct | p264 | 7/baseline | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=91.25, assigned wall seconds=0.16890261249500327.
+
+qwen2.5:7b-instruct | p264 | 7/baseline | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=34.625, assigned wall seconds=0.15821536250587087.
+
+qwen2.5:7b-instruct | p264 | 7/baseline | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=117.0, assigned wall seconds=0.20432936250290368.
+
+qwen2.5:7b-instruct | p264 | 28/high | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=11.125, assigned wall seconds=0.1413105874962639.
+
+qwen2.5:7b-instruct | p264 | 28/high | pivotfull: strict=0.25, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=941.375, assigned wall seconds=4.3904836875299225.
+
+qwen2.5:7b-instruct | p264 | 28/high | pivotk4: strict=0.25, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=138.125, assigned wall seconds=0.6945018750047893.
+
+qwen2.5:7b-instruct | p264 | 28/high | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=347.875, assigned wall seconds=0.2797416625035112.
+
+qwen2.5:7b-instruct | p264 | 28/high | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=32.0, assigned wall seconds=0.15812153748993296.
+
+qwen2.5:7b-instruct | p264 | 28/high | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=380.125, assigned wall seconds=0.32247957499930635.
+
+qwen2.5:7b-instruct | p264 | 28/low | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=17.5, assigned wall seconds=0.12039333750726655.
+
+qwen2.5:7b-instruct | p264 | 28/low | pivotfull: strict=0.25, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=949.375, assigned wall seconds=4.652620562585071.
+
+qwen2.5:7b-instruct | p264 | 28/low | pivotk4: strict=0.125, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=143.0, assigned wall seconds=0.7241006125041167.
+
+qwen2.5:7b-instruct | p264 | 28/low | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=366.875, assigned wall seconds=0.32022555000003194.
+
+qwen2.5:7b-instruct | p264 | 28/low | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=16.75, assigned wall seconds=0.1453768874926027.
+
+qwen2.5:7b-instruct | p264 | 28/low | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=370.5, assigned wall seconds=0.30518513749120757.
+
+qwen2.5:7b-instruct | p264 | 112/high | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=1.0, assigned wall seconds=0.12989573751110584.
+
+qwen2.5:7b-instruct | p264 | 112/high | pivotfull: strict=0.25, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=3776.875, assigned wall seconds=18.562439912486298.
+
+qwen2.5:7b-instruct | p264 | 112/high | pivotk4: strict=0.25, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=140.625, assigned wall seconds=0.7367426374985371.
+
+qwen2.5:7b-instruct | p264 | 112/high | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=1600.75, assigned wall seconds=0.9131396250086254.
+
+qwen2.5:7b-instruct | p264 | 112/high | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=52.25, assigned wall seconds=0.16532153750449652.
+
+qwen2.5:7b-instruct | p264 | 112/high | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=1280.125, assigned wall seconds=0.7792962750027073.
+
+qwen2.5:7b-instruct | p264 | 112/low | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=4.375, assigned wall seconds=0.1328724749982939.
+
+qwen2.5:7b-instruct | p264 | 112/low | pivotfull: strict=0.25, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=3822.0, assigned wall seconds=18.08371972492023.
+
+qwen2.5:7b-instruct | p264 | 112/low | pivotk4: strict=0.25, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=129.5, assigned wall seconds=0.6973685249686241.
+
+qwen2.5:7b-instruct | p264 | 112/low | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=1658.0, assigned wall seconds=0.9485527124998043.
+
+qwen2.5:7b-instruct | p264 | 112/low | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=9.375, assigned wall seconds=0.15505443749862025.
+
+qwen2.5:7b-instruct | p264 | 112/low | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=1374.375, assigned wall seconds=0.8589391999848885.
+
+qwen2.5:7b-instruct | p36 | 7/baseline | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=30.5, assigned wall seconds=0.15959136249875883.
+
+qwen2.5:7b-instruct | p36 | 7/baseline | pivotfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=261.5, assigned wall seconds=1.10002476246882.
+
+qwen2.5:7b-instruct | p36 | 7/baseline | pivotk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=149.25, assigned wall seconds=0.6918255249911454.
+
+qwen2.5:7b-instruct | p36 | 7/baseline | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=75.5, assigned wall seconds=0.18244253749435302.
+
+qwen2.5:7b-instruct | p36 | 7/baseline | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=55.375, assigned wall seconds=0.19848477500636363.
+
+qwen2.5:7b-instruct | p36 | 7/baseline | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=94.375, assigned wall seconds=0.2024744375012233.
+
+qwen2.5:7b-instruct | p36 | 28/high | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=1.0, assigned wall seconds=0.14592468749469845.
+
+qwen2.5:7b-instruct | p36 | 28/high | pivotfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=929.75, assigned wall seconds=4.47555059993465.
+
+qwen2.5:7b-instruct | p36 | 28/high | pivotk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=131.0, assigned wall seconds=0.7473088249971624.
+
+qwen2.5:7b-instruct | p36 | 28/high | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=376.75, assigned wall seconds=0.37902758750715293.
+
+qwen2.5:7b-instruct | p36 | 28/high | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=43.375, assigned wall seconds=0.1918949250029982.
+
+qwen2.5:7b-instruct | p36 | 28/high | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=387.375, assigned wall seconds=0.422417449997738.
+
+qwen2.5:7b-instruct | p36 | 28/low | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=15.25, assigned wall seconds=0.17122787500557024.
+
+qwen2.5:7b-instruct | p36 | 28/low | pivotfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=919.875, assigned wall seconds=4.77726977502607.
+
+qwen2.5:7b-instruct | p36 | 28/low | pivotk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=133.75, assigned wall seconds=0.7989021375105949.
+
+qwen2.5:7b-instruct | p36 | 28/low | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=389.125, assigned wall seconds=0.3538092624876299.
+
+qwen2.5:7b-instruct | p36 | 28/low | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=26.875, assigned wall seconds=0.1859789249865571.
+
+qwen2.5:7b-instruct | p36 | 28/low | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=367.625, assigned wall seconds=0.3644854374942952.
+
+qwen2.5:7b-instruct | p36 | 112/high | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=1.0, assigned wall seconds=0.12853909999830648.
+
+qwen2.5:7b-instruct | p36 | 112/high | pivotfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=3694.25, assigned wall seconds=17.429374825107516.
+
+qwen2.5:7b-instruct | p36 | 112/high | pivotk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=135.125, assigned wall seconds=0.7034450999999535.
+
+qwen2.5:7b-instruct | p36 | 112/high | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=1589.5, assigned wall seconds=0.7573887624894269.
+
+qwen2.5:7b-instruct | p36 | 112/high | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=21.375, assigned wall seconds=0.17262238749390235.
+
+qwen2.5:7b-instruct | p36 | 112/high | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=1238.5, assigned wall seconds=0.7329898249881808.
+
+qwen2.5:7b-instruct | p36 | 112/low | nearest1: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.0, assigned uncached input=1.0, assigned wall seconds=0.13538115001574624.
+
+qwen2.5:7b-instruct | p36 | 112/low | pivotfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=3573.625, assigned wall seconds=17.17675895006687.
+
+qwen2.5:7b-instruct | p36 | 112/low | pivotk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=127.125, assigned wall seconds=0.7544382125124685.
+
+qwen2.5:7b-instruct | p36 | 112/low | timestamp-RAGfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=1641.0, assigned wall seconds=0.8608877500009839.
+
+qwen2.5:7b-instruct | p36 | 112/low | timestamp-RAGk4: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=0.75, assigned uncached input=43.375, assigned wall seconds=0.1904086249996908.
+
+qwen2.5:7b-instruct | p36 | 112/low | timestamp-contextfull: strict=0.0, CI=[None,None], streams=8, blocks=None, candidate recall=1.0, assigned uncached input=1257.625, assigned wall seconds=0.7734467249974841.

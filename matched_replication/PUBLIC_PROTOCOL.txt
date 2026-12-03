@@ -1,0 +1,43 @@
+Matched temporal-information replication
+
+This evaluation is separate from the legacy provider study and the earlier 12-stream pilot. The plan fixes seed 20261204, every eligible P264 stream (53), a seeded sample of 53 of the 139 P36 streams, and all 28 synthetic streams. Each stream has seven records, two superseding queries and one non-superseding query. The three named local model versions answer the same 402 query instances. Model digests, quantization, context setting, embedder digest, runtime version and script hashes identify this execution. These versions are a local diagnostic panel, not a random sample of commercial readers.
+
+Six arms share the same histories and queries: full-candidate Pivot, four-candidate Pivot, timestamp-aware full-view RAG, timestamp-aware four-candidate RAG, timestamp-aware full context, and a nearest-record reader. Timestamp-aware controls receive explicit recorded-time prefixes and the same interpretation instruction. RAG orders evidence by cosine similarity; full context uses chronological order. Pivot evaluates query-record membership independently, then serves the latest accepted record or the nearest-record fallback. Full and four-candidate Pivot reuse exactly the same decisions on shared records. This restriction contrast fixes semantic decisions while changing which decisions are available; it does not isolate query access or grouping persistence.
+
+All readers have a 64-token output limit, judgments an 8-token limit, temperature zero and an 8192-token context. Strict exact match applies Unicode NFKC normalization, case folding and whitespace collapse, preserving punctuation and additional explanation. The legacy parser also scores each identical raw response. A strict mismatch is an operational scoring outcome, not independent human adjudication. Raw requests, responses, finish reasons and projection events are preserved locally. The public deposit contains derived query-level indicators and call-level usage, not source-dependent text, raw answers or annotation keys.
+
+Statistical units
+
+The primary report separates superseding and non-superseding queries and weights streams equally within each reader-unit cell. P264 streams form 22 connected components and sampled P36 streams form 42 when shared source cases, normalized subject-attribute slots or exact normalized record text connect streams. Paired percentile intervals resample these blocks 10,000 times. Every sampled block carries all its streams; each replicate divides the sum of stream-level means by the number of carried streams. The same draws apply across arms and model versions. Intervals are conditional on the fixed relation and construction, not estimates over independent task distributions. They are exploratory and not multiplicity adjusted.
+
+The synthetic data are a complete finite template grid. Six primary families reuse secondary-family material and form one connected component under the conservative overlap rule. Synthetic scores and family breakdowns are descriptive; no independent-stream or independent-family confidence interval is asserted. A missing interval in this setting denotes an unsupported independence model, not a missing experimental run.
+
+History composition
+
+The extension selects eight eligible archival bases per relation before observing their results. It retains each primary superseding query and original seven records, then appends opposite-relation distractors to obtain 28 and 112 records under low/high archived-slot repetition. There are sixteen distinct base queries and eighty history-query instances. Added records exclude base subjects and preserve the target's original history. Low/high conditions manipulate repetition of archived slots, not independently adjudicated semantic update density. The donor pool is shared, and the eighty variants are not independent observations. Scores are descriptive and conditional on this fixed construction. The design does not represent naturally long conversations, difficult same-relation distractors, simultaneous valid values, or implicit invalidation.
+
+Execution accounting
+
+The core and extension record total input, provider-reported cached input, uncached input, output, model load, prompt evaluation, generation and observed request wall time. Shared embeddings are recorded separately. Assigned Pivot costs include the judgments used by that arm; full and four-candidate assignments share actual judge calls, so their sum is not unique execution cost. Actual unique calls are counted from the request journal. Model residency and runtime prefix caching remain part of these runs; observed request wall time is not a cold-run estimate.
+
+A separate uncached-prompt/model-reload microbenchmark uses the lexicographically smallest selected base per relation at lengths 7, 28 and 112 in the low-repetition condition. It compares four-candidate Pivot, timestamp-aware four-candidate RAG and timestamp-aware full context on the same six history-query instances with the 7B reader. Before each request, the target model is unloaded and its absence is verified through the runtime inventory; every returned prompt cache count must be zero. Request wall time includes model loading, and unloading is reported separately. Operating-system file caching is uncontrolled. This experiment measures a deliberately uncached-prompt regime with model reload, not ordinary warm-serving latency or an accuracy estimate from an independent large sample.
+
+Reconstruction
+
+Obtain CounterFact from its original provider under the applicable source-data terms. The exact verified release URL and SHA256 are in reconstruction_expected.json. Run:
+
+python -m pip install numpy
+python reconstruct_core_streams.py --counterfact PATH_TO_COUNTERFACT_JSON --out reconstructed
+python run_matched_revalidation.py --archive reconstructed --out local_core
+python audit_source_independence.py --archive reconstructed --seed 20261204 --per-unit 53
+python summarize_matched_revalidation.py --run local_core
+python portable_prepare_long_cases.py --archive reconstructed --out local_long_inputs
+python run_matched_revalidation.py --cases local_long_inputs/long_cases.json --out local_long --models qwen2.5:7b-instruct
+python summarize_matched_revalidation.py --run local_long
+python run_uncached_cost.py --cases local_long_inputs/long_cases.json --out local_uncached
+
+The local Ollama server must already contain the named model versions and nomic-embed-text. Tags alone do not identify immutable weights; compare installed digests with the deposited execution provenance. Scripts reject configuration drift on resume and retain local request journals. Reconstruction reproduces the historical input-file hashes. It does not guarantee bitwise identical generation across hardware or runtime versions. Do not run the uncached microbenchmark concurrently with another model-serving workload, because it deliberately unloads the target model.
+
+Human validation
+
+Independent semantic-pair annotation and answer adjudication remain separate from automatic replication. Prepared blinded forms contain no completed human labels. No human agreement, proxy-label error rate, adjudicated AUROC or adjudicated answer accuracy is inferred from those forms or substituted model judgments. Claims about Extr and Hum remain conditional on their documented proxy labels until independent annotation is completed.

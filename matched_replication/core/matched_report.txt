@@ -1,0 +1,129 @@
+Matched evaluation summary: complete
+
+10000 cluster draws with replacement; each sampled source block carries all streams. Point and replicate statistics are sums of stream means divided by number of observed streams, retaining stream-macro estimand despite unequal block sizes. Models/arms use identical draws within a unit.
+
+CF source-overlap blocks condition on the fixed relation/construction, not independent task distributions. Synth complete grid and shared-donor history extensions are descriptive without CI. No p-values or query-level IID intervals.
+
+Arm-assigned judges include reused full/k4 decisions and cannot be summed as actual cost. Cached/uncached input tokens and observed timing remain distinct; no hypothetical cold-run latency is inferred.
+
+No independent human annotations were supplied to this summary. Strict and legacy scoring are automated.
+
+{
+  "answer_rows": 7236,
+  "actual_unique_calls": 15678,
+  "actual_unique_judge_calls": 8442,
+  "arm_assigned_judge_calls": 13266,
+  "source_cluster_counts": {
+    "p264": 22,
+    "p36": 42,
+    "synth": 1
+  }
+}
+
+gemma2:2b | p264 | 7/original | nearest1: strict=0.05660377358490566, CI=[0.024390243902439025,0.1], streams=53, blocks=22, candidate recall=0.12264150943396226, assigned uncached input=65.21698113207547, assigned wall seconds=0.2054821858495553.
+
+gemma2:2b | p264 | 7/original | pivotfull: strict=0.33962264150943394, CI=[0.27631578947368424,0.40625], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=1608.3301886792453, assigned wall seconds=1.9154190811172638.
+
+gemma2:2b | p264 | 7/original | pivotk4: strict=0.37735849056603776, CI=[0.3,0.4396551724137931], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=942.4622641509434, assigned wall seconds=1.1429646754580252.
+
+gemma2:2b | p264 | 7/original | timestamp-RAGfull: strict=0.07547169811320754, CI=[0.03125,0.12745098039215685], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=207.26415094339623, assigned wall seconds=0.2383761726460367.
+
+gemma2:2b | p264 | 7/original | timestamp-RAGk4: strict=0.02830188679245283, CI=[0.0,0.058823529411764705], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=162.31132075471697, assigned wall seconds=0.22020910376955247.
+
+gemma2:2b | p264 | 7/original | timestamp-contextfull: strict=0.16981132075471697, CI=[0.12121212121212122,0.234375], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=205.27358490566039, assigned wall seconds=0.22835453207887937.
+
+gemma2:2b | p36 | 7/original | nearest1: strict=0.02830188679245283, CI=[0.0,0.06481481481481481], streams=53, blocks=42, candidate recall=0.04716981132075472, assigned uncached input=71.76415094339623, assigned wall seconds=0.16520862358639826.
+
+gemma2:2b | p36 | 7/original | pivotfull: strict=0.25471698113207547, CI=[0.18083798395535405,0.330188679245283], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=1617.5849056603774, assigned wall seconds=1.5026456113291886.
+
+gemma2:2b | p36 | 7/original | pivotk4: strict=0.25471698113207547, CI=[0.18083798395535405,0.330188679245283], streams=53, blocks=42, candidate recall=0.9433962264150944, assigned uncached input=948.7358490566038, assigned wall seconds=0.9169066434018841.
+
+gemma2:2b | p36 | 7/original | timestamp-RAGfull: strict=0.018867924528301886, CI=[0.0,0.045454545454545456], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=210.12264150943398, assigned wall seconds=0.19687177452977025.
+
+gemma2:2b | p36 | 7/original | timestamp-RAGk4: strict=0.0, CI=[0.0,0.0], streams=53, blocks=42, candidate recall=0.9433962264150944, assigned uncached input=163.43396226415095, assigned wall seconds=0.18492333679229356.
+
+gemma2:2b | p36 | 7/original | timestamp-contextfull: strict=0.16981132075471697, CI=[0.11320754716981132,0.22448979591836735], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=210.12264150943398, assigned wall seconds=0.1962911603815265.
+
+gemma2:2b | synth | 7/original | nearest1: strict=0.10714285714285714, CI=[None,None], streams=28, blocks=1, candidate recall=0.10714285714285714, assigned uncached input=54.339285714285715, assigned wall seconds=0.14976213571208064.
+
+gemma2:2b | synth | 7/original | pivotfull: strict=0.2857142857142857, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=1524.625, assigned wall seconds=1.4830078000096754.
+
+gemma2:2b | synth | 7/original | pivotk4: strict=0.32142857142857145, CI=[None,None], streams=28, blocks=1, candidate recall=0.9285714285714286, assigned uncached input=881.7857142857143, assigned wall seconds=0.8873016571503415.
+
+gemma2:2b | synth | 7/original | timestamp-RAGfull: strict=0.4107142857142857, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=183.98214285714286, assigned wall seconds=0.16274903214174888.
+
+gemma2:2b | synth | 7/original | timestamp-RAGk4: strict=0.3392857142857143, CI=[None,None], streams=28, blocks=1, candidate recall=0.9285714285714286, assigned uncached input=145.53571428571428, assigned wall seconds=0.16626388035677206.
+
+gemma2:2b | synth | 7/original | timestamp-contextfull: strict=0.5357142857142857, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=183.98214285714286, assigned wall seconds=0.1684379874973924.
+
+qwen2.5:1.5b-instruct | p264 | 7/original | nearest1: strict=0.07547169811320754, CI=[0.03731343283582089,0.13513513513513514], streams=53, blocks=22, candidate recall=0.12264150943396226, assigned uncached input=20.547169811320753, assigned wall seconds=0.13691782735602245.
+
+qwen2.5:1.5b-instruct | p264 | 7/original | pivotfull: strict=0.22641509433962265, CI=[0.16666666666666666,0.2857142857142857], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=237.25471698113208, assigned wall seconds=1.3615016018920183.
+
+qwen2.5:1.5b-instruct | p264 | 7/original | pivotk4: strict=0.22641509433962265, CI=[0.16666666666666666,0.2857142857142857], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=141.38679245283018, assigned wall seconds=0.7980789264201688.
+
+qwen2.5:1.5b-instruct | p264 | 7/original | timestamp-RAGfull: strict=0.18867924528301888, CI=[0.125,0.28125], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=87.21698113207547, assigned wall seconds=0.16970204999879054.
+
+qwen2.5:1.5b-instruct | p264 | 7/original | timestamp-RAGk4: strict=0.20754716981132076, CI=[0.13095238095238096,0.30770833333333314], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=59.886792452830186, assigned wall seconds=0.1776856764149413.
+
+qwen2.5:1.5b-instruct | p264 | 7/original | timestamp-contextfull: strict=0.16037735849056603, CI=[0.0887071253572887,0.28125], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=60.77358490566038, assigned wall seconds=0.19193479433965446.
+
+qwen2.5:1.5b-instruct | p36 | 7/original | nearest1: strict=0.018867924528301886, CI=[0.0,0.049023625843780075], streams=53, blocks=42, candidate recall=0.04716981132075472, assigned uncached input=27.745283018867923, assigned wall seconds=0.14897767830044822.
+
+qwen2.5:1.5b-instruct | p36 | 7/original | pivotfull: strict=0.1320754716981132, CI=[0.07692307692307693,0.18867924528301888], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=236.4245283018868, assigned wall seconds=1.1919958254773793.
+
+qwen2.5:1.5b-instruct | p36 | 7/original | pivotk4: strict=0.1320754716981132, CI=[0.07692307692307693,0.18867924528301888], streams=53, blocks=42, candidate recall=0.9433962264150944, assigned uncached input=146.0, assigned wall seconds=0.7204653509460908.
+
+qwen2.5:1.5b-instruct | p36 | 7/original | timestamp-RAGfull: strict=0.09433962264150944, CI=[0.03,0.17272727272727273], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=93.82075471698113, assigned wall seconds=0.1703811990523289.
+
+qwen2.5:1.5b-instruct | p36 | 7/original | timestamp-RAGk4: strict=0.11320754716981132, CI=[0.052083333333333336,0.18368689581095576], streams=53, blocks=42, candidate recall=0.9433962264150944, assigned uncached input=55.93396226415094, assigned wall seconds=0.1771400698146537.
+
+qwen2.5:1.5b-instruct | p36 | 7/original | timestamp-contextfull: strict=0.10377358490566038, CI=[0.04,0.1792452830188679], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=57.79245283018868, assigned wall seconds=0.1867013424514125.
+
+qwen2.5:1.5b-instruct | synth | 7/original | nearest1: strict=0.05357142857142857, CI=[None,None], streams=28, blocks=1, candidate recall=0.10714285714285714, assigned uncached input=18.642857142857142, assigned wall seconds=0.16683910893022716.
+
+qwen2.5:1.5b-instruct | synth | 7/original | pivotfull: strict=0.17857142857142858, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=134.51785714285714, assigned wall seconds=1.3501407499913642.
+
+qwen2.5:1.5b-instruct | synth | 7/original | pivotk4: strict=0.17857142857142858, CI=[None,None], streams=28, blocks=1, candidate recall=0.9285714285714286, assigned uncached input=81.69642857142857, assigned wall seconds=0.7987274785617566.
+
+qwen2.5:1.5b-instruct | synth | 7/original | timestamp-RAGfull: strict=0.3392857142857143, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=73.64285714285714, assigned wall seconds=0.17288973929368825.
+
+qwen2.5:1.5b-instruct | synth | 7/original | timestamp-RAGk4: strict=0.32142857142857145, CI=[None,None], streams=28, blocks=1, candidate recall=0.9285714285714286, assigned uncached input=36.089285714285715, assigned wall seconds=0.16655647678791347.
+
+qwen2.5:1.5b-instruct | synth | 7/original | timestamp-contextfull: strict=0.35714285714285715, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=49.94642857142857, assigned wall seconds=0.16145371071096243.
+
+qwen2.5:7b-instruct | p264 | 7/original | nearest1: strict=0.02830188679245283, CI=[0.0,0.06818181818181818], streams=53, blocks=22, candidate recall=0.12264150943396226, assigned uncached input=24.150943396226417, assigned wall seconds=0.14709771509262523.
+
+qwen2.5:7b-instruct | p264 | 7/original | pivotfull: strict=0.18867924528301888, CI=[0.13333333333333333,0.28125], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=238.33962264150944, assigned wall seconds=1.276321134901219.
+
+qwen2.5:7b-instruct | p264 | 7/original | pivotk4: strict=0.1792452830188679, CI=[0.11666666666666667,0.2800121951219511], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=143.02830188679246, assigned wall seconds=0.7354105424447829.
+
+qwen2.5:7b-instruct | p264 | 7/original | timestamp-RAGfull: strict=0.0, CI=[0.0,0.0], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=92.49056603773585, assigned wall seconds=0.20941232453497952.
+
+qwen2.5:7b-instruct | p264 | 7/original | timestamp-RAGk4: strict=0.0, CI=[0.0,0.0], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=55.386792452830186, assigned wall seconds=0.1894625405690914.
+
+qwen2.5:7b-instruct | p264 | 7/original | timestamp-contextfull: strict=0.018867924528301886, CI=[0.0,0.05], streams=53, blocks=22, candidate recall=1.0, assigned uncached input=60.905660377358494, assigned wall seconds=0.2118337490565126.
+
+qwen2.5:7b-instruct | p36 | 7/original | nearest1: strict=0.009433962264150943, CI=[0.0,0.03125], streams=53, blocks=42, candidate recall=0.04716981132075472, assigned uncached input=26.70754716981132, assigned wall seconds=0.1672357896234146.
+
+qwen2.5:7b-instruct | p36 | 7/original | pivotfull: strict=0.12264150943396226, CI=[0.07142857142857142,0.17647058823529413], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=238.54716981132074, assigned wall seconds=1.2292386084874072.
+
+qwen2.5:7b-instruct | p36 | 7/original | pivotk4: strict=0.12264150943396226, CI=[0.06862745098039216,0.18], streams=53, blocks=42, candidate recall=0.9433962264150944, assigned uncached input=142.83962264150944, assigned wall seconds=0.7428096056600619.
+
+qwen2.5:7b-instruct | p36 | 7/original | timestamp-RAGfull: strict=0.0, CI=[0.0,0.0], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=86.97169811320755, assigned wall seconds=0.21130851980843493.
+
+qwen2.5:7b-instruct | p36 | 7/original | timestamp-RAGk4: strict=0.0, CI=[0.0,0.0], streams=53, blocks=42, candidate recall=0.9433962264150944, assigned uncached input=56.5188679245283, assigned wall seconds=0.18286724151046244.
+
+qwen2.5:7b-instruct | p36 | 7/original | timestamp-contextfull: strict=0.009433962264150943, CI=[0.0,0.03125], streams=53, blocks=42, candidate recall=1.0, assigned uncached input=54.77358490566038, assigned wall seconds=0.1962114849077309.
+
+qwen2.5:7b-instruct | synth | 7/original | nearest1: strict=0.10714285714285714, CI=[None,None], streams=28, blocks=1, candidate recall=0.10714285714285714, assigned uncached input=13.571428571428571, assigned wall seconds=0.1147823803569606.
+
+qwen2.5:7b-instruct | synth | 7/original | pivotfull: strict=0.48214285714285715, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=131.17857142857142, assigned wall seconds=1.1839625446446007.
+
+qwen2.5:7b-instruct | synth | 7/original | pivotk4: strict=0.48214285714285715, CI=[None,None], streams=28, blocks=1, candidate recall=0.9285714285714286, assigned uncached input=78.35714285714286, assigned wall seconds=0.6817513124915422.
+
+qwen2.5:7b-instruct | synth | 7/original | timestamp-RAGfull: strict=0.5, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=75.07142857142857, assigned wall seconds=0.1941305571495572.
+
+qwen2.5:7b-instruct | synth | 7/original | timestamp-RAGk4: strict=0.39285714285714285, CI=[None,None], streams=28, blocks=1, candidate recall=0.9285714285714286, assigned uncached input=46.464285714285715, assigned wall seconds=0.19141332857647544.
+
+qwen2.5:7b-instruct | synth | 7/original | timestamp-contextfull: strict=0.6607142857142857, CI=[None,None], streams=28, blocks=1, candidate recall=1.0, assigned uncached input=51.732142857142854, assigned wall seconds=0.18363409821904497.

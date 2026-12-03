@@ -1,0 +1,19 @@
+{
+  "status": "COMPLETE_PRESPECIFIED_CORE_SAMPLE_MODEL_AUDIT",
+  "judge_model": "gpt-6.2-astra",
+  "judge_family": "gpt",
+  "responses": 648,
+  "unique_questions": 36,
+  "streams": 18,
+  "reference_valid": 36,
+  "reference_invalid": 0,
+  "reader_unit_arm_cells": 54,
+  "paired_contrasts": 27,
+  "source_blocks_per_unit": {
+    "p264": 5,
+    "p36": 6,
+    "synth": 1
+  },
+  "scope": "Descriptive model-based scoring sensitivity in six prespecified streams per unit, two superseding questions per stream, all three readers and six arms. Not human gold; not all134 streams; not original headline validation. No confidence intervals, independent-query significance tests, or cross-family independence claims. Unclear/invalid remain unresolved. Pair differences use identical query instances and expose determinate-pair denominators.",
+  "anchor_scope": "No new anchors in this run; consult the separately reported fixed-protocol anchor checks from the old-sample audit. Do not combine the samples."
+}

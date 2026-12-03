@@ -2,7 +2,7 @@
 
 This repository accompanies **LATEBIND: Auditing Slot Binding in Agent Memory**. It provides the reported result summaries, executed prompt wording, and scripts that regenerate audit tables and the threshold figure without calling language models.
 
-The deposit supports checking the reported numerical summaries and their aggregation. It is **not a complete archive of raw input records, model responses, or end-to-end model execution code**. The expanded study retains the author-supplied 66-cell table. A subsequent offline audit recovered numerical accuracies and bootstrap bounds for 43 cells; 23 expected raw result files remain unavailable. Missing measurements and interval endpoints are not imputed. Derived calibration controls and a disjoint sensitivity analysis are deposited separately from the original results.
+The deposit supports checking the reported numerical summaries and their aggregation. Raw third-party input records and model responses are excluded. The newer replication packages include executable construction and evaluation code; the historical summaries remain distinct from these newly executed runs. The expanded study retains the author-supplied 66-cell table. A subsequent offline audit recovered numerical accuracies and bootstrap bounds for 43 cells; 23 expected raw result files remain unavailable. Missing measurements and interval endpoints are not imputed. Derived calibration controls and a disjoint sensitivity analysis are deposited separately from the original results.
 
 ## Reproduce the included artifacts
 
@@ -118,3 +118,25 @@ python build_long_tables.py --csv long_by_condition_arm.csv --out TABLE_OUTPUT
 ```
 
 The final command regenerates the two supplementary tables using only public aggregates. The preceding commands require licensed source records and the locally served models; their raw outputs stay local. `long_cases_protocol.txt` describes construction safety, repetition and query scope. The local model files are not changed or distributed by this deposit.
+
+
+## Completed matched evaluation
+
+The `matched_replication/` package adds a separately executed six-procedure evaluation. The core contains 134 streams, three readers, 7,236 saved answers and 15,678 unique chat calls. Its paired CounterFact intervals resample 22 and 42 source-overlap blocks; the synthetic grid is descriptive. All six procedures, both automated scoring rules, question strata and reader interactions are retained.
+
+The 16-base extension contains 80 history variants, 480 answers and 5,072 unique calls. These variants share bases and distractor sources. The separate six-case cost measurement contains 42 calls and 18 reader outputs, with target-model absence verified and zero reported prompt-cache tokens for every call. Its timing includes model reload and shared-resource conditions. These three designs must not be pooled into one accuracy estimate. `matched_replication/README.txt` explains the deliberately empty inapplicable CSV outputs; `RECONSTRUCTION.txt` supplies the licensed-source reconstruction route.
+
+## Blinded model-based checks
+
+The `model_audits/` package separates three samples: 212 semantic pairs assessed in both orders by GPT-6.2-astra and Gemma2-9B; 224 historical pilot answers assessed by those two judges; and 648 responses from a prespecified 18-stream sample of the new matched core assessed by GPT. Response-blind reference inference precedes candidate assessment. Experimental-arm names, generator identities, original labels and automated correctness scores are hidden from judges.
+
+Controlled anchors and reverse-order checks characterize each judge separately. Agreement between models is not human annotation or independent semantic truth. Task membership and retained coverage can change after relabeling; some value-controlled comparisons contain very few eligible pairs. The 200 label-sensitivity estimates preserve both text orders and both eligibility rules using fixed TF-IDF and nomic score vectors. The historical 224-answer sample does not validate the original expanded headline or the newer full-core effect. The 648-answer results describe the selected streams and keep every procedure comparison, including unclear judgments.
+
+The public package contains anonymous score/label rows, aggregate results, frozen prompt text, and an offline reproduction script. Raw questions, histories, candidate answers, inferred references and source-linkage keys remain local. To reproduce all 200 label-sensitivity estimates, run:
+
+```sh
+cd model_audits
+python reproduce_label_sensitivity.py --out reproduced.json
+```
+
+`data/execution_notes.json` distinguishes completed logical jobs from journaled request attempts and records infrastructure recovery without treating an unrecorded response as an evaluated item. The original reported results, the 43 recovered expanded cells, and the 23 historical cells without original raw files remain unchanged. New execution does not recover those missing historical observations.
