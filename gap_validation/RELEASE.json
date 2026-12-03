@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "parent_release_version": "1.2.0",
+  "status": "COMPLETE_VERIFIED",
+  "derived_results_complete": true,
+  "model_calls_permitted_by_these_scripts": false,
+  "code_license": "MIT",
+  "data_documentation_license": "CC-BY-4.0",
+  "component": "controlled_source_disjoint_validation"
+}

@@ -1,7 +1,7 @@
 {
   "dataset": "LATEBIND result summaries and audit artifacts",
-  "version": "1.1.0",
-  "scope": "Historical result summaries, completed matched replications and model-based sensitivity checks; raw third-party text and model responses remain excluded",
+  "version": "1.2.0",
+  "scope": "Historical result summaries, completed matched replications, model-based sensitivity checks, and controlled source-disjoint validation; raw third-party text and model responses remain excluded",
   "counts": {
     "main_rows": 297,
     "main_cells": 33,
@@ -74,5 +74,19 @@
       "new_matched_responses": 648,
       "human_annotations": 0
     }
+  },
+  "controlled_validation": {
+    "component": "gap_validation",
+    "diagnostic_calls": 640,
+    "diagnostic_repeated_bases": 8,
+    "validation_source_groups": 48,
+    "validation_cases": 96,
+    "validation_judgments": 768,
+    "validation_reader_outputs": 1152,
+    "primary_contrasts": 8,
+    "all_prespecified_outcomes_retained": true,
+    "source_text_and_linkage_included": false,
+    "human_annotation": false,
+    "component_manifest_sha256": "38254c2357d9f7de588c9af6c91451c540a4ec8faad8e0774604c59fa6ac126e"
   }
 }

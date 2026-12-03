@@ -140,3 +140,13 @@ python reproduce_label_sensitivity.py --out reproduced.json
 ```
 
 `data/execution_notes.json` distinguishes completed logical jobs from journaled request attempts and records infrastructure recovery without treating an unrecorded response as an evaluated item. The original reported results, the 43 recovered expanded cells, and the 23 historical cells without original raw files remain unchanged. New execution does not recover those missing historical observations.
+
+## Additional controlled validation
+
+The `gap_validation` component adds a completed 640-call factorial diagnosis of the eight previously inspected P36 bases and a separately frozen validation on 48 new source groups. Headquarters and employer each contribute 24 groups, tested with 7 and 112 records, two model configurations, and six evidence-serving procedures. The 1,920 validation calls comprise 768 candidate judgments and 1,152 reader outputs. The original P36 zero results and all earlier artifacts remain available.
+
+The package publishes anonymized outcome and selection indicators, every prespecified aggregate and contrast, generic prompts, a local input constructor, and an independent offline statistics verifier. Its eight primary comparisons use all 24 paired source groups per relation, with paired bootstrap intervals and Holm-adjusted exact tests. These are controlled hypothetical histories with repeated donor observations, not natural conversations or human-validated labels. See [the component documentation](gap_validation/README.txt) for the protocol, execution accounting, reconstruction instructions, and evidence scope.
+
+```sh
+python gap_validation/scripts/reproduce_statistics.py --data gap_validation/data --out LOCAL_RECOMPUTED_RESULTS
+```

@@ -1,0 +1,88 @@
+{
+  "status": "FROZEN_BEFORE_VALIDATION_OUTCOMES",
+  "schema_version": 1,
+  "seed": 20261208,
+  "input_case_semantic_sha256": "8996f7940ffea54b9bcb772841bd1941be7a7eb961a1149c2e38ceefb4c5798c",
+  "analysis_population": "All24 prespecified primary base/source components per relation, all96 length-specific cases, and both named model configurations. No exclusion based on oracle success, judgment quality, answer correctness, context difficulty or diagnostic outcomes. P159 and P108 remain separate.",
+  "statistical_unit": "One primary base/source component per relation. N7 and N112 repeat the same24 bases per relation and are not48 independent bases. The11 donor sources within each base are exclusive to that base; repeated donor observations do not enlarge sample size. Inference conditions on the fixed relation, shared templates, constructed update semantics and selected source pool; source disjointness does not certify independence across every latent alias or language-model behavior.",
+  "primary_outcome": "Strict correctness of the raw reader output after Unicode NFKC normalization, case folding and whitespace collapse, compared to the single frozen gold value. Preserve punctuation and explanations. A missing/invalid reader response or non-stop generation is retained and counted not correct. Requested caps do not establish actual provider compliance.",
+  "fallback_outcome": "An invalid top-four judge verdict triggers the already declared nearest fallback and is reported as invalid_judge. The resulting reader answer remains part of the deployable procedure's unconditional accuracy and is scored by the same strict reader rule; do not exclude fallback cases. Report fallback and judgment-invalid rates separately.",
+  "primary_length": 112,
+  "primary_contrast_family": [
+    {
+      "model": "qwen2.5:7b-instruct",
+      "relation": "P159",
+      "left": "latebind-k4",
+      "right": "timestamp-rag-k4"
+    },
+    {
+      "model": "qwen2.5:7b-instruct",
+      "relation": "P159",
+      "left": "latebind-k4",
+      "right": "latest-in-top4"
+    },
+    {
+      "model": "qwen2.5:7b-instruct",
+      "relation": "P108",
+      "left": "latebind-k4",
+      "right": "timestamp-rag-k4"
+    },
+    {
+      "model": "qwen2.5:7b-instruct",
+      "relation": "P108",
+      "left": "latebind-k4",
+      "right": "latest-in-top4"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "relation": "P159",
+      "left": "latebind-k4",
+      "right": "timestamp-rag-k4"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "relation": "P159",
+      "left": "latebind-k4",
+      "right": "latest-in-top4"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "relation": "P108",
+      "left": "latebind-k4",
+      "right": "timestamp-rag-k4"
+    },
+    {
+      "model": "gpt-6.2-astra",
+      "relation": "P108",
+      "left": "latebind-k4",
+      "right": "latest-in-top4"
+    }
+  ],
+  "paired_effect": "Mean of the24 per-base differences between the left and right strict binary outcomes, with both-positive, both-negative and discordant counts retained. The denominator is always24 for each complete primary contrast.",
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 20261208,
+    "generator": "Python random.Random(20261208); for each of10000 draws take24 calls to randrange(24). Sort base_stream_id lexicographically within each relation, reset the generator identically for each relation, and reuse the resulting index matrix for every model and arm within that relation.",
+    "interval": "Two-sided95% percentile interval of paired mean differences. Compute the2.5th and97.5th percentiles using linear interpolation at position (B-1)*q in the sorted10000 replicate values.",
+    "scope": "Per-contrast conditional interval, not a simultaneous eight-contrast confidence region. Wide or degenerate intervals remain reported without choosing another method after outcomes."
+  },
+  "exact_mcnemar": {
+    "definition": "b=count(left correct,right not correct); c=count(left not correct,right correct); n=b+c. If n=0, p=1. Otherwise p=min(1,2*sum(comb(n,k) for k=0..min(b,c))/2**n).",
+    "sidedness": "two-sided",
+    "multiplicity": "Apply Holm adjustment once to all eight predeclared primary p-values. Sort raw p-values ascending, with model/relation/contrast as deterministic tie keys; adjusted p at sorted rank i is min(1,max over j<=i of (8-j)*p[j]), using zero-based ranks. Report all raw and adjusted p-values, not only favorable comparisons.",
+    "alpha": 0.05,
+    "interpretation": "No blanket effectiveness claim is made from an unadjusted significant cell. The test concerns the selected source-component outcomes under the declared assumptions, not all agent-memory tasks."
+  },
+  "secondary_descriptive": [
+    "All N7 absolute rates and paired differences.",
+    "Full-context, nearest-one and oracle-latest comparisons at both lengths.",
+    "Timing-bucket breakdowns, with eight base components per bucket and relation.",
+    "Oracle success/failure, candidate latest-record recall, accepted-set/fallback rates and projection traces, always alongside the all-base results.",
+    "Punctuation-insensitive scoring for every arm at both lengths: NFKC, casefold, delete every Unicode character whose general-category begins P, then collapse whitespace. Keep symbols and diacritics; do not use substring matching or choose aliases after seeing outputs.",
+    "Historical legacy-parser sensitivity on identical outputs with the frozen vocab order [old_value,new_value], reported separately from strict and punctuation-insensitive scores. No legacy/strict metric switching based on outcomes."
+  ],
+  "secondary_inference": "No additional hypothesis-testing family or favorable post-hoc significance claim is defined for these secondary descriptions.",
+  "reader_caps": "Qwen7 requested reader64/judge16 tokens; GPT requested reader128/judge128 tokens. Both use temperature0. Report this decoding difference and actual finish/usage metadata; results identify these named configurations, not a cap-matched architecture-only effect.",
+  "blinded_scoring_scope": "Any later semantic model scoring must have its sample and rule frozen before viewing the corresponding answers and be reported separately from this predeclared strict primary analysis. It cannot be selected afterward to rescue a null strict result. Model scores are not human annotation.",
+  "completion_gate": "Produce no final primary estimates until all planned model/case/arm reader outputs and their required candidate judgments are saved or explicitly terminal as invalid. Keep any transport retries and orphan request attempts separate from unique logical jobs."
+}

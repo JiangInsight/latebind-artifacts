@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "status": "COMPLETE_VERIFIED",
+  "files_sha256": {
+    "LICENSE-MIT.txt": "1acdcc0278765c55da0faabbcced80270ac8d43d16b99928df1d0786e9fe8e95",
+    "LICENSING.txt": "0ba2d2d87e6494f01db0315282f694930d9fa7111456ec4312f1d910cf881da7",
+    "README.txt": "d80c9ea14351ff614a63a660750446de5f7cedc3c2f7900d37820ce640692259",
+    "RELEASE.json": "1cf34af94df4dc88cca2885819bc8d34d0836349536fd90ee3404eea6451ed0c",
+    "STAGE_MANIFEST.json": "7c4e2abcf7031b5d4b06d73ea1ed1cbe63f0694e8a35b12f2b0c9454898733cc",
+    "data/anonymous_scores.csv": "61772fb727c7eaf86aeefaa7a409c9c8e5d8bd897ca896377364cb11033f54fd",
+    "data/arithmetic_verification.json": "ccf18f7f2e5f342775bbc559784d11dd6e1d233b29906453608cbcad269dfbea",
+    "data/diagnostic_aggregates.json": "2e7496ed30b0b845273980557341f7f96782c9885becd5382841d31c599c8cf7",
+    "data/execution_counts.json": "6d82ed8092f411a1cede4df313dd43e4571ab5ca89615bd6cbebb88dc2d56da8",
+    "data/primary_contrasts.csv": "859b0d9b3f0b5823f4f9c902e2570ded72ac1e2b411b7b96ca6739e413ea63ba",
+    "data/secondary_descriptive_contrasts.csv": "c466708d51626017aa4ba241b5158bd91f250243e61831ac529fbf193216fe74",
+    "data/summary.csv": "681e944d6f580a7d969292a4380cc1a78e5652c7945ae09f4c652c4c995789df",
+    "data/timing.csv": "f8894d9754155df7daba4210623a0b6e9f77be356702a7e7e32af897c7af51c5",
+    "protocol/construction_protocol.json": "bb3ab0a91ae8e992e97ab18416e5cadefbe59a144c578bf19fea7db406d0e20d",
+    "protocol/diagnostic_protocol.json": "c0b19ae8c5b2503f21d00b95b5be8bbe98c077626d3cfc6e005fa593f1b0c1ea",
+    "protocol/validation_execution_protocol.json": "e792a182ba808f29e0ca5394fc39cc967425b9f9cb8a9643cada85ead851957a",
+    "protocol/validation_statistical_protocol.json": "e6230fe6ed8e9ab3739a64a792eb7ef9ade4b67e2ec46446b6a958651ccd2c7c",
+    "scripts/complete_package.py": "72ad240d84b9038722e3492da4a32b5ede50fd787fe4396449d6e83ab62316cc",
+    "scripts/reconstruct_validation.py": "f72b883e21538e001457a60ef33acc090841bb48bfe5937fc09299e7f48b670b",
+    "scripts/reproduce_statistics.py": "26720ad52ea97c9b4321dfc12f57db4107c48dd147cea59a0db50a16e03859e5",
+    "scripts/test_offline.py": "8e077c74ada01a2ea8f8bd870f64776d071abd191bbddd0f57ce9662f242d8c6"
+  }
+}

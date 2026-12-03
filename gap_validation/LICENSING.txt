@@ -1,0 +1,3 @@
+All Python scripts in this component are distributed under the MIT license in LICENSE-MIT.txt.
+Released derived CSV/JSON data, generic prompts, protocol documentation and README text are distributed under Creative Commons Attribution 4.0 International (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+Existing parent-repository licenses are unchanged. Third-party CounterFact resources and reconstructed source-derived histories are not redistributed here and retain their applicable source terms. No license to third-party source content is created by this component.

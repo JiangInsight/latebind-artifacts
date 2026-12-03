@@ -1,0 +1,10 @@
+{
+  "status": "PASS_DERIVED_ARITHMETIC_REPRODUCED",
+  "anonymous_rows": 1152,
+  "cells": 48,
+  "timing_cells": 144,
+  "primary_contrasts": 8,
+  "secondary_contrasts": 216,
+  "input_sha256": "61772fb727c7eaf86aeefaa7a409c9c8e5d8bd897ca896377364cb11033f54fd",
+  "scope": "Reproduces arithmetic from released binary outcomes and selection indicators. Does not rescore private raw answers or independently establish their semantic correctness. No model or network calls."
+}

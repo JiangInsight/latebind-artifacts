@@ -1,0 +1,82 @@
+{
+  "status": "COMPLETE_VERIFIED",
+  "execution": {
+    "q7_judges": {
+      "unique_completed_jobs": 384,
+      "maximum_reported_completion_tokens": 4,
+      "saved_responses": 384,
+      "responses_reporting_completion_tokens": 384,
+      "transport_errors": 0,
+      "responses_reporting_prompt_tokens": 384,
+      "reported_prompt_tokens": 47940,
+      "recorded_starts": 384,
+      "reported_completion_tokens": 872,
+      "orphaned_requests": 0,
+      "finish_reason_counts": {
+        "stop": 384,
+        "length": 0,
+        "content_filter": 0,
+        "missing": 0,
+        "other": 0
+      }
+    },
+    "gpt_judges": {
+      "unique_completed_jobs": 384,
+      "maximum_reported_completion_tokens": 7,
+      "saved_responses": 384,
+      "responses_reporting_completion_tokens": 384,
+      "transport_errors": 0,
+      "responses_reporting_prompt_tokens": 384,
+      "reported_prompt_tokens": 48377,
+      "recorded_starts": 384,
+      "reported_completion_tokens": 2400,
+      "orphaned_requests": 0,
+      "finish_reason_counts": {
+        "stop": 384,
+        "length": 0,
+        "content_filter": 0,
+        "missing": 0,
+        "other": 0
+      }
+    },
+    "q7_readers": {
+      "unique_completed_jobs": 576,
+      "maximum_reported_completion_tokens": 5,
+      "saved_responses": 576,
+      "responses_reporting_completion_tokens": 576,
+      "transport_errors": 0,
+      "responses_reporting_prompt_tokens": 576,
+      "reported_prompt_tokens": 175687,
+      "recorded_starts": 576,
+      "reported_completion_tokens": 1449,
+      "orphaned_requests": 0,
+      "finish_reason_counts": {
+        "stop": 576,
+        "length": 0,
+        "content_filter": 0,
+        "missing": 0,
+        "other": 0
+      }
+    },
+    "gpt_readers": {
+      "unique_completed_jobs": 576,
+      "maximum_reported_completion_tokens": 7,
+      "saved_responses": 576,
+      "responses_reporting_completion_tokens": 576,
+      "transport_errors": 0,
+      "responses_reporting_prompt_tokens": 576,
+      "reported_prompt_tokens": 170717,
+      "recorded_starts": 576,
+      "reported_completion_tokens": 3075,
+      "orphaned_requests": 0,
+      "finish_reason_counts": {
+        "stop": 576,
+        "length": 0,
+        "content_filter": 0,
+        "missing": 0,
+        "other": 0
+      }
+    }
+  },
+  "scope": "Recorded starts do not prove provider execution. Token values are reported metadata, not charges or proof of enforced requested caps."
+}

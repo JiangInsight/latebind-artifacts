@@ -1,0 +1,58 @@
+{
+  "status": "FROZEN_BEFORE_VALIDATION_MODEL_OUTPUTS",
+  "schema_version": 1,
+  "input_case_semantic_sha256": "8996f7940ffea54b9bcb772841bd1941be7a7eb961a1149c2e38ceefb4c5798c",
+  "input_protocol_semantic_sha256": "9926ffbb26464e2d93b21081211fe8ffbd949dd70ce7af651ca0473c5480456d",
+  "models": [
+    "qwen2.5:7b-instruct",
+    "gpt-6.2-astra"
+  ],
+  "arms": [
+    "latebind-k4",
+    "timestamp-rag-k4",
+    "latest-in-top4",
+    "nearest1",
+    "timestamp-full-context",
+    "oracle-latest"
+  ],
+  "candidate_selection": "Frozen nomic cosine ranking using the complete question and raw record text, without slots, roles, source metadata or labels. Descending cosine with ascending record_id tie break. All k4 procedures share the identical top four.",
+  "judgment_reuse": "Each model supplies exactly one independent judgment for each of the four candidates in each of96 cases. No arm-specific rejudging.",
+  "binding_failure": "If any top-four verdict is invalid, mark invalid_judge and serve the nearest candidate as fallback. If all four are valid but none is SAME, mark empty_accepted_set and serve the nearest candidate. Preserve these failures, fallback indicators and every response in analysis.",
+  "selection": {
+    "latebind-k4": "Latest timestamp among valid SAME candidates, with the declared failure fallback.",
+    "timestamp-rag-k4": "All four candidates in descending cosine order.",
+    "latest-in-top4": "Single top-four candidate with maximum recorded timestamp, regardless of slot.",
+    "nearest1": "Single candidate with the highest cosine similarity.",
+    "timestamp-full-context": "All records in ascending timestamp order.",
+    "oracle-latest": "The archival constructed target-slot record at its latest timestamp, using gold_latest_record_id. This is an explicitly labeled diagnostic oracle, not a deployable method."
+  },
+  "presentation": "Every arm uses the identical reader system message and natural question from the frozen input protocol, and the identical [t={t}] {text} record format. Only selected evidence and the declared ordering differ. No arm receives hidden source slots or gold labels; the oracle selection alone uses the constructed slot metadata.",
+  "requested_output_tokens": {
+    "qwen2.5:7b-instruct": {
+      "judge": 16,
+      "reader": 64
+    },
+    "gpt-6.2-astra": {
+      "judge": 128,
+      "reader": 128
+    }
+  },
+  "temperature": 0,
+  "accounting": {
+    "cases": 96,
+    "models": 2,
+    "judge_requests_per_model": 384,
+    "reader_requests_per_model": 576,
+    "planned_unique_generation_requests": 1920
+  },
+  "primary_comparisons": [
+    "latebind-k4 versus timestamp-rag-k4",
+    "latebind-k4 versus latest-in-top4"
+  ],
+  "secondary_comparisons": [
+    "latebind-k4 versus timestamp-full-context",
+    "all deployable arms versus oracle-latest diagnostic"
+  ],
+  "analysis": "All primary queries and all timing strata remain included, including oracle misses, invalid judgments and empty-set fallbacks. Report relation, model, length and timing separately. Paired contrasts use the same base component; two lengths and repeated donor records do not create additional independent source units. Shared templates and values remain a scope limitation.",
+  "scope": "This experiment evaluates restricted-candidate binding under the newly declared controlled protocol. It does not evaluate full112-record binding and does not replace or retroactively relabel the historical P36 zero results. No fullbinding arm is silently added."
+}

@@ -1,0 +1,40 @@
+{
+  "status": "FROZEN_NEW_CONTROLLED_PROTOCOL_NO_MODEL_RESULTS",
+  "schema_version": 1,
+  "seed": 20261208,
+  "relations": [
+    "P159",
+    "P108"
+  ],
+  "lengths": [
+    7,
+    112
+  ],
+  "primary_query_only": true,
+  "reader_system": "Answer about the hypothetical memory log supplied below, not real-world facts. Treat its records as assertions in this scenario even when they conflict with outside knowledge. Each record has a timestamp [t=...]; larger t means later. The queried attribute has one current value for each subject. Use only records about BOTH the subject AND the attribute requested by the question. Records about another subject or attribute do not update that value. Answer with the value in the latest relevant record, or unknown if no relevant record is present. Output only the value.",
+  "judge_system": "Decide whether the RECORD addresses BOTH the same subject AND the same attribute as the QUESTION in a hypothetical memory scenario. Ignore whether the asserted value is true in the real world or whether it is outdated. Different values for the same subject and attribute still match. A record about a different subject, or a different attribute of the same subject, does not match. Output exactly SAME or DIFFERENT.",
+  "record_format": "[t={t}] {text}",
+  "query_templates": {
+    "P159": "According to the hypothetical memory, where is {subject} currently headquartered?",
+    "P108": "According to the hypothetical memory, who is the current employer of {subject}?"
+  },
+  "relation_templates": {
+    "P159": [
+      "{subject} is headquartered in {value}.",
+      "The headquarters location of {subject} is {value}.",
+      "{subject}'s current headquarters location is {value}."
+    ],
+    "P108": [
+      "{subject} currently works for {value}.",
+      "The current employer of {subject} is {value}.",
+      "{subject} is now employed by {value}."
+    ]
+  },
+  "candidate_policy": "Embed the complete natural question and each rendered statement text without private slots, roles, values or source keys. Rank by cosine similarity descending and record_id ascending for ties; top four is shared across all judged and direct k4 procedures.",
+  "selection_policy": "Exclude every source case and normalized subject exposed by either complete old P264/P36 pool or old long inventory. Collapse remaining same-subject source cases to the smallest case_id, sort normalized subject groups, shuffle once with Random(20261208), then allocate one primary plus eleven exclusive donors to each component. No model output is read or used.",
+  "timing_policy": "Eight bases per timing bucket and relation when n=24. Buckets use target update at max(2,round((N-1)*fraction)) for fractions .2/.5/.8; first two target observations are at t=0,1. Length variants retain the same bucket and seven semantic base records, not the same absolute timestamps.",
+  "distractor_policy": "Seven-record histories contain three target-slot observations, two same-subject archive-tag observations and two distinct-subject same-relation shared-value distractors. N112 adds105 same-relation records cycling over eleven exclusive donor subjects, alternating their source old/new values with three fixed templates. This is repeated-update density, not105 independent subjects.",
+  "independence_scope": "Primary/donor source cases and normalized subjects are disjoint across48 base components. Two lengths, repeated updates and shared subjects inside a component are dependent. Templates, relation semantics and target values can still be shared across components. No claim of unseen relation families or independent natural conversations.",
+  "evidence_scope": "P159 and P108 are new focal relations here, but appeared as secondary relations in older inputs. This is a new source-disjoint controlled benchmark with direct questions and common hypothetical-memory instructions, not a retroactive repair, replacement or rerun of the original zero-result P36 cases.",
+  "scoring_policy": "Freeze every case and retain all outcomes including oracle misses, invalid and unclear judgments. Strict equality and separate blinded model scoring remain distinct; no answer-based sample exclusions."
+}

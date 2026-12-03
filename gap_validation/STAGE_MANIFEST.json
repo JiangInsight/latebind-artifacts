@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_CODE_AND_PROTOCOL_STAGE",
+  "files_sha256": {
+    "LICENSE-MIT.txt": "1acdcc0278765c55da0faabbcced80270ac8d43d16b99928df1d0786e9fe8e95",
+    "LICENSING.txt": "0ba2d2d87e6494f01db0315282f694930d9fa7111456ec4312f1d910cf881da7",
+    "protocol/construction_protocol.json": "bb3ab0a91ae8e992e97ab18416e5cadefbe59a144c578bf19fea7db406d0e20d",
+    "protocol/diagnostic_protocol.json": "c0b19ae8c5b2503f21d00b95b5be8bbe98c077626d3cfc6e005fa593f1b0c1ea",
+    "protocol/validation_execution_protocol.json": "e792a182ba808f29e0ca5394fc39cc967425b9f9cb8a9643cada85ead851957a",
+    "protocol/validation_statistical_protocol.json": "e6230fe6ed8e9ab3739a64a792eb7ef9ade4b67e2ec46446b6a958651ccd2c7c",
+    "README.txt": "d80c9ea14351ff614a63a660750446de5f7cedc3c2f7900d37820ce640692259",
+    "RELEASE.json": "9f5252e39367f847a7788c53084131cd4ae24d714f97e087c9596a86e9933dd5",
+    "scripts/complete_package.py": "72ad240d84b9038722e3492da4a32b5ede50fd787fe4396449d6e83ab62316cc",
+    "scripts/reconstruct_validation.py": "f72b883e21538e001457a60ef33acc090841bb48bfe5937fc09299e7f48b670b",
+    "scripts/reproduce_statistics.py": "26720ad52ea97c9b4321dfc12f57db4107c48dd147cea59a0db50a16e03859e5",
+    "scripts/test_offline.py": "8e077c74ada01a2ea8f8bd870f64776d071abd191bbddd0f57ce9662f242d8c6"
+  }
+}
