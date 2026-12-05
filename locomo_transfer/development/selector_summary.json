@@ -22,7 +22,7 @@
     ],
     "invalid_outcomes_scored_as": 0
   },
-  "public_protocol_sha256": "db950ba95d555ea7667a97124b36b82d2aac35e6bbf2d53e8e39ab0fd6b086b2",
+  "public_protocol_sha256": "2959d172adf8c4474c9d6d98396ece52edba55081e088fbc7dc65012d3e528cd",
   "models": {
     "q7": {
       "diagnostic_selected_arm": "lb8_all",

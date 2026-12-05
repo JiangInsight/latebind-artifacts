@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "title": "LoCoMo transfer test: public protocol",
-  "scope": "Explicit public object constructed from the frozen protocol, pipeline, analysis code and supplement. Provider endpoints, account, billing and authorization records, local paths and private file references are omitted. No credentials or original API keys are needed to recompute any statistic.",
+  "scope": "Explicit public object constructed from the frozen protocol, pipeline and analysis code. Provider endpoints, account, billing and authorization records, local paths and private file references are omitted. No credentials or original API keys are needed to recompute any statistic.",
   "protocol_status": "Frozen before any experiment model call; policy selection frozen on development data before any test request; no prompt, input, model, selection or analysis script changed during execution.",
   "sources": {
     "development": {

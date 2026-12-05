@@ -10,7 +10,7 @@
   },
   "public_protocol": {
     "file": "protocol/public_protocol.json",
-    "sha256": "db950ba95d555ea7667a97124b36b82d2aac35e6bbf2d53e8e39ab0fd6b086b2"
+    "sha256": "2959d172adf8c4474c9d6d98396ece52edba55081e088fbc7dc65012d3e528cd"
   },
   "counts": {
     "rows": 18480,
@@ -115,8 +115,8 @@
     },
     {
       "path": "README.txt",
-      "bytes": 14492,
-      "sha256": "f379175b80f94d07f83227d1c7e2e746f1026b6abe6db1f121c85f6ef5af8424"
+      "bytes": 14391,
+      "sha256": "58f0a1a05e63e822a83c9fd10e30138da8df7720f9de336dbe6fddb370fcac1b"
     },
     {
       "path": "THIRD_PARTY_NOTICES.txt",
@@ -151,7 +151,7 @@
     {
       "path": "development/selector_summary.json",
       "bytes": 5591,
-      "sha256": "8f9839ade6866c824160b8356b4a0fd098cd06fd2eed898c556eaf6b4f105511"
+      "sha256": "47abe3c0c6fe131ac7205b51dea1e4cb8a7d1679b51b6f7fae053ec11a788f41"
     },
     {
       "path": "execution/execution_counts.json",
@@ -160,8 +160,8 @@
     },
     {
       "path": "protocol/public_protocol.json",
-      "bytes": 15803,
-      "sha256": "db950ba95d555ea7667a97124b36b82d2aac35e6bbf2d53e8e39ab0fd6b086b2"
+      "bytes": 15791,
+      "sha256": "2959d172adf8c4474c9d6d98396ece52edba55081e088fbc7dc65012d3e528cd"
     },
     {
       "path": "scripts/locomo_f1_adapter.py",
@@ -185,13 +185,13 @@
     },
     {
       "path": "statistics/official_f1_four_contrasts.json",
-      "bytes": 12377,
-      "sha256": "c6cf85ebc1705f437e814902f92df836cdbede80f698af71ce36e2d87458c6c4"
+      "bytes": 12288,
+      "sha256": "8e29ab8284397b63a73212c16b2817fb2f203d6d5c29c1793d149bcfa9bfc4bd"
     },
     {
       "path": "statistics/official_f1_secondary_contrasts.json",
-      "bytes": 17689,
-      "sha256": "5c072b9a78e4f2837304fa5fcca22c77b49809ed13b57d6c98635447018f5eb0"
+      "bytes": 17600,
+      "sha256": "9637f9c5c97befe0a13fe04a9841b0cb69e9a06e4a6adf2114039c5b315b6152"
     },
     {
       "path": "statistics/posthoc_cross_family_contrasts.json",
@@ -205,13 +205,13 @@
     },
     {
       "path": "statistics/semantic_four_contrasts.json",
-      "bytes": 12494,
-      "sha256": "0012bd46866d6f69a52fb6e91e96d02b1dc2c605f529d65d032cd8a30a5fb277"
+      "bytes": 12405,
+      "sha256": "d11d630f0087e31b847d6f9fc2cfa5530f1c8901a0a5079fe1c89ac1807cc4ca"
     },
     {
       "path": "statistics/semantic_secondary_contrasts.json",
-      "bytes": 17408,
-      "sha256": "d26bae06562bad476575f36a90692a26a815e0d1543f34eba8ff50eac5a44b3b"
+      "bytes": 17319,
+      "sha256": "d89bed0a8ceb184a4759d38b1cd07acd42adef9a56a53b88db9926a3aa3f6a0e"
     }
   ],
   "checksums": "SHA256SUMS lists every file except itself, including this file.",

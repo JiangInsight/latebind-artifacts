@@ -117,7 +117,7 @@ python summarize_long_revalidation.py --run LOCAL_LONG_RUN
 python build_long_tables.py --csv long_by_condition_arm.csv --out TABLE_OUTPUT
 ```
 
-The final command regenerates the two supplementary tables using only public aggregates. The preceding commands require licensed source records and the locally served models; their raw outputs stay local. `long_cases_protocol.txt` describes construction safety, repetition and query scope. The local model files are not changed or distributed by this deposit.
+The final command regenerates the two history-extension tables using only public aggregates. The preceding commands require licensed source records and the locally served models; their raw outputs stay local. `long_cases_protocol.txt` describes construction safety, repetition and query scope. The local model files are not changed or distributed by this deposit.
 
 
 ## Completed matched evaluation

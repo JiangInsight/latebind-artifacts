@@ -28,7 +28,7 @@
     "C5ZM2",
     "C8ZJY"
   ],
-  "bootstrap_cluster_order_note": "Bootstrap cluster indices are drawn over this fixed order of the ten public conversation codes, as in the frozen analysis; position i is the conversation labelled C01-C10 (i = 1-10) in the manuscript supplement. Per-conversation entries below are listed in public-code order.",
+  "bootstrap_cluster_order_note": "Bootstrap cluster indices are drawn over this fixed order of the ten public conversation codes, as in the frozen analysis. Per-conversation entries below are listed in public-code order.",
   "signflip_patterns": 1024,
   "primary_family_size": null,
   "arm_resolution": {

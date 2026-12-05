@@ -94,7 +94,7 @@ Question and conversation codes are fresh random codes assigned after the final 
 
 The codes are pseudonyms, not a guarantee of anonymity. Per-conversation question and category counts can be matched against the public benchmark structure, so conversations in particular may be re-identifiable by anyone holding LoCoMo. The package is not designed for outsiders to reconstruct source rows exactly, and it does not claim cryptographic unlinkability or impossible re-identification.
 
-Bootstrap cluster order. The bootstrap draws cluster indices over a fixed order of the ten conversations. To reproduce the frozen intervals exactly, each statistics/*_contrasts.json file lists that order as bootstrap_cluster_order. Position i in the list is the conversation labelled C01-C10 (i = 1-10) in the manuscript supplement. Any other fixed order gives intervals that differ only by bootstrap Monte Carlo variation.
+Bootstrap cluster order. The bootstrap draws cluster indices over a fixed order of the ten conversations. To reproduce the frozen intervals exactly, each statistics/*_contrasts.json file lists that order as bootstrap_cluster_order. Any other fixed order gives intervals that differ only by bootstrap Monte Carlo variation.
 
 Caveats
 -------

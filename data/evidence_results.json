@@ -2,7 +2,7 @@
   "provenance": {
     "main": "Archived main nine-arm summaries, 33 cells (unbalanced, ten distinct readers).",
     "expanded_two_arm": "Author-supplied rebuttal and existing manuscript 66-cell table. Values rounded to two decimals; significance flags retained from authors. Not all raw expanded-run files were available for independent reconstruction.",
-    "offline": "Archived supplemental analyses, recomputed without new model calls."
+    "offline": "Archived additional analyses, recomputed without new model calls."
   },
   "main": [
     {
