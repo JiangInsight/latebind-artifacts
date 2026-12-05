@@ -1,0 +1,1098 @@
+{
+ "role": "post_hoc_robustness",
+ "runs": {
+  "runs\\mem0_1.0.11": {
+   "internal_model": "llama3.1:latest",
+   "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+   "write": {
+    "value_overlap": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "shared": {
+       "estimate": 0.03296703296703297,
+       "numerator": 3,
+       "denominator": 91,
+       "blocks": 18,
+       "ci_low": 0.0,
+       "ci_high": 0.07692307692307693
+      },
+      "nonshared": {
+       "estimate": 0.1425,
+       "numerator": 57,
+       "denominator": 400,
+       "blocks": 22,
+       "ci_low": 0.10999914089347079,
+       "ci_high": 0.17057600652201177
+      },
+      "shared_minus_nonshared": {
+       "difference": -0.10953296703296703,
+       "blocks": 22,
+       "ci_low": -0.15131729840656688,
+       "ci_high": -0.07012348869844306
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "shared": {
+       "estimate": 0.3333333333333333,
+       "numerator": 20,
+       "denominator": 60,
+       "blocks": 38,
+       "ci_low": 0.20754716981132076,
+       "ci_high": 0.4545788770053471
+      },
+      "nonshared": {
+       "estimate": 0.25609756097560976,
+       "numerator": 63,
+       "denominator": 246,
+       "blocks": 42,
+       "ci_low": 0.20833333333333334,
+       "ci_high": 0.30603448275862066
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.07723577235772355,
+       "blocks": 42,
+       "ci_low": -0.057537485616211255,
+       "ci_high": 0.21166532124494813
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "shared": {
+       "estimate": 0.20833333333333334,
+       "numerator": 5,
+       "denominator": 24,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "nonshared": {
+       "estimate": 0.15879828326180256,
+       "numerator": 37,
+       "denominator": 233,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.04953505007153078,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      }
+     }
+    ],
+    "slot_opening_not_added": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "shared": {
+       "estimate": 0.375,
+       "numerator": 27,
+       "denominator": 72,
+       "blocks": 18,
+       "ci_low": 0.1875,
+       "ci_high": 0.5
+      },
+      "nonshared": {
+       "estimate": 0.30246913580246915,
+       "numerator": 49,
+       "denominator": 162,
+       "blocks": 22,
+       "ci_low": 0.22313890654799748,
+       "ci_high": 0.36040756699327114
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.07253086419753085,
+       "blocks": 22,
+       "ci_low": -0.08741318104645777,
+       "ci_high": 0.1799893723317286
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "shared": {
+       "estimate": 0.5192307692307693,
+       "numerator": 27,
+       "denominator": 52,
+       "blocks": 38,
+       "ci_low": 0.35935288915094343,
+       "ci_high": 0.6862745098039216
+      },
+      "nonshared": {
+       "estimate": 0.22285714285714286,
+       "numerator": 39,
+       "denominator": 175,
+       "blocks": 42,
+       "ci_low": 0.14583333333333334,
+       "ci_high": 0.29064039408866993
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.2963736263736264,
+       "blocks": 42,
+       "ci_low": 0.11444193099796794,
+       "ci_high": 0.4862206625074272
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "shared": {
+       "estimate": 0.20833333333333334,
+       "numerator": 5,
+       "denominator": 24,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "nonshared": {
+       "estimate": 0.19148936170212766,
+       "numerator": 18,
+       "denominator": 94,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.016843971631205684,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      }
+     }
+    ],
+    "lost_updates": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "estimate": 0.21782178217821782,
+      "numerator": 22,
+      "denominator": 101,
+      "blocks": 22,
+      "ci_low": 0.11235955056179775,
+      "ci_high": 0.2952396931927133
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "estimate": 0.22826086956521738,
+      "numerator": 21,
+      "denominator": 92,
+      "blocks": 41,
+      "ci_low": 0.14606741573033707,
+      "ci_high": 0.313953488372093
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "estimate": 0.16666666666666666,
+      "numerator": 14,
+      "denominator": 84,
+      "blocks": 1,
+      "ci_low": null,
+      "ci_high": null
+     }
+    ],
+    "counts": {
+     "1.0.11|p264": {
+      "records": 371,
+      "write_exceptions": 0,
+      "logged_action_errors": 16,
+      "steps_without_add_or_update": 98,
+      "event_ADD": 257,
+      "event_UPDATE": 75,
+      "same_slot_update_or_delete": 87,
+      "written_text_without_writer_value": 18,
+      "event_DELETE": 73,
+      "cross_slot_pairs_value_undetermined": 10,
+      "stored_memories": 184,
+      "subject_erased": 27
+     },
+     "1.0.11|p36": {
+      "records": 371,
+      "write_exceptions": 0,
+      "logged_action_errors": 35,
+      "steps_without_add_or_update": 109,
+      "event_ADD": 250,
+      "event_DELETE": 125,
+      "event_UPDATE": 51,
+      "stored_memories": 125,
+      "subject_erased": 30,
+      "same_slot_update_or_delete": 85,
+      "written_text_without_writer_value": 9,
+      "cross_slot_pairs_value_undetermined": 23
+     },
+     "1.0.11|synth": {
+      "records": 196,
+      "write_exceptions": 0,
+      "logged_action_errors": 4,
+      "steps_without_add_or_update": 27,
+      "event_ADD": 159,
+      "event_DELETE": 57,
+      "same_slot_update_or_delete": 27,
+      "written_text_without_writer_value": 5,
+      "event_UPDATE": 12
+     }
+    }
+   },
+   "operation_targets": {
+    "p264": {
+     "UPDATE_same": 58,
+     "ops_same": 87,
+     "DELETE_same": 29,
+     "DELETE_different": 44,
+     "ops_different": 61,
+     "different_target_names_incoming_subject": 0,
+     "different_target_names_writer_subject_only": 51,
+     "different_target_names_neither": 10,
+     "UPDATE_different": 17,
+     "different_share_permille": 412
+    },
+    "p36": {
+     "DELETE_different": 71,
+     "ops_different": 91,
+     "different_target_names_incoming_subject": 2,
+     "different_target_names_writer_subject_only": 73,
+     "different_target_names_neither": 16,
+     "UPDATE_different": 20,
+     "DELETE_same": 54,
+     "ops_same": 85,
+     "UPDATE_same": 31,
+     "different_share_permille": 517
+    },
+    "synth": {
+     "DELETE_same": 22,
+     "ops_same": 27,
+     "DELETE_different": 35,
+     "ops_different": 42,
+     "UPDATE_same": 5,
+     "UPDATE_different": 7,
+     "different_share_permille": 609
+    }
+   }
+  },
+  "runs_robust\\llama_r2": {
+   "internal_model": "llama3.1:latest",
+   "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+   "write": {
+    "value_overlap": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "shared": {
+       "estimate": 0.03296703296703297,
+       "numerator": 3,
+       "denominator": 91,
+       "blocks": 18,
+       "ci_low": 0.0,
+       "ci_high": 0.07692307692307693
+      },
+      "nonshared": {
+       "estimate": 0.1425,
+       "numerator": 57,
+       "denominator": 400,
+       "blocks": 22,
+       "ci_low": 0.10999914089347079,
+       "ci_high": 0.17057600652201177
+      },
+      "shared_minus_nonshared": {
+       "difference": -0.10953296703296703,
+       "blocks": 22,
+       "ci_low": -0.15131729840656688,
+       "ci_high": -0.07012348869844306
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "shared": {
+       "estimate": 0.3333333333333333,
+       "numerator": 20,
+       "denominator": 60,
+       "blocks": 38,
+       "ci_low": 0.20754716981132076,
+       "ci_high": 0.4545788770053471
+      },
+      "nonshared": {
+       "estimate": 0.25609756097560976,
+       "numerator": 63,
+       "denominator": 246,
+       "blocks": 42,
+       "ci_low": 0.20833333333333334,
+       "ci_high": 0.30603448275862066
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.07723577235772355,
+       "blocks": 42,
+       "ci_low": -0.057537485616211255,
+       "ci_high": 0.21166532124494813
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "shared": {
+       "estimate": 0.20833333333333334,
+       "numerator": 5,
+       "denominator": 24,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "nonshared": {
+       "estimate": 0.15879828326180256,
+       "numerator": 37,
+       "denominator": 233,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.04953505007153078,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      }
+     }
+    ],
+    "slot_opening_not_added": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "shared": {
+       "estimate": 0.375,
+       "numerator": 27,
+       "denominator": 72,
+       "blocks": 18,
+       "ci_low": 0.1875,
+       "ci_high": 0.5
+      },
+      "nonshared": {
+       "estimate": 0.30246913580246915,
+       "numerator": 49,
+       "denominator": 162,
+       "blocks": 22,
+       "ci_low": 0.22313890654799748,
+       "ci_high": 0.36040756699327114
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.07253086419753085,
+       "blocks": 22,
+       "ci_low": -0.08741318104645777,
+       "ci_high": 0.1799893723317286
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "shared": {
+       "estimate": 0.5192307692307693,
+       "numerator": 27,
+       "denominator": 52,
+       "blocks": 38,
+       "ci_low": 0.35935288915094343,
+       "ci_high": 0.6862745098039216
+      },
+      "nonshared": {
+       "estimate": 0.22285714285714286,
+       "numerator": 39,
+       "denominator": 175,
+       "blocks": 42,
+       "ci_low": 0.14583333333333334,
+       "ci_high": 0.29064039408866993
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.2963736263736264,
+       "blocks": 42,
+       "ci_low": 0.11444193099796794,
+       "ci_high": 0.4862206625074272
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "shared": {
+       "estimate": 0.20833333333333334,
+       "numerator": 5,
+       "denominator": 24,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "nonshared": {
+       "estimate": 0.19148936170212766,
+       "numerator": 18,
+       "denominator": 94,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.016843971631205684,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      }
+     }
+    ],
+    "lost_updates": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "estimate": 0.21782178217821782,
+      "numerator": 22,
+      "denominator": 101,
+      "blocks": 22,
+      "ci_low": 0.11235955056179775,
+      "ci_high": 0.2952396931927133
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "estimate": 0.22826086956521738,
+      "numerator": 21,
+      "denominator": 92,
+      "blocks": 41,
+      "ci_low": 0.14606741573033707,
+      "ci_high": 0.313953488372093
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "estimate": 0.16666666666666666,
+      "numerator": 14,
+      "denominator": 84,
+      "blocks": 1,
+      "ci_low": null,
+      "ci_high": null
+     }
+    ],
+    "counts": {
+     "1.0.11|p264": {
+      "records": 371,
+      "write_exceptions": 0,
+      "logged_action_errors": 16,
+      "steps_without_add_or_update": 98,
+      "event_ADD": 257,
+      "event_UPDATE": 75,
+      "same_slot_update_or_delete": 87,
+      "written_text_without_writer_value": 18,
+      "event_DELETE": 73,
+      "cross_slot_pairs_value_undetermined": 10,
+      "stored_memories": 184,
+      "subject_erased": 27
+     },
+     "1.0.11|p36": {
+      "records": 371,
+      "write_exceptions": 0,
+      "logged_action_errors": 35,
+      "steps_without_add_or_update": 109,
+      "event_ADD": 250,
+      "event_DELETE": 125,
+      "event_UPDATE": 51,
+      "stored_memories": 125,
+      "subject_erased": 30,
+      "same_slot_update_or_delete": 85,
+      "written_text_without_writer_value": 9,
+      "cross_slot_pairs_value_undetermined": 23
+     },
+     "1.0.11|synth": {
+      "records": 196,
+      "write_exceptions": 0,
+      "logged_action_errors": 4,
+      "steps_without_add_or_update": 27,
+      "event_ADD": 159,
+      "event_DELETE": 57,
+      "same_slot_update_or_delete": 27,
+      "written_text_without_writer_value": 5,
+      "event_UPDATE": 12
+     }
+    }
+   },
+   "operation_targets": {
+    "p264": {
+     "UPDATE_same": 58,
+     "ops_same": 87,
+     "DELETE_same": 29,
+     "DELETE_different": 44,
+     "ops_different": 61,
+     "different_target_names_incoming_subject": 0,
+     "different_target_names_writer_subject_only": 51,
+     "different_target_names_neither": 10,
+     "UPDATE_different": 17,
+     "different_share_permille": 412
+    },
+    "p36": {
+     "DELETE_different": 71,
+     "ops_different": 91,
+     "different_target_names_incoming_subject": 2,
+     "different_target_names_writer_subject_only": 73,
+     "different_target_names_neither": 16,
+     "UPDATE_different": 20,
+     "DELETE_same": 54,
+     "ops_same": 85,
+     "UPDATE_same": 31,
+     "different_share_permille": 517
+    },
+    "synth": {
+     "DELETE_same": 22,
+     "ops_same": 27,
+     "DELETE_different": 35,
+     "ops_different": 42,
+     "UPDATE_same": 5,
+     "UPDATE_different": 7,
+     "different_share_permille": 609
+    }
+   }
+  },
+  "runs_robust\\llama_r3": {
+   "internal_model": "llama3.1:latest",
+   "digest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+   "write": {
+    "value_overlap": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "shared": {
+       "estimate": 0.03296703296703297,
+       "numerator": 3,
+       "denominator": 91,
+       "blocks": 18,
+       "ci_low": 0.0,
+       "ci_high": 0.07692307692307693
+      },
+      "nonshared": {
+       "estimate": 0.1425,
+       "numerator": 57,
+       "denominator": 400,
+       "blocks": 22,
+       "ci_low": 0.10999914089347079,
+       "ci_high": 0.17057600652201177
+      },
+      "shared_minus_nonshared": {
+       "difference": -0.10953296703296703,
+       "blocks": 22,
+       "ci_low": -0.15131729840656688,
+       "ci_high": -0.07012348869844306
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "shared": {
+       "estimate": 0.3333333333333333,
+       "numerator": 20,
+       "denominator": 60,
+       "blocks": 38,
+       "ci_low": 0.20754716981132076,
+       "ci_high": 0.4545788770053471
+      },
+      "nonshared": {
+       "estimate": 0.25609756097560976,
+       "numerator": 63,
+       "denominator": 246,
+       "blocks": 42,
+       "ci_low": 0.20833333333333334,
+       "ci_high": 0.30603448275862066
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.07723577235772355,
+       "blocks": 42,
+       "ci_low": -0.057537485616211255,
+       "ci_high": 0.21166532124494813
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "shared": {
+       "estimate": 0.20833333333333334,
+       "numerator": 5,
+       "denominator": 24,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "nonshared": {
+       "estimate": 0.15879828326180256,
+       "numerator": 37,
+       "denominator": 233,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.04953505007153078,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      }
+     }
+    ],
+    "slot_opening_not_added": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "shared": {
+       "estimate": 0.375,
+       "numerator": 27,
+       "denominator": 72,
+       "blocks": 18,
+       "ci_low": 0.1875,
+       "ci_high": 0.5
+      },
+      "nonshared": {
+       "estimate": 0.30246913580246915,
+       "numerator": 49,
+       "denominator": 162,
+       "blocks": 22,
+       "ci_low": 0.22313890654799748,
+       "ci_high": 0.36040756699327114
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.07253086419753085,
+       "blocks": 22,
+       "ci_low": -0.08741318104645777,
+       "ci_high": 0.1799893723317286
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "shared": {
+       "estimate": 0.5192307692307693,
+       "numerator": 27,
+       "denominator": 52,
+       "blocks": 38,
+       "ci_low": 0.35935288915094343,
+       "ci_high": 0.6862745098039216
+      },
+      "nonshared": {
+       "estimate": 0.22285714285714286,
+       "numerator": 39,
+       "denominator": 175,
+       "blocks": 42,
+       "ci_low": 0.14583333333333334,
+       "ci_high": 0.29064039408866993
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.2963736263736264,
+       "blocks": 42,
+       "ci_low": 0.11444193099796794,
+       "ci_high": 0.4862206625074272
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "shared": {
+       "estimate": 0.20833333333333334,
+       "numerator": 5,
+       "denominator": 24,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "nonshared": {
+       "estimate": 0.19148936170212766,
+       "numerator": 18,
+       "denominator": 94,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.016843971631205684,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      }
+     }
+    ],
+    "lost_updates": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "estimate": 0.21782178217821782,
+      "numerator": 22,
+      "denominator": 101,
+      "blocks": 22,
+      "ci_low": 0.11235955056179775,
+      "ci_high": 0.2952396931927133
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "estimate": 0.22826086956521738,
+      "numerator": 21,
+      "denominator": 92,
+      "blocks": 41,
+      "ci_low": 0.14606741573033707,
+      "ci_high": 0.313953488372093
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "estimate": 0.16666666666666666,
+      "numerator": 14,
+      "denominator": 84,
+      "blocks": 1,
+      "ci_low": null,
+      "ci_high": null
+     }
+    ],
+    "counts": {
+     "1.0.11|p264": {
+      "records": 371,
+      "write_exceptions": 0,
+      "logged_action_errors": 16,
+      "steps_without_add_or_update": 98,
+      "event_ADD": 257,
+      "event_UPDATE": 75,
+      "same_slot_update_or_delete": 87,
+      "written_text_without_writer_value": 18,
+      "event_DELETE": 73,
+      "cross_slot_pairs_value_undetermined": 10,
+      "stored_memories": 184,
+      "subject_erased": 27
+     },
+     "1.0.11|p36": {
+      "records": 371,
+      "write_exceptions": 0,
+      "logged_action_errors": 35,
+      "steps_without_add_or_update": 109,
+      "event_ADD": 250,
+      "event_DELETE": 125,
+      "event_UPDATE": 51,
+      "stored_memories": 125,
+      "subject_erased": 30,
+      "same_slot_update_or_delete": 85,
+      "written_text_without_writer_value": 9,
+      "cross_slot_pairs_value_undetermined": 23
+     },
+     "1.0.11|synth": {
+      "records": 196,
+      "write_exceptions": 0,
+      "logged_action_errors": 4,
+      "steps_without_add_or_update": 27,
+      "event_ADD": 159,
+      "event_DELETE": 57,
+      "same_slot_update_or_delete": 27,
+      "written_text_without_writer_value": 5,
+      "event_UPDATE": 12
+     }
+    }
+   },
+   "operation_targets": {
+    "p264": {
+     "UPDATE_same": 58,
+     "ops_same": 87,
+     "DELETE_same": 29,
+     "DELETE_different": 44,
+     "ops_different": 61,
+     "different_target_names_incoming_subject": 0,
+     "different_target_names_writer_subject_only": 51,
+     "different_target_names_neither": 10,
+     "UPDATE_different": 17,
+     "different_share_permille": 412
+    },
+    "p36": {
+     "DELETE_different": 71,
+     "ops_different": 91,
+     "different_target_names_incoming_subject": 2,
+     "different_target_names_writer_subject_only": 73,
+     "different_target_names_neither": 16,
+     "UPDATE_different": 20,
+     "DELETE_same": 54,
+     "ops_same": 85,
+     "UPDATE_same": 31,
+     "different_share_permille": 517
+    },
+    "synth": {
+     "DELETE_same": 22,
+     "ops_same": 27,
+     "DELETE_different": 35,
+     "ops_different": 42,
+     "UPDATE_same": 5,
+     "UPDATE_different": 7,
+     "different_share_permille": 609
+    }
+   }
+  },
+  "runs_robust\\q14": {
+   "internal_model": "qwen2.5:14b-instruct",
+   "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+   "write": {
+    "value_overlap": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "shared": {
+       "estimate": 0.0,
+       "numerator": 0,
+       "denominator": 79,
+       "blocks": 22,
+       "ci_low": 0.0,
+       "ci_high": 0.0
+      },
+      "nonshared": {
+       "estimate": 0.030042918454935622,
+       "numerator": 14,
+       "denominator": 466,
+       "blocks": 22,
+       "ci_low": 0.017057266427602247,
+       "ci_high": 0.043478260869565216
+      },
+      "shared_minus_nonshared": {
+       "difference": -0.030042918454935622,
+       "blocks": 22,
+       "ci_low": -0.043478260869565216,
+       "ci_high": -0.017057266427602254
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "shared": {
+       "estimate": 0.10843373493975904,
+       "numerator": 9,
+       "denominator": 83,
+       "blocks": 41,
+       "ci_low": 0.04054054054054054,
+       "ci_high": 0.18181818181818182
+      },
+      "nonshared": {
+       "estimate": 0.10067114093959731,
+       "numerator": 30,
+       "denominator": 298,
+       "blocks": 42,
+       "ci_low": 0.0737986682751443,
+       "ci_high": 0.12745098039215685
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.007762594000161729,
+       "blocks": 42,
+       "ci_low": -0.07089658524142206,
+       "ci_high": 0.0886736022204111
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "shared": {
+       "estimate": 0.0,
+       "numerator": 0,
+       "denominator": 10,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "nonshared": {
+       "estimate": 0.0,
+       "numerator": 0,
+       "denominator": 338,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.0,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      }
+     }
+    ],
+    "slot_opening_not_added": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "shared": {
+       "estimate": 0.045454545454545456,
+       "numerator": 3,
+       "denominator": 66,
+       "blocks": 22,
+       "ci_low": 0.0,
+       "ci_high": 0.10256410256410256
+      },
+      "nonshared": {
+       "estimate": 0.05921052631578947,
+       "numerator": 9,
+       "denominator": 152,
+       "blocks": 22,
+       "ci_low": 0.027522935779816515,
+       "ci_high": 0.08759124087591241
+      },
+      "shared_minus_nonshared": {
+       "difference": -0.013755980861244015,
+       "blocks": 22,
+       "ci_low": -0.059469082983254366,
+       "ci_high": 0.05494642857142855
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "shared": {
+       "estimate": 0.0625,
+       "numerator": 4,
+       "denominator": 64,
+       "blocks": 41,
+       "ci_low": 0.014084507042253521,
+       "ci_high": 0.13333333333333333
+      },
+      "nonshared": {
+       "estimate": 0.02027027027027027,
+       "numerator": 3,
+       "denominator": 148,
+       "blocks": 42,
+       "ci_low": 0.0,
+       "ci_high": 0.04316546762589928
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.04222972972972973,
+       "blocks": 42,
+       "ci_low": -0.014747722490005461,
+       "ci_high": 0.11517019025928689
+      }
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "shared": {
+       "estimate": 0.0,
+       "numerator": 0,
+       "denominator": 9,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "nonshared": {
+       "estimate": 0.0,
+       "numerator": 0,
+       "denominator": 103,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      },
+      "shared_minus_nonshared": {
+       "difference": 0.0,
+       "blocks": 1,
+       "ci_low": null,
+       "ci_high": null
+      }
+     }
+    ],
+    "lost_updates": [
+     {
+      "version": "1.0.11",
+      "unit": "p264",
+      "estimate": 0.0297029702970297,
+      "numerator": 3,
+      "denominator": 101,
+      "blocks": 22,
+      "ci_low": 0.0,
+      "ci_high": 0.04950495049504951
+     },
+     {
+      "version": "1.0.11",
+      "unit": "p36",
+      "estimate": 0.10869565217391304,
+      "numerator": 10,
+      "denominator": 92,
+      "blocks": 41,
+      "ci_low": 0.05319148936170213,
+      "ci_high": 0.17392568250758322
+     },
+     {
+      "version": "1.0.11",
+      "unit": "synth",
+      "estimate": 0.011904761904761904,
+      "numerator": 1,
+      "denominator": 84,
+      "blocks": 1,
+      "ci_low": null,
+      "ci_high": null
+     }
+    ],
+    "counts": {
+     "1.0.11|p264": {
+      "records": 371,
+      "write_exceptions": 0,
+      "logged_action_errors": 0,
+      "steps_without_add_or_update": 30,
+      "event_ADD": 269,
+      "event_UPDATE": 118,
+      "same_slot_update_or_delete": 120,
+      "written_text_without_writer_value": 41,
+      "cross_slot_pairs_value_undetermined": 19,
+      "stored_memories": 252,
+      "subject_erased": 7,
+      "event_DELETE": 17
+     },
+     "1.0.11|p36": {
+      "records": 371,
+      "write_exceptions": 0,
+      "logged_action_errors": 0,
+      "steps_without_add_or_update": 50,
+      "event_ADD": 256,
+      "event_UPDATE": 114,
+      "same_slot_update_or_delete": 106,
+      "stored_memories": 216,
+      "subject_erased": 21,
+      "event_DELETE": 40,
+      "written_text_without_writer_value": 37,
+      "cross_slot_pairs_value_undetermined": 35
+     },
+     "1.0.11|synth": {
+      "records": 196,
+      "write_exceptions": 0,
+      "logged_action_errors": 0,
+      "steps_without_add_or_update": 1,
+      "event_ADD": 168,
+      "event_UPDATE": 57,
+      "same_slot_update_or_delete": 67,
+      "event_DELETE": 10,
+      "written_text_without_writer_value": 30
+     }
+    }
+   },
+   "operation_targets": {
+    "p264": {
+     "UPDATE_same": 116,
+     "ops_same": 120,
+     "DELETE_different": 13,
+     "ops_different": 15,
+     "different_target_names_incoming_subject": 0,
+     "different_target_names_writer_subject_only": 15,
+     "different_target_names_neither": 0,
+     "DELETE_same": 4,
+     "UPDATE_different": 2,
+     "different_share_permille": 111
+    },
+    "p36": {
+     "UPDATE_same": 95,
+     "ops_same": 106,
+     "UPDATE_different": 19,
+     "ops_different": 48,
+     "different_target_names_incoming_subject": 3,
+     "different_target_names_writer_subject_only": 42,
+     "different_target_names_neither": 3,
+     "DELETE_different": 29,
+     "DELETE_same": 11,
+     "different_share_permille": 312
+    },
+    "synth": {
+     "UPDATE_same": 57,
+     "ops_same": 67,
+     "DELETE_same": 10,
+     "different_share_permille": 0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,153 @@
+{
+  "schema_version": 1,
+  "licenses": {
+    "MIT": "LICENSES/MIT.txt",
+    "CC-BY-4.0": "LICENSES/CC-BY-4.0.txt",
+    "CC-BY-NC-4.0": "LICENSES/CC-BY-NC-4.0.txt"
+  },
+  "attribution": "LATEBIND contributors, LATEBIND: Auditing Slot Binding in Agent Memory",
+  "scope_note": "Licenses cover only material the contributors may license. No benchmark text, reference answers, captions, evidence annotations, model weights or provider material are included.",
+  "files": {
+    "FILE_LICENSES.json": {
+      "license": "CC-BY-4.0",
+      "kind": "protocol description, documentation or release metadata",
+      "copyright": "LATEBIND contributors"
+    },
+    "LICENSES/CC-BY-4.0.txt": {
+      "license": "license text",
+      "kind": "license text, not relicensed"
+    },
+    "LICENSES/CC-BY-NC-4.0.txt": {
+      "license": "license text",
+      "kind": "license text, not relicensed"
+    },
+    "LICENSES/MIT.txt": {
+      "license": "license text",
+      "kind": "license text, not relicensed"
+    },
+    "README.txt": {
+      "license": "CC-BY-4.0",
+      "kind": "protocol description, documentation or release metadata",
+      "copyright": "LATEBIND contributors"
+    },
+    "RELEASE.json": {
+      "license": "CC-BY-4.0",
+      "kind": "protocol description, documentation or release metadata",
+      "copyright": "LATEBIND contributors"
+    },
+    "SHA256SUMS": {
+      "license": "CC-BY-4.0",
+      "kind": "protocol description, documentation or release metadata",
+      "copyright": "LATEBIND contributors"
+    },
+    "THIRD_PARTY_NOTICES.txt": {
+      "license": "CC-BY-4.0",
+      "kind": "protocol description, documentation or release metadata",
+      "copyright": "LATEBIND contributors"
+    },
+    "data/by_category.csv": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "data/by_conversation.csv": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "data/paired_scores.csv": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "data/posthoc_cross_family_scores.csv": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "data/summary.csv": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "development/selector_summary.json": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "execution/execution_counts.json": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "protocol/public_protocol.json": {
+      "license": "CC-BY-4.0",
+      "kind": "protocol description, documentation or release metadata",
+      "copyright": "LATEBIND contributors"
+    },
+    "scripts/locomo_f1_adapter.py": {
+      "license": "CC-BY-NC-4.0",
+      "kind": "adapted third-party code",
+      "upstream": "https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/task_eval/evaluation.py",
+      "attribution": "THIRD_PARTY_NOTICES.txt"
+    },
+    "scripts/reproduce_statistics.py": {
+      "license": "MIT",
+      "kind": "freshly written code or configuration",
+      "copyright": "LATEBIND contributors"
+    },
+    "scripts/requirements.txt": {
+      "license": "MIT",
+      "kind": "freshly written code or configuration",
+      "copyright": "LATEBIND contributors"
+    },
+    "scripts/test_locomo_f1_adapter.py": {
+      "license": "MIT",
+      "kind": "freshly written code or configuration",
+      "copyright": "LATEBIND contributors"
+    },
+    "statistics/official_f1_four_contrasts.json": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "statistics/official_f1_secondary_contrasts.json": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "statistics/posthoc_cross_family_contrasts.json": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "statistics/semantic_ambiguity_bounds.json": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "statistics/semantic_four_contrasts.json": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    },
+    "statistics/semantic_secondary_contrasts.json": {
+      "license": "CC-BY-4.0",
+      "kind": "numeric measurements and summaries",
+      "copyright": "LATEBIND contributors",
+      "note": "Numeric indicators only; does not relicense LoCoMo or LongMemEval, whose licenses and restrictions govern any source retrieval or reconstruction."
+    }
+  }
+}

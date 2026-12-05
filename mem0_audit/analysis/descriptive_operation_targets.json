@@ -1,0 +1,29 @@
+{
+ "role": "descriptive_derived",
+ "result": {
+  "p264": {
+   "UPDATE_same_slot": 58,
+   "ops_same_slot": 87,
+   "DELETE_same_slot": 29,
+   "DELETE_different_slot": 44,
+   "ops_different_slot": 61,
+   "UPDATE_different_slot": 17
+  },
+  "p36": {
+   "DELETE_different_slot": 71,
+   "ops_different_slot": 91,
+   "UPDATE_different_slot": 20,
+   "DELETE_same_slot": 54,
+   "ops_same_slot": 85,
+   "UPDATE_same_slot": 31
+  },
+  "synth": {
+   "DELETE_same_slot": 22,
+   "ops_same_slot": 27,
+   "DELETE_different_slot": 35,
+   "ops_different_slot": 42,
+   "UPDATE_same_slot": 5,
+   "UPDATE_different_slot": 7
+  }
+ }
+}

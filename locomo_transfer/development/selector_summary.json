@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_BEFORE_TEST_GENERATION",
+  "split": "development_only",
+  "dataset": "LongMemEval-S (cleaned release)",
+  "development_questions": 112,
+  "rules": {
+    "stage_rule": "A stage switches (four to eight candidates; then single to all accepted records at the chosen budget) only if, on the common eligible development set of size D, threshold_denominator * net_gain_count >= threshold_numerator * D (a net gain of at least 5% of D, exact integer comparison) and improved_questions >= minimum_improved_questions. Complete served support includes declared fallbacks.",
+    "stage_sequence": [
+      "retrieval: recall8complete versus recall4complete",
+      "projection at the chosen k: served{k}allcomplete versus served{k}singlecomplete"
+    ],
+    "threshold_numerator": 1,
+    "threshold_denominator": 20,
+    "minimum_improved_questions": 2,
+    "qa_rule": "QA-only selection maximizes the development semantic correct count over the four LB procedures; invalid outcomes score zero; ties resolve in qa_tie_order.",
+    "qa_tie_order": [
+      "lb4_single",
+      "lb4_all",
+      "lb8_single",
+      "lb8_all"
+    ],
+    "invalid_outcomes_scored_as": 0
+  },
+  "public_protocol_sha256": "db950ba95d555ea7667a97124b36b82d2aac35e6bbf2d53e8e39ab0fd6b086b2",
+  "models": {
+    "q7": {
+      "diagnostic_selected_arm": "lb8_all",
+      "qa_selected_arm": "lb8_single",
+      "selectors_equal": false,
+      "diagnostic_eligible_denominator": 112,
+      "qa_denominator": 112,
+      "qa_candidates": {
+        "lb4_single": {
+          "correct_sum": 44,
+          "denominator": 112,
+          "invalid_count": 0,
+          "mean": 0.39285714285714285
+        },
+        "lb4_all": {
+          "correct_sum": 45,
+          "denominator": 112,
+          "invalid_count": 0,
+          "mean": 0.4017857142857143
+        },
+        "lb8_single": {
+          "correct_sum": 53,
+          "denominator": 112,
+          "invalid_count": 0,
+          "mean": 0.4732142857142857
+        },
+        "lb8_all": {
+          "correct_sum": 51,
+          "denominator": 112,
+          "invalid_count": 0,
+          "mean": 0.45535714285714285
+        }
+      },
+      "support_counts": {
+        "selected_k": 8,
+        "candidate_complete_k4": 45,
+        "candidate_complete_k8": 73,
+        "served_single_complete_at_selected_k": 8,
+        "served_all_complete_at_selected_k": 37
+      },
+      "stages": {
+        "retrieval": {
+          "left_field": "recall8complete",
+          "right_field": "recall4complete",
+          "denominator": 112,
+          "net_gain_count": 28,
+          "improved_questions": 28,
+          "worsened_questions": 0,
+          "gain_fraction": 0.25,
+          "threshold_numerator": 1,
+          "threshold_denominator": 20,
+          "minimum_improved_questions": 2,
+          "triggered": true
+        },
+        "projection": {
+          "left_field": "served8allcomplete",
+          "right_field": "served8singlecomplete",
+          "denominator": 112,
+          "net_gain_count": 29,
+          "improved_questions": 29,
+          "worsened_questions": 0,
+          "gain_fraction": 0.25892857142857145,
+          "threshold_numerator": 1,
+          "threshold_denominator": 20,
+          "minimum_improved_questions": 2,
+          "triggered": true
+        }
+      }
+    },
+    "gpt": {
+      "diagnostic_selected_arm": "lb8_all",
+      "qa_selected_arm": "lb8_all",
+      "selectors_equal": true,
+      "diagnostic_eligible_denominator": 112,
+      "qa_denominator": 112,
+      "qa_candidates": {
+        "lb4_single": {
+          "correct_sum": 55,
+          "denominator": 112,
+          "invalid_count": 0,
+          "mean": 0.49107142857142855
+        },
+        "lb4_all": {
+          "correct_sum": 64,
+          "denominator": 112,
+          "invalid_count": 0,
+          "mean": 0.5714285714285714
+        },
+        "lb8_single": {
+          "correct_sum": 63,
+          "denominator": 112,
+          "invalid_count": 0,
+          "mean": 0.5625
+        },
+        "lb8_all": {
+          "correct_sum": 80,
+          "denominator": 112,
+          "invalid_count": 0,
+          "mean": 0.7142857142857143
+        }
+      },
+      "support_counts": {
+        "selected_k": 8,
+        "candidate_complete_k4": 45,
+        "candidate_complete_k8": 73,
+        "served_single_complete_at_selected_k": 10,
+        "served_all_complete_at_selected_k": 66
+      },
+      "stages": {
+        "retrieval": {
+          "left_field": "recall8complete",
+          "right_field": "recall4complete",
+          "denominator": 112,
+          "net_gain_count": 28,
+          "improved_questions": 28,
+          "worsened_questions": 0,
+          "gain_fraction": 0.25,
+          "threshold_numerator": 1,
+          "threshold_denominator": 20,
+          "minimum_improved_questions": 2,
+          "triggered": true
+        },
+        "projection": {
+          "left_field": "served8allcomplete",
+          "right_field": "served8singlecomplete",
+          "denominator": 112,
+          "net_gain_count": 56,
+          "improved_questions": 56,
+          "worsened_questions": 0,
+          "gain_fraction": 0.5,
+          "threshold_numerator": 1,
+          "threshold_denominator": 20,
+          "minimum_improved_questions": 2,
+          "triggered": true
+        }
+      }
+    }
+  },
+  "not_published": [
+    "development question identifiers or per-question development rows",
+    "eligible-question lists",
+    "the original policy receipt and its source hashes",
+    "private source filenames and provenance approvals"
+  ]
+}

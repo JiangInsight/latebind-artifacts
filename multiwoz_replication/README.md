@@ -1,0 +1,3 @@
+# MultiWOZ slot-binding replication
+
+Frozen before any score was computed (`FROZEN.json` hashes the protocol, code, record file and Ollama model digests). `pair_scores.csv` lists every analyzed pair by MultiWOZ 2.2 dialogue file and turn index, with the annotated domain-slot of each record, the same-slot and same-value labels, and the four similarity scores. Utterances and value strings are not redistributed; `build_records.py` regenerates them from MultiWOZ commit 5baf9a9323062705e8e34d95ee4fd71d387a97d4. `analysis.json` holds the frozen analysis and `posthoc_attribute_breakdown.json` a post hoc split by attribute name, which is descriptive. MultiWOZ is distributed under the MIT license reproduced in `MULTIWOZ_LICENSE.txt`.

@@ -1,0 +1,199 @@
+{
+  "schema_version": 1,
+  "scope": "Sanitized stage-level execution record built from the workflow event journal and recovery receipts: stage names, logical-job counts, stops, causes and recovery outcomes only. No paths, process identifiers, commands, timestamps, hashes, payloads, error bodies, account or billing data.",
+  "counting_unit": "A logical job is one planned request: one candidate judgment (question x candidate), one reader answer (question x procedure) or one semantic score (question x procedure), per model. Logical jobs are not issued request attempts; retries and per-request attempt counts are not included here.",
+  "logical_jobs": {
+    "dev": {
+      "q7": {
+        "judges": 896,
+        "readers": 672,
+        "scores": 672
+      },
+      "gpt": {
+        "judges": 896,
+        "readers": 672,
+        "scores": 672
+      }
+    },
+    "test": {
+      "q7": {
+        "judges": 12320,
+        "readers": 9240,
+        "scores": 9240
+      },
+      "gpt": {
+        "judges": 12320,
+        "readers": 9240,
+        "scores": 9240
+      }
+    }
+  },
+  "single_run_stages_completed": {
+    "select": 1,
+    "verify_selection": 1,
+    "test_analysis": 1
+  },
+  "stage_launches_recorded": {
+    "dev_q7_scores": 1,
+    "select": 1,
+    "test_analysis": 2,
+    "test_gpt_judges": 5,
+    "test_gpt_readers": 1,
+    "test_gpt_scores": 1,
+    "test_q7_judges": 2,
+    "test_q7_readers": 2,
+    "test_q7_scores": 1,
+    "verify_selection": 1
+  },
+  "development_stage_note": "Development judge and reader stages and the GPT development scorer ran before the finite scheduler; their completions are recorded, launch counts are not.",
+  "stops_in_order": [
+    {
+      "stage": "test_q7_judges",
+      "type": "unexpected_child_exit_then_verified_recovery",
+      "recovery_kind": "verified_filesystem_recovery",
+      "status": "RESUMED_UNCHANGED_FROZEN_STAGE",
+      "cause": "Windows denied atomic progress-file replacement after the saved response was durably journaled",
+      "saved_responses_before_resume": 2621,
+      "unresolved_attempts": 0,
+      "old_failure_retained": true,
+      "scientific_source_changed": false,
+      "successful_responses_reissued": false,
+      "gpt_stage_preserved": true
+    },
+    {
+      "stage": "test_gpt_judges",
+      "type": "recoverable_stop",
+      "cause": "transport_failure_drained",
+      "saved_logical_jobs_at_stop": 3701,
+      "consecutive_no_progress": 0,
+      "feedback_stops": 0,
+      "resumed_by_scheduler_as_frozen": true
+    },
+    {
+      "stage": "test_q7_readers",
+      "type": "unexpected_child_exit_then_verified_recovery",
+      "recovery_kind": "verified_io_recovery_with_scoped_guard",
+      "status": "RESUMED_UNCHANGED_REQUESTS_WITH_SCOPED_IO_RETRY",
+      "saved_responses_before_resume": 32,
+      "unresolved_attempts": 0,
+      "scientific_source_changed": false,
+      "network_retry_added": false,
+      "gpt_stage_preserved": true
+    },
+    {
+      "stage": "test_gpt_judges",
+      "type": "recoverable_stop",
+      "cause": "transport_failure_drained",
+      "saved_logical_jobs_at_stop": 5933,
+      "consecutive_no_progress": 0,
+      "feedback_stops": 0,
+      "resumed_by_scheduler_as_frozen": true
+    },
+    {
+      "stage": "test_gpt_judges",
+      "type": "recoverable_stop",
+      "cause": "transport_failure_drained",
+      "saved_logical_jobs_at_stop": 8757,
+      "consecutive_no_progress": 0,
+      "feedback_stops": 0,
+      "resumed_by_scheduler_as_frozen": true
+    },
+    {
+      "stage": "test_gpt_judges",
+      "type": "recoverable_stop",
+      "cause": "provider_or_feedback_guard",
+      "saved_logical_jobs_at_stop": 11877,
+      "consecutive_no_progress": 0,
+      "feedback_stops": 1,
+      "resumed_by_scheduler_as_frozen": true
+    },
+    {
+      "stage": "test_analysis",
+      "type": "unexpected_child_exit_then_verified_recovery",
+      "recovery_kind": "verified_wrapper_recovery",
+      "status": "RESET_FOR_UNCHANGED_FINAL_ANALYSIS_WITH_FIXED_WRAPPER",
+      "cause": "Wrapper replaced subprocess.Popen with a bound method; asyncio.windows_utils subclasses Popen during the analysis import chain",
+      "failed_stage": "test_analysis",
+      "scientific_source_changed": false,
+      "model_calls_reissued": false,
+      "stage_spawned_by_recovery": false,
+      "completed_stages_preserved": [
+        "dev_gpt_judges",
+        "dev_gpt_readers",
+        "dev_gpt_scores",
+        "dev_q7_judges",
+        "dev_q7_readers",
+        "dev_q7_scores",
+        "select",
+        "test_gpt_judges",
+        "test_gpt_readers",
+        "test_gpt_scores",
+        "test_q7_judges",
+        "test_q7_readers",
+        "test_q7_scores",
+        "verify_selection"
+      ],
+      "postprocess_previous_exit": "PermissionError while writing its waiting state, outside the wrapper"
+    }
+  ],
+  "workflow_final_event": "workflow_complete_pending_independent_audit",
+  "independent_audit": "A separate source-derived audit rebuilt every row from raw journals and recomputed every summary, contrast and bound before tables were generated; status PASS. The audit report itself is not part of this package.",
+  "requested_vs_reported_from_paired_rows": {
+    "q7": {
+      "rows": 9240,
+      "reader_invalid": 0,
+      "scorer_invalid": 0,
+      "reader_output_tokens": {
+        "requested_cap": 256,
+        "reported_rows": 9240,
+        "max_reported": 120,
+        "rows_reported_above_requested_cap": 0,
+        "above_cap_rows_with_valid_output": 0
+      },
+      "scorer_output_tokens": {
+        "requested_cap": 128,
+        "reported_rows": 9240,
+        "max_reported": 230,
+        "rows_reported_above_requested_cap": 8,
+        "above_cap_rows_with_valid_output": 8
+      },
+      "reader_prompt_cl100k": {
+        "guard_exclusive_upper": 6000,
+        "max": 865,
+        "rows_at_or_above_guard": 0
+      }
+    },
+    "gpt": {
+      "rows": 9240,
+      "reader_invalid": 0,
+      "scorer_invalid": 0,
+      "reader_output_tokens": {
+        "requested_cap": 256,
+        "reported_rows": 9240,
+        "max_reported": 198,
+        "rows_reported_above_requested_cap": 0,
+        "above_cap_rows_with_valid_output": 0
+      },
+      "scorer_output_tokens": {
+        "requested_cap": 128,
+        "reported_rows": 9240,
+        "max_reported": 247,
+        "rows_reported_above_requested_cap": 23,
+        "above_cap_rows_with_valid_output": 23
+      },
+      "reader_prompt_cl100k": {
+        "guard_exclusive_upper": 6000,
+        "max": 865,
+        "rows_at_or_above_guard": 0
+      }
+    }
+  },
+  "not_included": [
+    "issued request attempts, retries and per-request transport-failure or orphan counts",
+    "account usage totals, prices or billing records",
+    "receipt timestamps",
+    "provider account identifiers and endpoints",
+    "error bodies and request payloads",
+    "process identifiers, commands and local paths"
+  ]
+}

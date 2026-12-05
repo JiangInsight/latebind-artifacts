@@ -1,0 +1,265 @@
+{
+ "role": "descriptive_derived",
+ "stale_answers": {
+  "1.0.11|p264|all|gemma2:2b": {
+   "n": 106,
+   "strict_correct": 21,
+   "strict_stale": 33,
+   "parser_correct": 23,
+   "parser_stale": 37
+  },
+  "1.0.11|p264|all|qwen2.5:1.5b-instruct": {
+   "n": 106,
+   "strict_correct": 23,
+   "strict_stale": 36,
+   "parser_correct": 23,
+   "parser_stale": 38
+  },
+  "1.0.11|p264|all|qwen2.5:7b-instruct": {
+   "n": 106,
+   "strict_correct": 23,
+   "strict_stale": 40,
+   "parser_correct": 24,
+   "parser_stale": 44
+  },
+  "1.0.11|p264|k4|gemma2:2b": {
+   "n": 106,
+   "strict_correct": 21,
+   "strict_stale": 32,
+   "parser_correct": 24,
+   "parser_stale": 37
+  },
+  "1.0.11|p264|k4|qwen2.5:1.5b-instruct": {
+   "n": 106,
+   "strict_correct": 23,
+   "strict_stale": 37,
+   "parser_correct": 23,
+   "parser_stale": 39
+  },
+  "1.0.11|p264|k4|qwen2.5:7b-instruct": {
+   "n": 106,
+   "strict_correct": 22,
+   "strict_stale": 40,
+   "parser_correct": 24,
+   "parser_stale": 44
+  },
+  "1.0.11|p36|all|gemma2:2b": {
+   "n": 106,
+   "strict_correct": 14,
+   "strict_stale": 40,
+   "parser_correct": 15,
+   "parser_stale": 48
+  },
+  "1.0.11|p36|all|qwen2.5:1.5b-instruct": {
+   "n": 106,
+   "strict_correct": 8,
+   "strict_stale": 38,
+   "parser_correct": 8,
+   "parser_stale": 45
+  },
+  "1.0.11|p36|all|qwen2.5:7b-instruct": {
+   "n": 106,
+   "strict_correct": 12,
+   "strict_stale": 32,
+   "parser_correct": 15,
+   "parser_stale": 49
+  },
+  "1.0.11|p36|k4|gemma2:2b": {
+   "n": 106,
+   "strict_correct": 13,
+   "strict_stale": 40,
+   "parser_correct": 14,
+   "parser_stale": 49
+  },
+  "1.0.11|p36|k4|qwen2.5:1.5b-instruct": {
+   "n": 106,
+   "strict_correct": 9,
+   "strict_stale": 38,
+   "parser_correct": 9,
+   "parser_stale": 44
+  },
+  "1.0.11|p36|k4|qwen2.5:7b-instruct": {
+   "n": 106,
+   "strict_correct": 12,
+   "strict_stale": 31,
+   "parser_correct": 15,
+   "parser_stale": 49
+  },
+  "1.0.11|synth|all|gemma2:2b": {
+   "n": 56,
+   "strict_correct": 10,
+   "strict_stale": 26,
+   "parser_correct": 11,
+   "parser_stale": 27
+  },
+  "1.0.11|synth|all|qwen2.5:1.5b-instruct": {
+   "n": 56,
+   "strict_correct": 10,
+   "strict_stale": 36,
+   "parser_correct": 10,
+   "parser_stale": 36
+  },
+  "1.0.11|synth|all|qwen2.5:7b-instruct": {
+   "n": 56,
+   "strict_correct": 18,
+   "strict_stale": 15,
+   "parser_correct": 20,
+   "parser_stale": 23
+  },
+  "1.0.11|synth|k4|gemma2:2b": {
+   "n": 56,
+   "strict_correct": 9,
+   "strict_stale": 27,
+   "parser_correct": 9,
+   "parser_stale": 29
+  },
+  "1.0.11|synth|k4|qwen2.5:1.5b-instruct": {
+   "n": 56,
+   "strict_correct": 12,
+   "strict_stale": 34,
+   "parser_correct": 12,
+   "parser_stale": 34
+  },
+  "1.0.11|synth|k4|qwen2.5:7b-instruct": {
+   "n": 56,
+   "strict_correct": 18,
+   "strict_stale": 15,
+   "parser_correct": 20,
+   "parser_stale": 23
+  },
+  "2.2.1|p264|all|gemma2:2b": {
+   "n": 106,
+   "strict_correct": 21,
+   "strict_stale": 59,
+   "parser_correct": 23,
+   "parser_stale": 68
+  },
+  "2.2.1|p264|all|qwen2.5:1.5b-instruct": {
+   "n": 106,
+   "strict_correct": 22,
+   "strict_stale": 67,
+   "parser_correct": 25,
+   "parser_stale": 77
+  },
+  "2.2.1|p264|all|qwen2.5:7b-instruct": {
+   "n": 106,
+   "strict_correct": 22,
+   "strict_stale": 59,
+   "parser_correct": 29,
+   "parser_stale": 75
+  },
+  "2.2.1|p264|k4|gemma2:2b": {
+   "n": 106,
+   "strict_correct": 21,
+   "strict_stale": 65,
+   "parser_correct": 23,
+   "parser_stale": 74
+  },
+  "2.2.1|p264|k4|qwen2.5:1.5b-instruct": {
+   "n": 106,
+   "strict_correct": 23,
+   "strict_stale": 66,
+   "parser_correct": 24,
+   "parser_stale": 76
+  },
+  "2.2.1|p264|k4|qwen2.5:7b-instruct": {
+   "n": 106,
+   "strict_correct": 20,
+   "strict_stale": 50,
+   "parser_correct": 30,
+   "parser_stale": 72
+  },
+  "2.2.1|p36|all|gemma2:2b": {
+   "n": 106,
+   "strict_correct": 14,
+   "strict_stale": 72,
+   "parser_correct": 15,
+   "parser_stale": 80
+  },
+  "2.2.1|p36|all|qwen2.5:1.5b-instruct": {
+   "n": 106,
+   "strict_correct": 17,
+   "strict_stale": 67,
+   "parser_correct": 21,
+   "parser_stale": 83
+  },
+  "2.2.1|p36|all|qwen2.5:7b-instruct": {
+   "n": 106,
+   "strict_correct": 15,
+   "strict_stale": 60,
+   "parser_correct": 18,
+   "parser_stale": 85
+  },
+  "2.2.1|p36|k4|gemma2:2b": {
+   "n": 106,
+   "strict_correct": 14,
+   "strict_stale": 77,
+   "parser_correct": 14,
+   "parser_stale": 84
+  },
+  "2.2.1|p36|k4|qwen2.5:1.5b-instruct": {
+   "n": 106,
+   "strict_correct": 28,
+   "strict_stale": 54,
+   "parser_correct": 29,
+   "parser_stale": 72
+  },
+  "2.2.1|p36|k4|qwen2.5:7b-instruct": {
+   "n": 106,
+   "strict_correct": 14,
+   "strict_stale": 55,
+   "parser_correct": 17,
+   "parser_stale": 82
+  },
+  "2.2.1|synth|all|gemma2:2b": {
+   "n": 56,
+   "strict_correct": 31,
+   "strict_stale": 23,
+   "parser_correct": 31,
+   "parser_stale": 23
+  },
+  "2.2.1|synth|all|qwen2.5:1.5b-instruct": {
+   "n": 56,
+   "strict_correct": 23,
+   "strict_stale": 29,
+   "parser_correct": 25,
+   "parser_stale": 30
+  },
+  "2.2.1|synth|all|qwen2.5:7b-instruct": {
+   "n": 56,
+   "strict_correct": 35,
+   "strict_stale": 6,
+   "parser_correct": 41,
+   "parser_stale": 14
+  },
+  "2.2.1|synth|k4|gemma2:2b": {
+   "n": 56,
+   "strict_correct": 28,
+   "strict_stale": 21,
+   "parser_correct": 28,
+   "parser_stale": 21
+  },
+  "2.2.1|synth|k4|qwen2.5:1.5b-instruct": {
+   "n": 56,
+   "strict_correct": 19,
+   "strict_stale": 32,
+   "parser_correct": 21,
+   "parser_stale": 34
+  },
+  "2.2.1|synth|k4|qwen2.5:7b-instruct": {
+   "n": 56,
+   "strict_correct": 35,
+   "strict_stale": 10,
+   "parser_correct": 38,
+   "parser_stale": 18
+  }
+ },
+ "search_completeness": {
+  "1.0.11|max_store": 7,
+  "1.0.11|limit100_searches": 402,
+  "1.0.11|limit100_whole_store": 402,
+  "2.2.1|max_store": 15,
+  "2.2.1|limit100_searches": 402,
+  "2.2.1|limit100_whole_store": 402
+ }
+}

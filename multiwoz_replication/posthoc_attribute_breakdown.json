@@ -1,0 +1,145 @@
+{
+ "role": "post_hoc_descriptive",
+ "draws": 10000,
+ "seed": 20261209,
+ "counts": {
+  "B_alias_same_attribute": {
+   "positive": 594,
+   "negative": 70
+  },
+  "B_alias_different_attribute": {
+   "positive": 594,
+   "negative": 48
+  },
+  "D_negatives_same_attribute": {
+   "positive": 594,
+   "negative": 238
+  },
+  "D_negatives_different_attribute": {
+   "positive": 594,
+   "negative": 10215
+  }
+ },
+ "auroc": {
+  "B_alias_same_attribute": {
+   "tfidf": {
+    "estimate": 0.18202260702260703,
+    "interval": [
+     0.13392880062516804,
+     0.2329851671446164
+    ]
+   },
+   "nomic": {
+    "estimate": 0.14886964886964887,
+    "interval": [
+     0.10673134829668791,
+     0.19468443649009018
+    ]
+   },
+   "minilm": {
+    "estimate": 0.27840307840307843,
+    "interval": [
+     0.2198626956457236,
+     0.3389719549929823
+    ]
+   },
+   "bge-m3": {
+    "estimate": 0.2054834054834055,
+    "interval": [
+     0.15577722714608788,
+     0.258011696821086
+    ]
+   }
+  },
+  "B_alias_different_attribute": {
+   "tfidf": {
+    "estimate": 0.17841610549943884,
+    "interval": [
+     0.11399037905030292,
+     0.24946283292986562
+    ]
+   },
+   "nomic": {
+    "estimate": 0.2817760942760943,
+    "interval": [
+     0.19875745002566608,
+     0.36977735072598794
+    ]
+   },
+   "minilm": {
+    "estimate": 0.3825056116722783,
+    "interval": [
+     0.2870851668791245,
+     0.47902986108313333
+    ]
+   },
+   "bge-m3": {
+    "estimate": 0.32067199775533106,
+    "interval": [
+     0.23740784413549051,
+     0.4077371700363631
+    ]
+   }
+  },
+  "D_negatives_same_attribute": {
+   "tfidf": {
+    "estimate": 0.5751987663752369,
+    "interval": [
+     0.5338933239531547,
+     0.6156616203807167
+    ]
+   },
+   "nomic": {
+    "estimate": 0.7034561299267181,
+    "interval": [
+     0.6661104034152039,
+     0.7405939737468609
+    ]
+   },
+   "minilm": {
+    "estimate": 0.707961972667855,
+    "interval": [
+     0.6711110133532043,
+     0.7435888548988997
+    ]
+   },
+   "bge-m3": {
+    "estimate": 0.8198511727923493,
+    "interval": [
+     0.7869840029040926,
+     0.8514029745459549
+    ]
+   }
+  },
+  "D_negatives_different_attribute": {
+   "tfidf": {
+    "estimate": 0.6378050368260844,
+    "interval": [
+     0.6108514533046691,
+     0.6632484967519271
+    ]
+   },
+   "nomic": {
+    "estimate": 0.7910030307974508,
+    "interval": [
+     0.7727679726151262,
+     0.8087259703583239
+    ]
+   },
+   "minilm": {
+    "estimate": 0.7822526126001408,
+    "interval": [
+     0.7620081171788415,
+     0.8018850545243259
+    ]
+   },
+   "bge-m3": {
+    "estimate": 0.7422352089997709,
+    "interval": [
+     0.7216607900950601,
+     0.7620569415692434
+    ]
+   }
+  }
+ }
+}

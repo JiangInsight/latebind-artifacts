@@ -1,0 +1,8 @@
+MEM0 1.0.11 WRITE-TIME ROBUSTNESS (post hoc; prompted by a simulated review after the main results were seen)
+
+Question: do the write-time findings of the frozen main run (lost superseding records, operations on another slot's memory, the shared-value overwrite comparison) depend on the internal model or on run-to-run nondeterminism?
+Runs: mem0ai 1.0.11 on the identical 134 matched streams with mem0_ingest_search_robust.py, which is the frozen main runner plus a command-line internal model. Settings otherwise identical (nomic embedder, local Qdrant, temperature 0, chronological single-record add() calls, journaled internal calls and logs).
+  R2, R3: llama3.1:latest repeats (the main run is R1).
+  Q14: qwen2.5:14b-instruct, a stronger local model of a different family. A 3-stream pilot on non-evaluation streams verified execution.
+Readers are not rerun; read-time results remain those of the main run.
+Analysis (analyze_robustness.py): for every run, the frozen write-time analyses (A, A2, B, extraction counts), the share of UPDATE/DELETE operations whose target memory was last written for a different slot by operation type, and for CounterFact units whether the target memory's own text names the incoming subject, the target writer's subject only, or neither. All runs are reported; none is selected. Descriptive.

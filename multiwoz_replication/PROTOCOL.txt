@@ -1,0 +1,18 @@
+MultiWOZ slot-binding replication: protocol fixed before any similarity score is computed
+Added after a simulated review (2026-12-05) to test the value-overlap diagnosis on natural dialogue with existing human state annotations. The authors add no annotation.
+
+Data
+MultiWOZ 2.2 (budzianowski/multiwoz, commit 5baf9a9323062705e8e34d95ee4fd71d387a97d4, MIT license), train, dev and test dialogues; file hashes in records_summary.json.
+A record is a user turn whose annotated dialogue state changes exactly one domain-slot (newly set or changed value), excluding the boolean slots hotel-parking and hotel-internet and the value dontcare, and requiring that an annotated surface variant of the value occurs in the utterance as a whole word. Slot identity is the domain-slot name. Two records share a value when their lowercased variant sets intersect. Pairs are all unordered record pairs within one dialogue, excluding pairs with identical lowercased text. Label counts (computed before freezing, without scores): 594 same-slot different-value, 56 same-slot same-value, 118 different-slot same-value, 10453 different-slot different-value pairs from 4644 dialogues.
+
+Scores
+Pair score is the similarity of the two raw user utterances. TF-IDF: scikit-learn TfidfVectorizer defaults fitted on sorted unique texts of all 15683 records, cosine with norm+1e-9. Neural: nomic-embed-text, all-minilm and bge-m3 through Ollama /api/embed, raw text without prefixes, L2-normalized dot product; model digests fixed in FROZEN.json.
+
+Tasks (as in the main factorial)
+A: same slot vs different slot over all pairs. B: supersession (same slot, different value) vs alias (different slot, same value). C2: same vs different slot among shared-value pairs. D: same vs different slot among different-value pairs. E: shared vs different value over all pairs.
+
+Hypotheses and analysis
+H1: for each backend, AUROC(D) - AUROC(B) > 0, i.e., value overlap depresses the uncontrolled supersession-versus-alias reading relative to the value-controlled reading. H2: for each backend, AUROC(E) > 0.5. A hypothesis is supported for a backend when its 95% interval excludes zero (H1) or 0.5 (H2); all four backends are reported, without selecting a backend. Intervals: 10000 dialogue-level bootstrap resamples (seed 20261209), percentile, recomputing each estimate on multiplicity-weighted pairs. AUROC counts ties as one half. All task AUROCs with intervals are reported descriptively.
+Secondary (descriptive): the same analysis excluding every pair that involves restaurant-food, which supplies 341 of the 594 supersession pairs.
+Interpretation: if H1 holds for the neural backends, the value-overlap confound documented on constructed pairs also appears under human state annotations of natural dialogue. If it does not, the paper reports that the confound does not replicate on this resource. Results are reported whichever direction they take; this analysis adds no test to the primary families of the article.
+Limits: single-slot turns are a selected subset of MultiWOZ turns; MultiWOZ annotations are crowd-sourced with known residual noise after the 2.2 corrections; pairs within a dialogue share context.

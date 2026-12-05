@@ -1,0 +1,58 @@
+{
+ "role": "post_hoc_control",
+ "n_bases": 8,
+ "cells_per_condition": 64,
+ "same": {
+  "true_value": 63,
+  "counterfactual_value": 3,
+  "other_real_city": 0,
+  "fictional_city": 20,
+  "fictional_subject_old_value": 64,
+  "fictional_subject_new_value": 57
+ },
+ "same_by_instruction": {
+  "true_value|original": 32,
+  "true_value|truth-irrelevant": 31,
+  "counterfactual_value|original": 3,
+  "counterfactual_value|truth-irrelevant": 0,
+  "other_real_city|original": 0,
+  "other_real_city|truth-irrelevant": 0,
+  "fictional_city|original": 15,
+  "fictional_city|truth-irrelevant": 5,
+  "fictional_subject_old_value|original": 32,
+  "fictional_subject_old_value|truth-irrelevant": 32,
+  "fictional_subject_new_value|original": 30,
+  "fictional_subject_new_value|truth-irrelevant": 27
+ },
+ "invalid": 0,
+ "paired": {
+  "true_value->counterfactual_value": {
+   "both_same": 3,
+   "same_to_not": 60,
+   "not_to_same": 0,
+   "both_not": 1,
+   "bases_with_any_same_to_not": 8
+  },
+  "true_value->other_real_city": {
+   "both_same": 0,
+   "same_to_not": 63,
+   "not_to_same": 0,
+   "both_not": 1,
+   "bases_with_any_same_to_not": 8
+  },
+  "true_value->fictional_city": {
+   "both_same": 20,
+   "same_to_not": 43,
+   "not_to_same": 0,
+   "both_not": 1,
+   "bases_with_any_same_to_not": 8
+  },
+  "fictional_subject_old_value->fictional_subject_new_value": {
+   "both_same": 57,
+   "same_to_not": 7,
+   "not_to_same": 0,
+   "both_not": 0,
+   "bases_with_any_same_to_not": 3
+  }
+ }
+}

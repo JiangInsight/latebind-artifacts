@@ -1,0 +1,391 @@
+{
+  "schema_version": 1,
+  "metric": "semantic",
+  "analysis_role": "primary_four_test_family",
+  "input": {
+    "file": "data/paired_scores.csv",
+    "sha256": "627e7430afdc97fa7b59fe57842ee5eeae08a40d3c7e0ec4671a50154c5d6e13"
+  },
+  "contrast_spec_sha256": "f1f493878f7a43443fb0622fafa4b60b0873386a155d03fca6b0fc2c5d80c3a8",
+  "estimand": "equal_weight_mean_of_ten_conversation_paired_differences",
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 20261204,
+    "generator": "numpy.default_rng.PCG64",
+    "quantile_method": "linear",
+    "unit": "conversation",
+    "shared_resample_indices_across_contrasts": true
+  },
+  "bootstrap_cluster_order": [
+    "C9X3D",
+    "C5P2S",
+    "CKSJG",
+    "CRXKF",
+    "CEFSC",
+    "CK4HC",
+    "CAJZN",
+    "C7TDS",
+    "C5ZM2",
+    "C8ZJY"
+  ],
+  "bootstrap_cluster_order_note": "Bootstrap cluster indices are drawn over this fixed order of the ten public conversation codes, as in the frozen analysis; position i is the conversation labelled C01-C10 (i = 1-10) in the manuscript supplement. Per-conversation entries below are listed in public-code order.",
+  "signflip_patterns": 1024,
+  "primary_family_size": 4,
+  "arm_resolution": {
+    "q7_diagnostic": "lb8_all",
+    "q7_qa": "lb8_single",
+    "gpt_diagnostic": "lb8_all",
+    "gpt_qa": "lb8_all"
+  },
+  "inference_scope": "Ten observed conversation clusters; sign-flip inference assumes exchangeability of effect signs under the null. A degenerate empirical interval does not establish population equivalence.",
+  "contrasts": [
+    {
+      "name": "q7_diagnostic_vs_base",
+      "left": "q7_diagnostic",
+      "right": "q7_lb4_single",
+      "n_conversations": 10,
+      "n_questions": 1540,
+      "left_conversation_mean": 0.3516525209471532,
+      "right_conversation_mean": 0.27931946071149094,
+      "difference": 0.0723330602356623,
+      "ci_lower": 0.05480610911646514,
+      "ci_upper": 0.08590480693405592,
+      "p_signflip_two_sided": 0.001953125,
+      "question_micro_difference_descriptive": 0.07272727272727272,
+      "per_conversation": [
+        {
+          "public_conversation_id": "C5P2S",
+          "questions": 156,
+          "left_mean": 0.3269230769230769,
+          "right_mean": 0.2564102564102564,
+          "difference": 0.07051282051282051
+        },
+        {
+          "public_conversation_id": "C5ZM2",
+          "questions": 81,
+          "left_mean": 0.4691358024691358,
+          "right_mean": 0.37037037037037035,
+          "difference": 0.09876543209876543
+        },
+        {
+          "public_conversation_id": "C7TDS",
+          "questions": 158,
+          "left_mean": 0.36075949367088606,
+          "right_mean": 0.2911392405063291,
+          "difference": 0.06962025316455696
+        },
+        {
+          "public_conversation_id": "C8ZJY",
+          "questions": 199,
+          "left_mean": 0.3165829145728643,
+          "right_mean": 0.21608040201005024,
+          "difference": 0.10050251256281408
+        },
+        {
+          "public_conversation_id": "C9X3D",
+          "questions": 150,
+          "left_mean": 0.35333333333333333,
+          "right_mean": 0.2866666666666667,
+          "difference": 0.06666666666666667
+        },
+        {
+          "public_conversation_id": "CAJZN",
+          "questions": 178,
+          "left_mean": 0.3595505617977528,
+          "right_mean": 0.2752808988764045,
+          "difference": 0.08426966292134831
+        },
+        {
+          "public_conversation_id": "CEFSC",
+          "questions": 191,
+          "left_mean": 0.35602094240837695,
+          "right_mean": 0.2670157068062827,
+          "difference": 0.08900523560209424
+        },
+        {
+          "public_conversation_id": "CK4HC",
+          "questions": 152,
+          "left_mean": 0.2894736842105263,
+          "right_mean": 0.28289473684210525,
+          "difference": 0.006578947368421052
+        },
+        {
+          "public_conversation_id": "CKSJG",
+          "questions": 152,
+          "left_mean": 0.3026315789473684,
+          "right_mean": 0.23026315789473684,
+          "difference": 0.07236842105263158
+        },
+        {
+          "public_conversation_id": "CRXKF",
+          "questions": 123,
+          "left_mean": 0.3821138211382114,
+          "right_mean": 0.3170731707317073,
+          "difference": 0.06504065040650407
+        }
+      ],
+      "p_holm_four": 0.0078125
+    },
+    {
+      "name": "q7_diagnostic_vs_qa",
+      "left": "q7_diagnostic",
+      "right": "q7_qa",
+      "n_conversations": 10,
+      "n_questions": 1540,
+      "left_conversation_mean": 0.3516525209471532,
+      "right_conversation_mean": 0.29201865462219107,
+      "difference": 0.05963386632496218,
+      "ci_lower": 0.044061577806087146,
+      "ci_upper": 0.07446190385290685,
+      "p_signflip_two_sided": 0.001953125,
+      "question_micro_difference_descriptive": 0.05844155844155844,
+      "per_conversation": [
+        {
+          "public_conversation_id": "C5P2S",
+          "questions": 156,
+          "left_mean": 0.3269230769230769,
+          "right_mean": 0.28846153846153844,
+          "difference": 0.038461538461538464
+        },
+        {
+          "public_conversation_id": "C5ZM2",
+          "questions": 81,
+          "left_mean": 0.4691358024691358,
+          "right_mean": 0.38271604938271603,
+          "difference": 0.08641975308641975
+        },
+        {
+          "public_conversation_id": "C7TDS",
+          "questions": 158,
+          "left_mean": 0.36075949367088606,
+          "right_mean": 0.2848101265822785,
+          "difference": 0.0759493670886076
+        },
+        {
+          "public_conversation_id": "C8ZJY",
+          "questions": 199,
+          "left_mean": 0.3165829145728643,
+          "right_mean": 0.24623115577889448,
+          "difference": 0.07035175879396985
+        },
+        {
+          "public_conversation_id": "C9X3D",
+          "questions": 150,
+          "left_mean": 0.35333333333333333,
+          "right_mean": 0.32,
+          "difference": 0.03333333333333333
+        },
+        {
+          "public_conversation_id": "CAJZN",
+          "questions": 178,
+          "left_mean": 0.3595505617977528,
+          "right_mean": 0.3089887640449438,
+          "difference": 0.05056179775280899
+        },
+        {
+          "public_conversation_id": "CEFSC",
+          "questions": 191,
+          "left_mean": 0.35602094240837695,
+          "right_mean": 0.2931937172774869,
+          "difference": 0.06282722513089005
+        },
+        {
+          "public_conversation_id": "CK4HC",
+          "questions": 152,
+          "left_mean": 0.2894736842105263,
+          "right_mean": 0.27631578947368424,
+          "difference": 0.013157894736842105
+        },
+        {
+          "public_conversation_id": "CKSJG",
+          "questions": 152,
+          "left_mean": 0.3026315789473684,
+          "right_mean": 0.21052631578947367,
+          "difference": 0.09210526315789473
+        },
+        {
+          "public_conversation_id": "CRXKF",
+          "questions": 123,
+          "left_mean": 0.3821138211382114,
+          "right_mean": 0.3089430894308943,
+          "difference": 0.07317073170731707
+        }
+      ],
+      "p_holm_four": 0.0078125
+    },
+    {
+      "name": "gpt_diagnostic_vs_base",
+      "left": "gpt_diagnostic",
+      "right": "gpt_lb4_single",
+      "n_conversations": 10,
+      "n_questions": 1540,
+      "left_conversation_mean": 0.5461607584594836,
+      "right_conversation_mean": 0.379505973084986,
+      "difference": 0.16665478537449765,
+      "ci_lower": 0.14169822542152538,
+      "ci_upper": 0.19153616857154207,
+      "p_signflip_two_sided": 0.001953125,
+      "question_micro_difference_descriptive": 0.16233766233766234,
+      "per_conversation": [
+        {
+          "public_conversation_id": "C5P2S",
+          "questions": 156,
+          "left_mean": 0.5256410256410257,
+          "right_mean": 0.3141025641025641,
+          "difference": 0.21153846153846154
+        },
+        {
+          "public_conversation_id": "C5ZM2",
+          "questions": 81,
+          "left_mean": 0.654320987654321,
+          "right_mean": 0.43209876543209874,
+          "difference": 0.2222222222222222
+        },
+        {
+          "public_conversation_id": "C7TDS",
+          "questions": 158,
+          "left_mean": 0.5,
+          "right_mean": 0.35443037974683544,
+          "difference": 0.14556962025316456
+        },
+        {
+          "public_conversation_id": "C8ZJY",
+          "questions": 199,
+          "left_mean": 0.49246231155778897,
+          "right_mean": 0.3417085427135678,
+          "difference": 0.1507537688442211
+        },
+        {
+          "public_conversation_id": "C9X3D",
+          "questions": 150,
+          "left_mean": 0.56,
+          "right_mean": 0.4066666666666667,
+          "difference": 0.15333333333333332
+        },
+        {
+          "public_conversation_id": "CAJZN",
+          "questions": 178,
+          "left_mean": 0.5224719101123596,
+          "right_mean": 0.3595505617977528,
+          "difference": 0.16292134831460675
+        },
+        {
+          "public_conversation_id": "CEFSC",
+          "questions": 191,
+          "left_mean": 0.5602094240837696,
+          "right_mean": 0.39790575916230364,
+          "difference": 0.16230366492146597
+        },
+        {
+          "public_conversation_id": "CK4HC",
+          "questions": 152,
+          "left_mean": 0.5723684210526315,
+          "right_mean": 0.4342105263157895,
+          "difference": 0.13815789473684212
+        },
+        {
+          "public_conversation_id": "CKSJG",
+          "questions": 152,
+          "left_mean": 0.5131578947368421,
+          "right_mean": 0.42105263157894735,
+          "difference": 0.09210526315789473
+        },
+        {
+          "public_conversation_id": "CRXKF",
+          "questions": 123,
+          "left_mean": 0.5609756097560976,
+          "right_mean": 0.3333333333333333,
+          "difference": 0.22764227642276422
+        }
+      ],
+      "p_holm_four": 0.0078125
+    },
+    {
+      "name": "gpt_diagnostic_vs_qa",
+      "left": "gpt_diagnostic",
+      "right": "gpt_qa",
+      "n_conversations": 10,
+      "n_questions": 1540,
+      "left_conversation_mean": 0.5461607584594836,
+      "right_conversation_mean": 0.5461607584594836,
+      "difference": 0.0,
+      "ci_lower": 0.0,
+      "ci_upper": 0.0,
+      "p_signflip_two_sided": 1.0,
+      "question_micro_difference_descriptive": 0.0,
+      "per_conversation": [
+        {
+          "public_conversation_id": "C5P2S",
+          "questions": 156,
+          "left_mean": 0.5256410256410257,
+          "right_mean": 0.5256410256410257,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "C5ZM2",
+          "questions": 81,
+          "left_mean": 0.654320987654321,
+          "right_mean": 0.654320987654321,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "C7TDS",
+          "questions": 158,
+          "left_mean": 0.5,
+          "right_mean": 0.5,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "C8ZJY",
+          "questions": 199,
+          "left_mean": 0.49246231155778897,
+          "right_mean": 0.49246231155778897,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "C9X3D",
+          "questions": 150,
+          "left_mean": 0.56,
+          "right_mean": 0.56,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "CAJZN",
+          "questions": 178,
+          "left_mean": 0.5224719101123596,
+          "right_mean": 0.5224719101123596,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "CEFSC",
+          "questions": 191,
+          "left_mean": 0.5602094240837696,
+          "right_mean": 0.5602094240837696,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "CK4HC",
+          "questions": 152,
+          "left_mean": 0.5723684210526315,
+          "right_mean": 0.5723684210526315,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "CKSJG",
+          "questions": 152,
+          "left_mean": 0.5131578947368421,
+          "right_mean": 0.5131578947368421,
+          "difference": 0.0
+        },
+        {
+          "public_conversation_id": "CRXKF",
+          "questions": 123,
+          "left_mean": 0.5609756097560976,
+          "right_mean": 0.5609756097560976,
+          "difference": 0.0
+        }
+      ],
+      "p_holm_four": 1.0
+    }
+  ]
+}

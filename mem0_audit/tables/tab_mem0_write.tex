@@ -1,0 +1,19 @@
+\begin{table}[htbp]
+\centering\small
+\setlength{\tabcolsep}{4pt}
+\caption{Write-time behavior of Mem0 on the 134 matched streams. Overwrite counts pairs of an incoming record and an existing memory last written for a different slot in which the record updates or deletes that memory, split by whether the two share a value. Absorbed counts slot-opening records that produce no added memory, split by whether a memory of another slot already holds their value. Lost counts superseding records whose call adds or updates nothing. Erased counts stored memories whose text omits the subject of their writer. Value-based counts exclude records with zero or several question-vocabulary values, so they need not match the operation counts in the text.}
+\label{tab:mem0write}
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Version & Unit & Overwrite: shared & Non-shared & Absorbed: shared & Non-shared & Lost & Erased \\
+\midrule
+1.0.11 & p264 & 3/91 & 57/400 & 27/72 & 49/162 & 22/101 & 27/184 \\
+ & p36 & 20/60 & 63/246 & 27/52 & 39/175 & 21/92 & 30/125 \\
+ & synth & 5/24 & 37/233 & 5/24 & 18/94 & 14/84 & -- \\
+\addlinespace[2pt]
+2.2.1 & p264 & 0/250 & 0/636 & 2/106 & 1/107 & 0/101 & 43/405 \\
+ & p36 & 0/263 & 0/614 & 5/107 & 0/105 & 1/92 & 40/408 \\
+ & synth & 0/56 & 0/472 & 0/56 & 2/58 & 0/84 & -- \\
+\bottomrule
+\end{tabular}
+\end{table}

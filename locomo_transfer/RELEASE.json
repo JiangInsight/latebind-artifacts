@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "release": "latebind-locomo-transfer-paired-scores",
+  "version": "1.0.0",
+  "status": "COMPLETE_AUDITED_PUBLIC_PACKAGE",
+  "generated_after": {
+    "experiment_state": "COMPLETE_AUDITED_TABLES_READY",
+    "independent_source_derived_audit": "PASS_INDEPENDENT_COMPLETE_TRANSFER_AUDIT",
+    "note": "All six stages per split completed with exact job inventories, guard replay and pretest-bound selection; the independent audit rebuilt every row from raw journals. The private audit report, source hashes and configuration hashes are not included; this file records only public verification."
+  },
+  "public_protocol": {
+    "file": "protocol/public_protocol.json",
+    "sha256": "db950ba95d555ea7667a97124b36b82d2aac35e6bbf2d53e8e39ab0fd6b086b2"
+  },
+  "counts": {
+    "rows": 18480,
+    "questions": 1540,
+    "conversation_clusters": 10,
+    "models": 2,
+    "procedures": 6,
+    "overall_cells": 12,
+    "category_cells": 48,
+    "conversation_cells": 120,
+    "primary_contrasts": 4,
+    "secondary_contrasts_per_metric": 6,
+    "bound_contrasts": 10,
+    "reader_invalid": 0,
+    "scorer_invalid": 0,
+    "evidence_ineligible_rows": 156
+  },
+  "public_verification": {
+    "reproduce_statistics": "PASS",
+    "values_compared": 11676,
+    "bitwise_identical": 11557,
+    "max_abs_deviation": 1.1102230246251565e-16,
+    "tolerance": {
+      "relative": 1e-09,
+      "absolute": 1e-12,
+      "integers": "exact"
+    },
+    "semantic_contrasts_and_bounds_bitwise_identical": true,
+    "by_file": {
+      "summary": {
+        "values_compared": 612,
+        "bitwise_identical": 612,
+        "max_abs_deviation": 0.0
+      },
+      "by_category": {
+        "values_compared": 2448,
+        "bitwise_identical": 2448,
+        "max_abs_deviation": 0.0
+      },
+      "by_conversation": {
+        "values_compared": 6120,
+        "bitwise_identical": 6120,
+        "max_abs_deviation": 0.0
+      },
+      "semantic_four_contrasts": {
+        "values_compared": 252,
+        "bitwise_identical": 252,
+        "max_abs_deviation": 0.0
+      },
+      "official_f1_four_contrasts": {
+        "values_compared": 244,
+        "bitwise_identical": 200,
+        "max_abs_deviation": 5.551115123125783e-17
+      },
+      "semantic_secondary_contrasts": {
+        "values_compared": 366,
+        "bitwise_identical": 366,
+        "max_abs_deviation": 0.0
+      },
+      "official_f1_secondary_contrasts": {
+        "values_compared": 366,
+        "bitwise_identical": 291,
+        "max_abs_deviation": 1.1102230246251565e-16
+      },
+      "semantic_ambiguity_bounds": {
+        "values_compared": 500,
+        "bitwise_identical": 500,
+        "max_abs_deviation": 0.0
+      },
+      "posthoc_cross_family_contrasts": {
+        "values_compared": 768,
+        "bitwise_identical": 768,
+        "max_abs_deviation": 0.0
+      }
+    },
+    "f1_adapter_synthetic_tests": "PASS (6 tests)",
+    "content_scan": "PASS",
+    "allowlist_and_link_check": "PASS",
+    "python": "3.13.12",
+    "numpy": "2.4.6"
+  },
+  "inventory": [
+    {
+      "path": "FILE_LICENSES.json",
+      "bytes": 7121,
+      "sha256": "ee6f491c8c244e634671b2d6842f404cd3b9c571a38def3d7df6fe83dc4233db"
+    },
+    {
+      "path": "LICENSES/CC-BY-4.0.txt",
+      "bytes": 18657,
+      "sha256": "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    },
+    {
+      "path": "LICENSES/CC-BY-NC-4.0.txt",
+      "bytes": 880,
+      "sha256": "a710d5f58d09391973afc75a601330a5a8aca17423dcf524218568615448843f"
+    },
+    {
+      "path": "LICENSES/MIT.txt",
+      "bytes": 1078,
+      "sha256": "d8b9d6f544ce1b106ab6fcf25ad5a2c04db921d53f2628ee76cb6da42572f178"
+    },
+    {
+      "path": "README.txt",
+      "bytes": 14492,
+      "sha256": "f379175b80f94d07f83227d1c7e2e746f1026b6abe6db1f121c85f6ef5af8424"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.txt",
+      "bytes": 3957,
+      "sha256": "b50e5e05ae842dadcf81eab1ad13df90b4977eb97537b698e00b45e4303c41ff"
+    },
+    {
+      "path": "data/by_category.csv",
+      "bytes": 24227,
+      "sha256": "e343ec5b68e2c0299e5c6314f457af02ddab8da52637b0828f14ca28aab34580"
+    },
+    {
+      "path": "data/by_conversation.csv",
+      "bytes": 58433,
+      "sha256": "2c0f85ff6def0687b89adb78925760e282e7691c91c7e713c437c9320a18115e"
+    },
+    {
+      "path": "data/paired_scores.csv",
+      "bytes": 2730786,
+      "sha256": "627e7430afdc97fa7b59fe57842ee5eeae08a40d3c7e0ec4671a50154c5d6e13"
+    },
+    {
+      "path": "data/posthoc_cross_family_scores.csv",
+      "bytes": 998578,
+      "sha256": "a1c47ee527e486dc546f76692e4ed31ca12e2d60f0271a53ab9805c79ae2317e"
+    },
+    {
+      "path": "data/summary.csv",
+      "bytes": 7499,
+      "sha256": "5aa23191881906a0dee9555a74a56e48e74f3178b3c1449d6730c39fe27deea5"
+    },
+    {
+      "path": "development/selector_summary.json",
+      "bytes": 5591,
+      "sha256": "8f9839ade6866c824160b8356b4a0fd098cd06fd2eed898c556eaf6b4f105511"
+    },
+    {
+      "path": "execution/execution_counts.json",
+      "bytes": 6883,
+      "sha256": "314c60c3ecbc4633aee3474efe49ca30e4d37b6b37d55084eb63b583d9cf564e"
+    },
+    {
+      "path": "protocol/public_protocol.json",
+      "bytes": 15803,
+      "sha256": "db950ba95d555ea7667a97124b36b82d2aac35e6bbf2d53e8e39ab0fd6b086b2"
+    },
+    {
+      "path": "scripts/locomo_f1_adapter.py",
+      "bytes": 1708,
+      "sha256": "5b199199ff9b20d97d1c731409611f3ea9f8fde096bafd30e1b8c4b802282b4a"
+    },
+    {
+      "path": "scripts/reproduce_statistics.py",
+      "bytes": 42014,
+      "sha256": "e5dd81b4b253dec5423c937b5cf4bfe0c70e600c05d946b1f86487cbfc07dc70"
+    },
+    {
+      "path": "scripts/requirements.txt",
+      "bytes": 41,
+      "sha256": "9dace5da9746dc453828085f276bf7b11da3b015004b3959d49ace4f60e196cb"
+    },
+    {
+      "path": "scripts/test_locomo_f1_adapter.py",
+      "bytes": 2983,
+      "sha256": "adb74ea976305a8893dcec02ec9c06cdc041140ab15c89062a33410ba03900c4"
+    },
+    {
+      "path": "statistics/official_f1_four_contrasts.json",
+      "bytes": 12377,
+      "sha256": "c6cf85ebc1705f437e814902f92df836cdbede80f698af71ce36e2d87458c6c4"
+    },
+    {
+      "path": "statistics/official_f1_secondary_contrasts.json",
+      "bytes": 17689,
+      "sha256": "5c072b9a78e4f2837304fa5fcca22c77b49809ed13b57d6c98635447018f5eb0"
+    },
+    {
+      "path": "statistics/posthoc_cross_family_contrasts.json",
+      "bytes": 42586,
+      "sha256": "3eac38a60e8d14268eecd6686c2150d611ae704bbb7105623c2e5e0b15f27b93"
+    },
+    {
+      "path": "statistics/semantic_ambiguity_bounds.json",
+      "bytes": 21094,
+      "sha256": "afef962eecbb3019de0bf295c1e2692ea9db33dcd946d03291c7dcb1b37dc5f5"
+    },
+    {
+      "path": "statistics/semantic_four_contrasts.json",
+      "bytes": 12494,
+      "sha256": "0012bd46866d6f69a52fb6e91e96d02b1dc2c605f529d65d032cd8a30a5fb277"
+    },
+    {
+      "path": "statistics/semantic_secondary_contrasts.json",
+      "bytes": 17408,
+      "sha256": "d26bae06562bad476575f36a90692a26a815e0d1543f34eba8ff50eac5a44b3b"
+    }
+  ],
+  "checksums": "SHA256SUMS lists every file except itself, including this file.",
+  "excluded": [
+    "question text, reference answers, conversation turns, captions and evidence annotations",
+    "generated answers, judgments and filled prompts",
+    "source, record, turn and QA identifiers, source hashes, rankings and timestamps",
+    "the private identifier mapping and its seed",
+    "per-question development rows and the original policy receipt",
+    "provider, endpoint, account, billing and authorization records",
+    "private audit reports and raw logs"
+  ]
+}

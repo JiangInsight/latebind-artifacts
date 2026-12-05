@@ -1,0 +1,17 @@
+{
+ "frozen": "2026-12-05 05:21:35 +0800",
+ "files_sha256": {
+  "PROTOCOL.txt": "422d40887b7fc1f2ccf710a3cc18083ae5b4a017d37a00b20d9cce0bcb767c44",
+  "build_records.py": "779b46289673d4bb8239f8b84176201c8af19cb6430b4f43fb376e13952b3d57",
+  "records.json": "e8abfceddb00d4b563001f2ae26ae0b4d5ef385c4a344d8ebca3d369b3defc04",
+  "records_summary.json": "942639cd8043bb8f067d31ed52ae3d5d64ed8437d454751031c2eadf084d37e6",
+  "embed_scores.py": "857d3a1c0f7a85b4d5b27ee75b60eace94b94b4c2dff83fd40b6d7cbaf8bf501",
+  "analyze_multiwoz.py": "ecf72798125fa2aa096d8882e1d37aea9f621fa8e26b41fbfa2a28b65f28fe63",
+  "TEST_ONLY_auc_check.py": "11c38f283ffec774722986ec17570a3adf3deb9bc6a967210a7fcc71cf5eac4e"
+ },
+ "ollama_digests": {
+  "nomic-embed-text:latest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "all-minilm:latest": "1b226e2802dbb772b5fc32a58f103ca1804ef7501331012de126ab22f67475ef",
+  "bge-m3:latest": "7907646426070047a77226ac3e684fbbe8410524f7b4a74d02837e43f2146bab"
+ }
+}

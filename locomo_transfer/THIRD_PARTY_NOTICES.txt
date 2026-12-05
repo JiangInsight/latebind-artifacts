@@ -1,0 +1,31 @@
+Third-party notices for the LoCoMo transfer package
+===================================================
+
+1. LoCoMo benchmark and evaluation code
+
+Source: snap-research/locomo, pinned commit 3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376
+  https://github.com/snap-research/locomo/tree/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376
+License: Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0), root LICENSE.txt at that commit:
+  https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/LICENSE.txt
+Reference: Evaluating Very Long-Term Conversational Memory of LLM Agents (ACL 2024).
+
+Adapted material. scripts/locomo_f1_adapter.py adapts normalize_answer, f1_score, f1 and the category 1-4 branches of eval_question_answering from task_eval/evaluation.py at the pinned commit:
+  https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/task_eval/evaluation.py
+It is distributed under CC BY-NC 4.0 (LICENSES/CC-BY-NC-4.0.txt), not under the MIT license that covers the freshly written code in this package. Any copyright notice of the original is retained by reference to the upstream repository and its LICENSE.txt at the pinned commit. The adapted material is provided as is, without warranties; see the disclaimer in the license.
+Changes from the original: the nested normalization helpers are flattened into normalize_exact with the same order of operations (comma removal, lowercasing, ASCII punctuation removal, removal of a/an/the/and, whitespace collapse); token F1 with Porter stemming and multiset overlap is kept as _token_f1; the category 1 comma-split rule (mean over reference parts of the best match among prediction parts) and the category 3 rule (reference truncated at the first semicolon) are applied inside official_f1; inputs are type-checked and categories other than 1-4 (including the adversarial category 5 rule) are rejected; results are returned as floats; the file-level evaluation loop, prediction handling and printing are omitted; a normalized exact-match helper is added. Equivalence with the original functions was checked on synthetic strings only.
+
+Data. No LoCoMo conversation text, image captions, questions, reference answers, evidence annotations or source identifiers are included. data/ contains numeric measurements and LoCoMo category codes (1-4) only. This release does not relicense LoCoMo: anyone retrieving or reconstructing source material must obtain it from the upstream repository under its license and restrictions, including the non-commercial restriction.
+
+2. LongMemEval
+
+Source: xiaowu0162/LongMemEval, pinned commit 9e0b455f4ef0e2ab8f2e582289761153549043fc
+  https://github.com/xiaowu0162/LongMemEval
+  https://raw.githubusercontent.com/xiaowu0162/LongMemEval/main/LICENSE
+Cleaned data release: https://huggingface.co/datasets/xiaowu0162/longmemeval-cleaned (revision 98d7416c24c778c2fee6e6f3006e7a073259d48f)
+License: MIT, Copyright (c) 2024 Di Wu (official repository LICENSE); the pinned cleaned-data card declares MIT.
+Reference: LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory (ICLR 2025).
+Use: development selection only. No LongMemEval history, question, answer, source identifier, official code or per-question development row is redistributed; development/selector_summary.json contains aggregate counts only. This package does not affect the notices or terms of other datasets embedded in or used alongside LongMemEval.
+
+3. Models, tokenizers and software (not redistributed)
+
+Qwen2.5-7B-Instruct (run locally), GPT-6.2-astra (remote), nomic-embed-text, the tiktoken cl100k_base encoding and the Qwen tokenizer were used to produce the measurements. No model weights, tokenizer files or provider material are included. Python dependencies (numpy; regex and nltk for the adapter) are pinned in scripts/requirements.txt and are not vendored; each remains under its own license.

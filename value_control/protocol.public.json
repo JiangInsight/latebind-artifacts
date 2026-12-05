@@ -1,0 +1,25 @@
+{
+ "created": "2026-12-05 04:45:02 +0800",
+ "purpose": "Separate prior knowledge from asserted value in p36 slot judgments (post hoc control prompted by review).",
+ "model": "qwen2.5:7b-instruct",
+ "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+ "options": {
+  "temperature": 0,
+  "seed": 20261208,
+  "num_predict": 16,
+  "num_ctx": 8192
+ },
+ "conditions": {
+  "true_value": "real subject, real-world capital (the original old value)",
+  "counterfactual_value": "real subject, CounterFact counterfactual capital (the original new value)",
+  "other_real_city": "real subject, a third real city that is neither value",
+  "fictional_city": "real subject, an invented city name",
+  "fictional_subject_old_value": "invented subject, the original old value",
+  "fictional_subject_new_value": "invented subject, the original new value"
+ },
+ "prediction": "If prior knowledge drives the original value effect, SAME rates are high for true_value and lower for counterfactual_value, other_real_city and fictional_city, and the two fictional-subject conditions do not differ. If the asserted value per se drives it independently of truth, the fictional-subject conditions differ in the same direction as the real-subject ones. All conditions are SAME by construction.",
+ "analysis": "Report SAME counts per condition, overall and by instruction; paired base-template-query-instruction changes from true_value to each other real-subject condition and between the two fictional-subject conditions. Invalid outputs (not exactly SAME or DIFFERENT after strip/upper) are reported and count as not SAME. Descriptive; 8 bases.",
+ "jobs_sha256": "402058d396991236ce54534ff7f700665ae80ed89890bcc7f3a935c30aec062d",
+ "script_sha256": "551b51fd609d60354912aac019ee3b876c5a7c98dfd9d20861862d17f51d723d",
+ "jobs_withheld": "Job texts contain CounterFact strings and stay local; jobs_sha256 identifies them."
+}

@@ -1,0 +1,20 @@
+{
+ "frozen_local": "2026-12-05 04:51:42 +0800",
+ "files_sha256": {
+  "ROBUSTNESS_PROTOCOL.txt": "d00939e8a5034c47232e53b896653980aec23f948bd7f48a7bc8bd22c2dc7383",
+  "mem0_ingest_search_robust.py": "e7d799b33ce6c0c581003cd003cead8450598bf37f4451315efdf34e6351fa96",
+  "analyze_robustness.py": "89064d530d0c3ba1831e8d4addbde35203b2c45b0f923bc8068f044cdeb604ef",
+  "analyze_mem0_audit.py": "88efb504d64e80d5afb0c3d269c3c7299911a3c1cf9cabd0dc8cba9a9e226a2f",
+  "mem0_readers.py": "87049651cd95aab3c320c24bb33104555ac07652c82c0a72e433e38688378d89",
+  "paired_prompt_records.py": "0683e3a4fbd88d7bed42810250812493de17bfd53c3e4931e068f8728a582a8a"
+ },
+ "internal_models": [
+  "llama3.1:latest",
+  "qwen2.5:14b-instruct"
+ ],
+ "digests": {
+  "llama3.1:latest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+  "qwen2.5:14b-instruct": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "nomic-embed-text:latest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f"
+ }
+}

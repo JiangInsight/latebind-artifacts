@@ -1,0 +1,10 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Applies in this package only to: scripts/locomo_f1_adapter.py
+
+Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Deed: https://creativecommons.org/licenses/by-nc/4.0/
+Upstream license file of the adapted work (snap-research/locomo, commit 3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376):
+https://raw.githubusercontent.com/snap-research/locomo/3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376/LICENSE.txt
+
+This file identifies the license by its URI, as Section 3(a)(1)(C) of the license permits; the full legal code is available at the address above. Attribution, the upstream source and a description of changes are given in THIRD_PARTY_NOTICES.txt. The licensed material may not be used for commercial purposes, and it is offered as is, without warranties of any kind (Section 5 of the license).

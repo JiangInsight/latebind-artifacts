@@ -1,0 +1,206 @@
+{
+ "role": "post_hoc_descriptive",
+ "definition": "hard = latest-in-four does not select the latest target",
+ "cells": [
+  {
+   "model": "gpt-6.2-astra",
+   "history_length": 7,
+   "relation": "P108",
+   "n_hard": 11,
+   "n_easy": 13,
+   "hard": {
+    "latebind-k4": 11,
+    "timestamp-rag-k4": 11,
+    "latest-in-top4": 0,
+    "oracle-latest": 11,
+    "timestamp-full-context": 11,
+    "nearest1": 0
+   },
+   "hard_latebind_selected_latest": 11,
+   "easy": {
+    "latebind-k4": 13,
+    "timestamp-rag-k4": 13,
+    "latest-in-top4": 13,
+    "oracle-latest": 13,
+    "timestamp-full-context": 13,
+    "nearest1": 0
+   },
+   "easy_latebind_selected_latest": 13
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "history_length": 7,
+   "relation": "P159",
+   "n_hard": 11,
+   "n_easy": 13,
+   "hard": {
+    "latebind-k4": 11,
+    "timestamp-rag-k4": 11,
+    "latest-in-top4": 0,
+    "oracle-latest": 11,
+    "timestamp-full-context": 11,
+    "nearest1": 4
+   },
+   "hard_latebind_selected_latest": 11,
+   "easy": {
+    "latebind-k4": 13,
+    "timestamp-rag-k4": 13,
+    "latest-in-top4": 13,
+    "oracle-latest": 13,
+    "timestamp-full-context": 13,
+    "nearest1": 3
+   },
+   "easy_latebind_selected_latest": 13
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "history_length": 112,
+   "relation": "P108",
+   "n_hard": 2,
+   "n_easy": 22,
+   "hard": {
+    "latebind-k4": 2,
+    "timestamp-rag-k4": 2,
+    "latest-in-top4": 0,
+    "oracle-latest": 2,
+    "timestamp-full-context": 2,
+    "nearest1": 0
+   },
+   "hard_latebind_selected_latest": 2,
+   "easy": {
+    "latebind-k4": 22,
+    "timestamp-rag-k4": 22,
+    "latest-in-top4": 22,
+    "oracle-latest": 22,
+    "timestamp-full-context": 22,
+    "nearest1": 0
+   },
+   "easy_latebind_selected_latest": 22
+  },
+  {
+   "model": "gpt-6.2-astra",
+   "history_length": 112,
+   "relation": "P159",
+   "n_hard": 0,
+   "n_easy": 24,
+   "hard": {
+    "latebind-k4": 0,
+    "timestamp-rag-k4": 0,
+    "latest-in-top4": 0,
+    "oracle-latest": 0,
+    "timestamp-full-context": 0,
+    "nearest1": 0
+   },
+   "hard_latebind_selected_latest": 0,
+   "easy": {
+    "latebind-k4": 24,
+    "timestamp-rag-k4": 24,
+    "latest-in-top4": 24,
+    "oracle-latest": 24,
+    "timestamp-full-context": 24,
+    "nearest1": 7
+   },
+   "easy_latebind_selected_latest": 24
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "history_length": 7,
+   "relation": "P108",
+   "n_hard": 11,
+   "n_easy": 13,
+   "hard": {
+    "latebind-k4": 9,
+    "timestamp-rag-k4": 9,
+    "latest-in-top4": 3,
+    "oracle-latest": 11,
+    "timestamp-full-context": 11,
+    "nearest1": 0
+   },
+   "hard_latebind_selected_latest": 6,
+   "easy": {
+    "latebind-k4": 13,
+    "timestamp-rag-k4": 13,
+    "latest-in-top4": 13,
+    "oracle-latest": 13,
+    "timestamp-full-context": 13,
+    "nearest1": 0
+   },
+   "easy_latebind_selected_latest": 13
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "history_length": 7,
+   "relation": "P159",
+   "n_hard": 11,
+   "n_easy": 13,
+   "hard": {
+    "latebind-k4": 6,
+    "timestamp-rag-k4": 9,
+    "latest-in-top4": 3,
+    "oracle-latest": 10,
+    "timestamp-full-context": 7,
+    "nearest1": 4
+   },
+   "hard_latebind_selected_latest": 6,
+   "easy": {
+    "latebind-k4": 13,
+    "timestamp-rag-k4": 9,
+    "latest-in-top4": 13,
+    "oracle-latest": 13,
+    "timestamp-full-context": 10,
+    "nearest1": 3
+   },
+   "easy_latebind_selected_latest": 13
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "history_length": 112,
+   "relation": "P108",
+   "n_hard": 2,
+   "n_easy": 22,
+   "hard": {
+    "latebind-k4": 2,
+    "timestamp-rag-k4": 2,
+    "latest-in-top4": 0,
+    "oracle-latest": 2,
+    "timestamp-full-context": 2,
+    "nearest1": 0
+   },
+   "hard_latebind_selected_latest": 2,
+   "easy": {
+    "latebind-k4": 22,
+    "timestamp-rag-k4": 20,
+    "latest-in-top4": 22,
+    "oracle-latest": 22,
+    "timestamp-full-context": 18,
+    "nearest1": 0
+   },
+   "easy_latebind_selected_latest": 22
+  },
+  {
+   "model": "qwen2.5:7b-instruct",
+   "history_length": 112,
+   "relation": "P159",
+   "n_hard": 0,
+   "n_easy": 24,
+   "hard": {
+    "latebind-k4": 0,
+    "timestamp-rag-k4": 0,
+    "latest-in-top4": 0,
+    "oracle-latest": 0,
+    "timestamp-full-context": 0,
+    "nearest1": 0
+   },
+   "hard_latebind_selected_latest": 0,
+   "easy": {
+    "latebind-k4": 20,
+    "timestamp-rag-k4": 18,
+    "latest-in-top4": 20,
+    "oracle-latest": 20,
+    "timestamp-full-context": 24,
+    "nearest1": 7
+   },
+   "easy_latebind_selected_latest": 24
+  }
+ ]
+}

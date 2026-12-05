@@ -1,6 +1,6 @@
-# LATEBIND: result summaries and audit artifacts
+# Auditing Slot Binding in Agent Memory: result summaries and audit artifacts
 
-This repository accompanies **LATEBIND: Auditing Slot Binding in Agent Memory**. It provides the reported result summaries, executed prompt wording, and scripts that regenerate audit tables and the threshold figure without calling language models.
+This repository accompanies **Auditing Slot Binding in Agent Memory: Value Overlap, Measurement Choices, and Transfer** (earlier title: LATEBIND: Auditing Slot Binding in Agent Memory). It provides the reported result summaries, executed prompt wording, and scripts that regenerate audit tables and the threshold figure without calling language models.
 
 The deposit supports checking the reported numerical summaries and their aggregation. Raw third-party input records and model responses are excluded. The newer replication packages include executable construction and evaluation code; the historical summaries remain distinct from these newly executed runs. The expanded study retains the author-supplied 66-cell table. A subsequent offline audit recovered numerical accuracies and bootstrap bounds for 43 cells; 23 expected raw result files remain unavailable. Missing measurements and interval endpoints are not imputed. Derived calibration controls and a disjoint sensitivity analysis are deposited separately from the original results.
 
@@ -56,7 +56,7 @@ JSON sections `main`, `learned`, `calibration`, and `weighted` match the four co
 
 ## Interpretation
 
-The main run is an **unbalanced 33-cell inventory with ten readers**, not a 3-by-11 design. The expanded two-arm run has six units and eleven readers (66 cells); its non-generated summary uses five units and eleven readers (55 cells). Their pooled estimates must not be mixed. In the main archive, arm `latebind` corresponds to the paper's pairwise read-time comparator; `lb-pivot` is the proposed query-conditioned arm.
+The main run is an **unbalanced 33-cell inventory with ten readers**, not a 3-by-11 design. The expanded two-arm run has six units and eleven readers (66 cells); its non-generated summary uses five units and eleven readers (55 cells). Their pooled estimates must not be mixed. In the main archive, arm `latebind` corresponds to the paper's pairwise read-time comparator; `lb-pivot` is the query-conditioned reference procedure, LateBind, which the matched analyses write as Pivot.
 
 Expanded CI labels `above_zero`, `below_zero`, and `includes_zero` preserve the table's bold, underlined, and plain entries. The 43 recovered numerical intervals agree with those directions and the displayed rounded differences. They were reproduced offline with 10,000 paired stream resamples per cell and seed 20260808; arrival permutations were not treated as independent observations. The recovery does not supply bounds for the missing 23 cells or an interval for the complete 55-cell mean. “Includes zero” is not evidence of equivalence. Main-run sign tests are descriptive because readers share streams. Rank intervals are from a different probe with joint stream resampling and fixed displayed cutoffs.
 
@@ -124,7 +124,7 @@ The final command regenerates the two supplementary tables using only public agg
 
 The `matched_replication/` package adds a separately executed six-procedure evaluation. The core contains 134 streams, three readers, 7,236 saved answers and 15,678 unique chat calls. Its paired CounterFact intervals resample 22 and 42 source-overlap blocks; the synthetic grid is descriptive. All six procedures, both automated scoring rules, question strata and reader interactions are retained.
 
-The 16-base extension contains 80 history variants, 480 answers and 5,072 unique calls. These variants share bases and distractor sources. The separate six-case cost measurement contains 42 calls and 18 reader outputs, with target-model absence verified and zero reported prompt-cache tokens for every call. Its timing includes model reload and shared-resource conditions. These three designs must not be pooled into one accuracy estimate. `matched_replication/README.txt` explains the deliberately empty inapplicable CSV outputs; `RECONSTRUCTION.txt` supplies the licensed-source reconstruction route.
+The 16-base extension contains 80 history variants, 480 answers and 5,072 unique calls. These variants share bases and distractor sources. The separate six-case cost measurement contains 42 calls and 18 reader outputs, with target-model absence verified and zero reported prompt-cache tokens for every call. Its timing includes model reload and shared-resource conditions. These three designs must not be pooled into one accuracy estimate. `matched_replication/README.txt` explains the deliberately empty inapplicable CSV outputs; `RECONSTRUCTION.txt` supplies the licensed-source reconstruction route. `matched_replication/posthoc_scoring/` adds a post hoc rescoring of the 7,236 core answers with two further deterministic scorers, using the same estimator and source-block bootstrap.
 
 ## Blinded model-based checks
 
@@ -149,4 +149,28 @@ The package publishes anonymized outcome and selection indicators, every prespec
 
 ```sh
 python gap_validation/scripts/reproduce_statistics.py --data gap_validation/data --out LOCAL_RECOMPUTED_RESULTS
+```
+
+`gap_validation/posthoc_offslot/` adds a descriptive post hoc split of the 48 validation bases by whether a newer off-slot record is among the top four candidates; the primary analysis is unchanged.
+
+
+## Value-content control
+
+The `value_control/` package contains a post hoc control whose protocol was fixed before its calls. Qwen2.5-7B, with the digest recorded in `protocol.public.json`, judges whether a record states the queried slot under six conditions: the stated value is the real value, a counterfactual, another real city, or an invented city, or the subject itself is invented and the record states either the old or the new value. `summary.json` gives the SAME counts out of 64 per condition and per instruction. Job texts contain CounterFact strings and stay local, as do the raw responses; their hashes are recorded.
+
+## MultiWOZ replication
+
+The `multiwoz_replication/` package tests the pair diagnostic on the existing human dialogue-state annotations of MultiWOZ 2.2. The protocol, code, record file and Ollama model digests were hashed in `FROZEN.json` before any score was computed. `pair_scores.csv` lists all 11,221 analyzed pairs by dialogue file and turn index, with the annotated domain-slot of each record, the same-slot and same-value labels, and the TF-IDF, nomic, MiniLM and BGE-M3 scores. Utterances and value strings are not redistributed; `build_records.py` regenerates them from the pinned MultiWOZ commit. `analysis.json` is the frozen analysis. `posthoc_attribute_breakdown.json` is a descriptive split added afterwards. The identifiers and slot names derive from MultiWOZ, which is distributed under the MIT license reproduced in `multiwoz_replication/MULTIWOZ_LICENSE.txt`.
+
+## Mem0 audit
+
+The `mem0_audit/` package audits Mem0 1.0.11 and 2.2.1 on the 134 matched streams. `FROZEN_PROTOCOL.json` hashes the protocol and code before the matched run. `analysis/summary.json` is the frozen analysis. The `descriptive_*` files are derived after it, and `exploratory_timestamp_inversion.json` is exploratory. The write-time robustness runs are post hoc and follow `ROBUSTNESS_PROTOCOL.txt`. Mem0 stores, stream texts and raw reader responses are withheld.
+
+## LoCoMo transfer
+
+The `locomo_transfer/` package releases the frozen transfer test that carries six evidence-serving procedures, selected on LongMemEval development data, to all 1,540 answerable questions of the ten LoCoMo conversations. It contains pseudonymized per-question paired indicators for both readers, the aggregates by category and conversation, every primary and secondary contrast under the semantic scorer and the official-compatible token F1, logical bounds for invalid scorer outputs, the frozen public protocol and the development selection summary. The conversation is the inference unit: the four primary contrasts use exact sign-flip tests over all 1,024 sign assignments with Holm adjustment, and intervals use a conversation bootstrap. `data/posthoc_cross_family_scores.csv` and `statistics/posthoc_cross_family_contrasts.json` add a post hoc rescoring, not preregistered, by two local judges from other model families (Gemma2-9B and Llama 3.1 8B). Question text, reference answers, conversation turns and reader responses are not redistributed. `locomo_transfer/README.txt` documents the design, columns and pseudonymization; the following command recomputes and verifies every released aggregate and contrast offline:
+
+```sh
+cd locomo_transfer
+python -I scripts/reproduce_statistics.py
 ```

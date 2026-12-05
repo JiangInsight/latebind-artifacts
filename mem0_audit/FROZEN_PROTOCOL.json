@@ -1,0 +1,49 @@
+{
+ "frozen_unix": 1796408544.8093915,
+ "frozen_local": "2026-12-05 02:22:24 +0800",
+ "files_sha256": {
+  "PROTOCOL.txt": "b8f45ff9ee9d97bc525852bc735fe68a66fd6c763036ce1e3ee4a39f4f1e0de5",
+  "mem0_ingest_search.py": "be8021fbf291f884d8a6d1728b922e38f7faf46fb8fcb1d10546bbe54b70e99d",
+  "mem0_readers.py": "87049651cd95aab3c320c24bb33104555ac07652c82c0a72e433e38688378d89",
+  "analyze_mem0_audit.py": "88efb504d64e80d5afb0c3d269c3c7299911a3c1cf9cabd0dc8cba9a9e226a2f",
+  "paired_prompt_records.py": "0683e3a4fbd88d7bed42810250812493de17bfd53c3e4931e068f8728a582a8a",
+  "freeze_mem0_protocol.py": "34ea4d54a9679ca7b2cad5287609487af9b2d47c92d8d7dcbe629c3369fdafc8"
+ },
+ "matched_plan_sha256": "8cf743e63e3d2a37a8c2d0153f945b2749d758f0f80b0536493f0cb053a4f3e2",
+ "ollama_digests": {
+  "llama3.1:latest": "46e0c10c039e019119339687c3c1757cc81b9da49709a3b3924863ba87ca666e",
+  "nomic-embed-text:latest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+  "qwen2.5:1.5b-instruct": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+  "gemma2:2b": "8ccf136fdd5298f3ffe2d69862750ea7fb56555fa4d5b18c04e3fa4d82ee09d7",
+  "qwen2.5:7b-instruct": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e"
+ },
+ "packages": {
+  "1.0.11": {
+   "mem0ai": "1.0.11",
+   "qdrant-client": "1.20.0",
+   "ollama": "0.6.5",
+   "fastembed": null,
+   "spacy": null,
+   "en_core_web_sm": null,
+   "openai": "3.63.0",
+   "pydantic": "2.14.4"
+  },
+  "2.2.1": {
+   "mem0ai": "2.2.1",
+   "qdrant-client": "1.20.0",
+   "ollama": "0.6.5",
+   "fastembed": "0.9.1",
+   "spacy": "3.8.18",
+   "en_core_web_sm": "3.8.0",
+   "openai": "3.63.0",
+   "pydantic": "2.14.4"
+  }
+ },
+ "base_python": "3.13.12 | packaged by Anaconda, Inc. | (main, Feb 24 2026, 16:05:56) [MSC v.1942 64 bit (AMD64)]",
+ "pilot_directories": [
+  "pilot",
+  "pilot_final",
+  "pilot_llama"
+ ],
+ "statement": "No evaluation stream has been ingested, searched or read before this file was written."
+}
